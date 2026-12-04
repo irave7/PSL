@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "clientVersion": "3.10.0",
+  "candidate": 42,
+  "fullGameAccepted": false,
+  "tests": {
+    "service": 912,
+    "frozenResearch": 67
+  },
+  "mainAcceptance": {
+    "verified": 39,
+    "partial": 58,
+    "pending": 17
+  },
+  "publishedSave": {
+    "platform": "android",
+    "container": "apk",
+    "partners": 518,
+    "manifest": "saves/android/latest.json"
+  },
+  "next": [
+    "APK online inherited-save download and verification",
+    "APK delivery",
+    "IPA port project"
+  ]
+}

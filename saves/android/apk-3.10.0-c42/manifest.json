@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "format": "sleepcamp-save-pair-v1",
+  "platform": "android",
+  "container": "apk",
+  "clientVersion": "3.10.0",
+  "minimumRuntimeCandidate": 42,
+  "applicationId": "local.sleepcamp.game391",
+  "saveVersion": "android-3.10.0-c42-20261204",
+  "partners": 518,
+  "url": "https://github.com/irave7/PSL/releases/download/apk-save-3.10.0-c42-20261204/PSL-APK-3.10.0-C42-save.zip",
+  "bytes": 385777,
+  "sha256": "e3824f0e4574ece36341f09342b4f2d6c32c9d64b1105c8d32ae767ea70db861",
+  "files": {
+    "world.sqlite": {
+      "bytes": 4157440,
+      "sha256": "a6ee1d0e6b43a07559801d6d46b1ead07fda1866ee63fa9ef880dd7bf45b97d3"
+    },
+    "help.sqlite": {
+      "bytes": 200704,
+      "sha256": "750320bb187b55109874909ac2ed87b32cb8357d75d05e79a88809718b0df3dd"
+    }
+  }
+}
