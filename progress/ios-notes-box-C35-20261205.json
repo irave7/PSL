@@ -160,5 +160,33 @@
     "privateSavePublished": false,
     "privateMediaPublished": false,
     "rawNativeDisassemblyPublished": false
+  },
+  "nativeGrowth": {
+    "candidate": 35,
+    "originalOneAndTwoCandyPreviewsObserved": true,
+    "previewCancelDidNotSubmit": true,
+    "originalConfirmationAndGrowthObserved": true,
+    "oneGrowthRequest": true,
+    "expAdded": 94,
+    "candiesBefore": 42,
+    "candiesAfter": 40,
+    "shardsBefore": 737374,
+    "shardsAfter": 737346,
+    "levelBefore": 1,
+    "levelAfter": 2,
+    "spBefore": 259,
+    "spAfter": 264,
+    "independentReviewedMasterArithmeticMatchesExactPanel": true,
+    "otherPokemonAndInventoryPreserved": true,
+    "sleepTeamRecipeAndStockPreserved": true,
+    "evolutionBlockedAtRequiredLevel15AndCandy40": true,
+    "evolutionPreviewMadeNoRequest": true,
+    "noNewHttp400Or503": true,
+    "coldRestartPending": false,
+    "originalLevel2Sp264Candy40AndExp31RemainingObservedAfterRestart": true,
+    "allPokemonPanelsHistoryInventoryTeamsRecipesAndStockExactlyPreserved": true,
+    "localIdentityPreserved": true,
+    "normalProfileLoginTimeOnlyChanged": true,
+    "noSecondGrowthRequestOrReceipt": true
   }
 }

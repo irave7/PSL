@@ -9,8 +9,8 @@
   "candidateUnderVerification": 35,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 170,
-    "partial": 39
+    "pending": 167,
+    "partial": 42
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -1682,13 +1682,13 @@
       "title": "升級 糖果成本與碎片扣除",
       "operation": "寶可夢→盒子→指定個體→目標操作→返回",
       "expected": "完成「升級 糖果成本與碎片扣除」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-C35",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-observed-C35",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1696,8 +1696,10 @@
         "status": "verified",
         "note": "指定Lv.1→5及Lv.10→19、糖果、碎片、EXP與重開已實測。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "note": "C35原版1顆／2顆預覽及取消無扣款；實際2顆糖果42→40、碎片737374→737346、EXP+94、Lv1→2、SP259→264，冷重啟原版面板及存檔均保持。各等級／性格／上限仍待驗。"
     },
     {
       "id": "I072",
@@ -1705,9 +1707,9 @@
       "title": "進化 素材及同一個體保存",
       "operation": "寶可夢→盒子→指定個體→目標操作→返回",
       "expected": "完成「進化 素材及同一個體保存」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-C35",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
@@ -1719,8 +1721,10 @@
         "status": "verified",
         "note": "指定妙蛙種子及小拳石系進化、素材扣除、個體身份／SP／食材保存已實測。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "note": "C35新小拉達Lv2原版進化頁顯示需Lv15與40糖果，等級不足正常阻止，關閉未送出evolve請求；實際進化與特殊條件仍待驗。"
     },
     {
       "id": "I073",
@@ -3663,17 +3667,20 @@
       "title": "養成途中重開",
       "operation": "升級／進化／勳章提交後中斷→重開",
       "expected": "消耗與面板原子保存，不多扣或回退",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-C35",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-observed-C35",
         "素材與排版": "pending"
       },
-      "evidence": [],
-      "phase": "normal-gameplay"
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": "C35正常糖果升級後完整關閉重開，原版Lv2/SP264/糖果40/距下一級31EXP及權威面板相同；無第二次升級請求或收據。進化／種子中斷仍待驗。"
     },
     {
       "id": "D054",

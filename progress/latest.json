@@ -1012,8 +1012,9 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "Incremental C35 update: original Camp/Box, favorite, type filter, SP sort and favorite cold restart. Manual research/photo capability evidence remains C32-C34; full same-IPA regression incomplete.",
-      "originalFavoriteColdRestartVerified": true
+      "verificationScope": "Incremental C35 update: original Camp/Box, favorite, type filter, SP sort and favorite cold restart. Manual research/photo capability evidence remains C32-C34; full same-IPA regression incomplete. Normal two-candy growth/EXP/shards/SP and cold restart also verified.",
+      "originalFavoriteColdRestartVerified": true,
+      "normalCandyGrowthAndColdRestartVerified": true
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1045,8 +1046,8 @@
       "scenarios": 209,
       "apkReferenceTopics": 114,
       "additionalBranches": 95,
-      "pending": 170,
-      "partial": 39,
+      "pending": 167,
+      "partial": 42,
       "fullGameAccepted": false
     },
     "lastNativeGameplayVerifiedCandidate": 35,
@@ -1518,11 +1519,39 @@
         "ios": 56,
         "iosSeconds": 8.591,
         "existingResourceWarnings": true
+      },
+      "nativeGrowth": {
+        "candidate": 35,
+        "originalOneAndTwoCandyPreviewsObserved": true,
+        "previewCancelDidNotSubmit": true,
+        "originalConfirmationAndGrowthObserved": true,
+        "oneGrowthRequest": true,
+        "expAdded": 94,
+        "candiesBefore": 42,
+        "candiesAfter": 40,
+        "shardsBefore": 737374,
+        "shardsAfter": 737346,
+        "levelBefore": 1,
+        "levelAfter": 2,
+        "spBefore": 259,
+        "spAfter": 264,
+        "independentReviewedMasterArithmeticMatchesExactPanel": true,
+        "otherPokemonAndInventoryPreserved": true,
+        "sleepTeamRecipeAndStockPreserved": true,
+        "evolutionBlockedAtRequiredLevel15AndCandy40": true,
+        "evolutionPreviewMadeNoRequest": true,
+        "noNewHttp400Or503": true,
+        "coldRestartPending": false,
+        "originalLevel2Sp264Candy40AndExp31RemainingObservedAfterRestart": true,
+        "allPokemonPanelsHistoryInventoryTeamsRecipesAndStockExactlyPreserved": true,
+        "localIdentityPreserved": true,
+        "normalProfileLoginTimeOnlyChanged": true,
+        "noSecondGrowthRequestOrReceipt": true
       }
     }
   },
   "next": [
-    "Continue 209-scenario native gameplay ledger: 39 partial, 170 pending; all still require final same-IPA regression.",
+    "Continue 209-scenario native gameplay ledger: 42 partial, 167 pending; all still require final same-IPA regression.",
     "Verify original nickname text input, normal growth/items and local premium feature before original note editor submission.",
     "Resolve daily gift provenance, old C26 photo reference and measured audio; retain later maximums, official-save-copy and editor interfaces."
   ],
