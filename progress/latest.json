@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-custom-research-C24-20261204.md",
+    "progressDocument": "progress/ios-profile-background-C25-20261204.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -89,24 +89,29 @@
       "bundleIdentifier": "io.pokesleepsgp.psl",
       "signedAndStrictlyVerified": true,
       "machOBinaries": 73,
-      "resolvedDependencies": 225,
+      "resolvedDependencies": 228,
       "allNativeBinariesArm64AndClear": true,
       "zipMatchesSignedTree": true,
       "independentKeychainEntitlements": true,
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 122047323,
-      "ipaSha256": "cb7035244f73807b51c623cd068b147bfc4e75de4cf414f5504d46460811797f",
+      "ipaBytes": 137113813,
+      "ipaSha256": "f914d79ee0faa9c797a211ed3e6fa1f111f8612382830d2868cbcebeff7a7f07",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 99,
+      "serviceModulesVerified": 103,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
-      "approvedAppIconApplied": true
+      "approvedAppIconApplied": true,
+      "staticAssetMetadataFilesVerified": 16,
+      "originalDocumentFilesVerified": 10,
+      "privateInitialSaveMediaFilesVerified": 15,
+      "nativeResourceTransportLinked": true,
+      "downloadableResourceIndexConfigured": true
     },
     "simulator": {
       "originalDeviceBinaryCanRunDirectly": false,
@@ -167,7 +172,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "original first-install resource download in progress; camp not yet reached",
+      "currentBlock": "Candidate 25 installed with preserved save; manual Mac/iPhone unlock pending before original UI verification.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -612,7 +617,7 @@
     },
     "latestSignedCandidateInstalled": true,
     "latestSignedCandidate": 24,
-    "installedCandidate": 24,
+    "installedCandidate": 25,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -1010,8 +1015,8 @@
       "finalRelatedTestsPassed": 37,
       "fullGameAccepted": false,
       "requestedAvatarApplicationScope": "Pinned original captain 2000-hour ribbon, saved via profile protocol on stopped owned-world copy; original UI display confirmed after cold restart. Native picker scrolling remains a tool limitation.",
-      "remainingScope": "196-scenario detailed iOS ledger; most ordinary gameplay branches still pending",
-      "scope": "Last observed original iPhone gameplay; candidate 24 is installed but not launched because both devices are locked.",
+      "remainingScope": "207-scenario detailed iOS ledger; candidate 25 original custom research and background calls remain unverified on phone.",
+      "scope": "Last observed original iPhone gameplay: candidate 21. Candidate 25 is installed but not launched; Mac and iPhone manual unlock is pending.",
       "fiveMemberTeamSwitchObserved": true,
       "manualCookingObserved": {
         "ingredientUsed": 7,
@@ -1050,7 +1055,7 @@
     },
     "lastNativeGameplayVerifiedCandidate": 21,
     "customResearch": {
-      "candidate": 24,
+      "candidate": 25,
       "inputs": {
         "durationMinutes": [
           1,
@@ -1091,7 +1096,12 @@
         "captainAvatarPreserved": true,
         "recipeHistoryPreserved": true,
         "cookingMilkPreserved": true,
-        "ownedSourceBackupsUnchanged": true
+        "ownedSourceBackupsUnchanged": true,
+        "candidate": 25,
+        "refundNotificationLoopbackVerified": true,
+        "localResearcherCodeLoopbackVerified": true,
+        "localCodeRetryAndRestartVerified": true,
+        "officialSocialAccountLinked": false
       },
       "packagedSeparateProcessRestart": {
         "phase": "restart",
@@ -1104,7 +1114,12 @@
         "feedingRetryDidNotRecruitTwice": true,
         "captainAvatarPreserved": true,
         "originalPhoneDataWritten": false,
-        "ownedSourceBackupsUnchanged": true
+        "ownedSourceBackupsUnchanged": true,
+        "candidate": 25,
+        "refundNotificationLoopbackVerified": true,
+        "localResearcherCodeLoopbackVerified": true,
+        "localCodeRetryAndRestartVerified": true,
+        "officialSocialAccountLinked": false
       },
       "nativeEntryVerified": false,
       "phoneState": {
@@ -1118,15 +1133,35 @@
       "tests": {
         "sharedFullSuiteBeforePartialHistoryCompatibilityFix": 951,
         "relatedAfterCompatibilityFix": 65,
-        "ios": 44
+        "ios": 44,
+        "sharedFullSuiteCurrentCandidate": 961
       },
-      "document": "progress/ios-custom-research-C24-20261204.md"
+      "document": "progress/ios-profile-background-C25-20261204.md"
+    },
+    "profileBackground": {
+      "candidate": 25,
+      "document": "progress/ios-profile-background-C25-20261204.md",
+      "refundNotificationLoopbackVerified": true,
+      "localResearcherCodeLoopbackVerified": true,
+      "retryAndRestartVerified": true,
+      "officialSocialAccountLinked": false,
+      "localCodeRenewalCooldownSeconds": 0,
+      "officialRenewalCooldownVerified": false,
+      "nativeUiVerified": false,
+      "tests": {
+        "sharedServiceFullSuite": 961,
+        "sharedServiceRuntimeSeconds": 100.679,
+        "ios": 44,
+        "focusedProfileAccountAndRecovery": 35,
+        "existingResourceWarningsObserved": true,
+        "assertionFailures": 0
+      }
     }
   },
   "next": [
-    "Unlock Mac and iPhone, then verify candidate 24 local custom UI into the original research, photography, feeding and recruitment scenes",
-    "Cold-restart the iPhone after recruitment and compare authoritative world/help state; packaged Mac copy already passes, native UI remains pending",
-    "Continue the 207-scenario gameplay ledger, including observed refund notification and researcher code gaps; later apply requested local maximums and optional settings"
+    "After manual Mac and iPhone unlock, open installed candidate 25 and verify custom UI into original research, photography, feeding and recruitment scenes.",
+    "Cold restart candidate 25 after research, then compare authoritative world/help and validate both background calls from original UI.",
+    "Continue the 207-scenario gameplay ledger; normal gameplay acceptance precedes requested maximums and optional editor settings."
   ],
   "onlineResources": {
     "platform": "android",
