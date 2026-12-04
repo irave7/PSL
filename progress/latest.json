@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/2026-12-04-ios-request-parameters.md",
+    "progressDocument": "progress/2026-12-04-combined-preflight.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -154,19 +154,21 @@
         "officialGameplayApiUsed": false
       },
       "completeIosDownloadVerified": false,
-      "iosAppDownloadTransportImplemented": false
+      "iosAppDownloadTransportImplemented": false,
+      "actualIosTupleQualified": true,
+      "iosActualIndexHttpStatus": 200,
+      "iosSampleVerified": true
     },
     "sourceChangesNotYetInSignedGameIpa": false,
     "onboarding": {
       "nativeOriginalUiObserved": true,
-      "newGameBlockedByError": "-000002",
-      "actualKwsHttpStatusBeforeFix": 400,
-      "actualRequestParametersBeforeFix": "null",
-      "causeStaticallyConfirmed": true,
-      "fixSigned": true,
-      "fixInstalledOnPhone": false,
-      "macPackagedRegisterAndLoginHttp200": true,
-      "relatedTestsPassed": 45
+      "parameterFixInstalled": true,
+      "birthdayAndLoginHttp200": true,
+      "previousError": "-000002",
+      "currentBlock": "terms documents unavailable in installed build5",
+      "termsWebKitFixMacVerified": true,
+      "termsFixInstalled": false,
+      "fullNewGameVerified": false
     },
     "branding": {
       "displayName": "PSLocal",
@@ -181,13 +183,377 @@
       "officialTransferCodesUsed": false,
       "sharedDocumentsReadOnlyInventory": true,
       "officialSaveContentsRead": false
+    },
+    "combinedPreflight": {
+      "schemaVersion": 1,
+      "date": "2026-12-04",
+      "scope": "combined-startup-and-shared-gameplay-preflight",
+      "fullGameAccepted": false,
+      "priority": "Complete integrated startup dependencies and pending shared gameplay before further stepwise user testing",
+      "sharedBackendTests": {
+        "passed": 925,
+        "runtimeSeconds": 103.3,
+        "assertionFailures": 0,
+        "resourceWarningsObserved": true,
+        "nativeUiAcceptanceImplied": false
+      },
+      "iosNative": {
+        "parameterFixInstalled": true,
+        "birthdayAndLoginRequestsHttp200": true,
+        "currentBlock": "terms_webview_documents_not_configured_in_installed_build_5",
+        "termsFixOnPhoneVerified": false,
+        "worldAndHelpDataPreserved": true
+      },
+      "originalDocuments": {
+        "allManifestRoutesHttp200": true,
+        "queryParametersAccepted": true,
+        "webKitChecks": [
+          {
+            "path": "/legal/terms/1/index.html",
+            "exit": 0,
+            "webKitOriginalLoadedCallback": true,
+            "traditionalChinesePresent": true,
+            "localOrigin": true,
+            "userConsentChanged": false
+          },
+          {
+            "path": "/legal/pp/4/index.html",
+            "exit": 0,
+            "webKitOriginalLoadedCallback": true,
+            "traditionalChinesePresent": true,
+            "localOrigin": true,
+            "userConsentChanged": false
+          }
+        ],
+        "originalBodiesAndDependenciesUnchanged": true,
+        "userConsentChanged": false,
+        "phoneChanged": false
+      },
+      "iosResources": {
+        "actualIosStaticTablesReadOnly": true,
+        "normalPackageListVerified": true,
+        "normalCdnIndexAndSampleDownloaded": true,
+        "originalCacheBundles": 7364,
+        "originalCacheBytes": 1402608178,
+        "normalSupplementFiles": 48,
+        "normalSupplementBytes": 151117242,
+        "normalSupplementFailures": 0,
+        "sceneCount": 69,
+        "sceneDependencyBundlesVerified": 923,
+        "sceneFailures": 0,
+        "dynamicBundlesOutsideOriginalCacheAndNormalIndex": 169,
+        "fullResourceCacheVerified": false,
+        "inAppResourceDeliveryImplemented": false,
+        "originalAccountDataRead": false,
+        "originalGameLaunchedOrWrittenByAgent": false
+      },
+      "apkAcceptance": {
+        "source": "acceptance-310-full.json",
+        "cases": 114,
+        "caseStatusesUnchanged": true,
+        "nativePendingCases": [
+          {
+            "group": "first_launch",
+            "case": "tutorials_already_completed_in_inherited_save",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "teams",
+            "case": "swap_one_slot",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "teams",
+            "case": "reorder_leader",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "teams",
+            "case": "inactive_empty_team",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "teams",
+            "case": "rename_team",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "teams",
+            "case": "switch_while_candy_pending",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "camp",
+            "case": "full_ingredient_bag",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "camp",
+            "case": "full_pokemon_carry",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "camp",
+            "case": "camera_and_pokemon_animations",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "ordinary_energy",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "dream_shards",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "ingredient_magnet",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "random_member_energy",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "team_energy",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "cooking_capacity",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "cooking_success_rate",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "berry_burst_and_berry_zone",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "legendary_helper_boost",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "metronome",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "mythical_skills",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "skills",
+            "case": "stacked_skill_receipts",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "cooking",
+            "case": "manual_recipe",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "cooking",
+            "case": "extra_ingredients",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "cooking",
+            "case": "meal_window_and_day_rollover",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "cooking",
+            "case": "pot_expansion",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "cooking",
+            "case": "ingredient_bag_full_interaction",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "sleep_research",
+            "case": "manual_add_sleep",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "sleep_research",
+            "case": "hungry_full_and_leftover_friendship",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "sleep_research",
+            "case": "incense",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "list_sort_and_filter",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "every_form_and_colour",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "favorite",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "nickname",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "release_and_candy",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "box_expansion",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "energy_pillow",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "box_and_growth",
+            "case": "ingredient_tickets",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "collections",
+            "case": "sleep_style_dex",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "collections",
+            "case": "berries",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "collections",
+            "case": "ingredients",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "collections",
+            "case": "recipes",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "collections",
+            "case": "sleep_tips",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "collections",
+            "case": "unread_markers",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "local_progression",
+            "case": "missions",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "local_progression",
+            "case": "sleep_points_shop",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "local_progression",
+            "case": "item_dispose",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "local_progression",
+            "case": "bag_expansion",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "persistence_and_isolation",
+            "case": "interrupted_mutation_recovery",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "persistence_and_isolation",
+            "case": "duplicate_click_and_lost_reply",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "persistence_and_isolation",
+            "case": "fresh_install_packaged_save",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "persistence_and_isolation",
+            "case": "existing_save_upgrade",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "persistence_and_isolation",
+            "case": "without_official_network",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "persistence_and_isolation",
+            "case": "without_mac_service",
+            "status": "pending_current310_native_acceptance"
+          },
+          {
+            "group": "sp_calculation",
+            "case": "level_and_ingredient_unlocks",
+            "status": "pending_original_rule_and_panel_audit"
+          },
+          {
+            "group": "sp_calculation",
+            "case": "actual_AAA_slot_yields",
+            "status": "pending_original_rule_and_panel_audit"
+          },
+          {
+            "group": "sp_calculation",
+            "case": "nature_and_unlocked_subskills",
+            "status": "pending_original_rule_and_panel_audit"
+          },
+          {
+            "group": "sp_calculation",
+            "case": "rounding_order",
+            "status": "pending_original_rule_and_panel_audit"
+          }
+        ]
+      },
+      "nextRequired": [
+        "Package and audit document+asset metadata with the iOS runtime",
+        "Provide verified lazy resource access without hashing 1.4GB in pre-main startup",
+        "Validate all first-launch HTTP/documents/catalog/normal+rare/message flows together",
+        "Run integrated native camp/team/skill/cooking/research/capture/restart acceptance",
+        "Resolve pending shared backend features and update each platform acceptance separately"
+      ]
     }
   },
   "next": [
-    "Install request-parameter fix during coordinated manual-test handoff; verify native new-game startup",
-    "Obtain actual iOS resource configuration/catalog and implement verified downloads",
-    "Complete original-UI local gameplay and restart-save acceptance on iPhone",
-    "Resume read-only official-save-copy import after normal new-game flow works; editor remains deferred"
+    "Package and audit document+asset metadata with the iOS runtime",
+    "Provide verified lazy resource access without hashing 1.4GB in pre-main startup",
+    "Validate all first-launch HTTP/documents/catalog/normal+rare/message flows together",
+    "Run integrated native camp/team/skill/cooking/research/capture/restart acceptance",
+    "Resolve pending shared backend features and update each platform acceptance separately"
   ],
   "onlineResources": {
     "platform": "android",
