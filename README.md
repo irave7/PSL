@@ -4,7 +4,7 @@ PSLocal standalone project progress. Full gameplay has not been accepted.
 
 - [Current platform status](progress/latest.json)
 - [iOS detailed gameplay ledger](progress/ios-gameplay-acceptance.md)
-- [C44 fusion component settlement and native cold regression](progress/ios-fusion-C44-20261205.md)
+- [C44 fusion settlement, native berry queue and cold regression](progress/ios-fusion-C44-20261205.md)
 - [C43 durable berry discovery and native repeat/cold proof](progress/ios-berry-history-C43-20261205.md)
 - [C42 typed berry skills, migration and native Healing Wave pickup](progress/ios-typed-berry-C42-20261205.md)
 - [C40 compound clock repair and native natural skill](progress/ios-compound-clock-C40-20261205.md)

@@ -9,8 +9,8 @@
   "candidateUnderVerification": 44,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 161,
-    "partial": 52
+    "pending": 158,
+    "partial": 55
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -354,13 +354,13 @@
       "title": "一般幫忙的樹果拾取",
       "operation": "營地→點擊隊員／物品／卡比獸→確認結算",
       "expected": "完成「一般幫忙的樹果拾取」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "原版介面完成": "partial-native-pickup-and-four-source-eating-C43-C44-other-levels-pending",
+        "數值與存檔正確": "pass-79-at375-plus-separate1125-and-rank345-C44",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-energy180462-empty-box-no-repeat-C44",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -368,8 +368,11 @@
         "status": "verified",
         "note": "本輪共 19 顆樹果；三位同種來源、Lv.1／70，實際出現兩份同種來源同時在箱內。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-berry-history-C43-20261205.json",
+        "ios-fusion-C44-20261205.json"
+      ],
+      "note": "C43兩次普通番荔果拾取各1，與來源等級場地庫存及發現計數逐筆一致、冷重啟不重發。C44四名70級伙伴共79顆同種樹果，原版動畫與正常料理入口同步後，真實EatBerry7/20/30/22四筆，375每顆；能量149712+29625+獨立auto1125=180462、空箱，冷重啟保持。高級5獎勵345碎片另列；取消料理不扣食材或餐次。不同來源等級、各種類/加成及全部邊界仍待真機。"
     },
     {
       "id": "I016",
@@ -377,13 +380,13 @@
       "title": "樹果進食與能量結算",
       "operation": "營地→點擊隊員／物品／卡比獸→確認結算",
       "expected": "完成「樹果進食與能量結算」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "原版介面完成": "partial-native-pickup-and-four-source-eating-C43-C44-other-levels-pending",
+        "數值與存檔正確": "pass-79-at375-plus-separate1125-and-rank345-C44",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-energy180462-empty-box-no-repeat-C44",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -391,8 +394,11 @@
         "status": "verified",
         "note": "19 顆逐來源核對，增加 5321 能量；644→5965，箱清空，完整重啟不重算。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-berry-history-C43-20261205.json",
+        "ios-fusion-C44-20261205.json"
+      ],
+      "note": "C43兩次普通番荔果拾取各1，與來源等級場地庫存及發現計數逐筆一致、冷重啟不重發。C44四名70級伙伴共79顆同種樹果，原版動畫與正常料理入口同步後，真實EatBerry7/20/30/22四筆，375每顆；能量149712+29625+獨立auto1125=180462、空箱，冷重啟保持。高級5獎勵345碎片另列；取消料理不扣食材或餐次。不同來源等級、各種類/加成及全部邊界仍待真機。"
     },
     {
       "id": "I017",
@@ -3108,17 +3114,21 @@
       "title": "同種樹果多來源",
       "operation": "不同等級同種隊員各出樹果→卡比獸吃下",
       "expected": "逐來源等級計價，無覆蓋及重算",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "原版介面完成": "partial-native-pickup-and-four-source-eating-C43-C44-other-levels-pending",
+        "數值與存檔正確": "pass-79-at375-plus-separate1125-and-rank345-C44",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-energy180462-empty-box-no-repeat-C44",
         "素材與排版": "pending"
       },
-      "evidence": [],
-      "phase": "normal-gameplay"
+      "evidence": [
+        "ios-berry-history-C43-20261205.json",
+        "ios-fusion-C44-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": "C43兩次普通番荔果拾取各1，與來源等級場地庫存及發現計數逐筆一致、冷重啟不重發。C44四名70級伙伴共79顆同種樹果，原版動畫與正常料理入口同步後，真實EatBerry7/20/30/22四筆，375每顆；能量149712+29625+獨立auto1125=180462、空箱，冷重啟保持。高級5獎勵345碎片另列；取消料理不扣食材或餐次。不同來源等級、各種類/加成及全部邊界仍待真機。"
     },
     {
       "id": "D023",

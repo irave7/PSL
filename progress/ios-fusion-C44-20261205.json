@@ -155,5 +155,35 @@
     "Original native iPhone animation for all three fusion types and all UI cap branches",
     "Remaining complex skills, new sound graphs/audio, daily gift and whole gameplay ledger",
     "Final full regression on the same delivered IPA"
-  ]
+  ],
+  "nativeBerryQueue": {
+    "candidate": 44,
+    "nativeOriginalCampBerryEatingObserved": true,
+    "earnedBerries": 79,
+    "sourceCount": 4,
+    "productionLevels": [
+      70
+    ],
+    "berryEnergyPerUnit": 375,
+    "nativeEatRequests": 4,
+    "ordinaryAutoBerryGainSeparatelyVerified": 1125,
+    "firstAuthoritativeStrength": 149712,
+    "finalAuthoritativeStrength": 180462,
+    "allEarnedBerryCohortsConsumedExactlyOnce": true,
+    "deferredNativeAnimationNotTreatedAsCommittedStock": true,
+    "interruptedStagesRetainUncommittedStock": true,
+    "normalCookingEntryFlushesNativePendingQueue": true,
+    "mealOrIngredientsConsumed": false,
+    "nativeGreat5And313SleepStyleResultObserved": true,
+    "rankRewardDreamShards": 345,
+    "all520Panels21HistoriesInventoryTeamsRecipesStockDiscoveryIdentityAndSkillReceiptsPreserved": true,
+    "fullProcessColdRestartKeepsEmptyBoxAndEnergy180462": true,
+    "noRepeatedEatOrRewardAfterCold": true,
+    "noNewHttp400Or503": true,
+    "dailyGiftClaimed": false,
+    "differentProductionLevelNativeQueueVerified": false,
+    "productCodeChangedForThisInvestigation": false,
+    "separateNativeColdTipRegistrationPreservesOldTipsAndAdds8And44": true,
+    "originalAppAccessed": false
+  }
 }

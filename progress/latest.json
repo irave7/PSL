@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C44 own-only install preserves paired world/help tables; original title, camp, automatic1125, menu roundtrip and full cold save verified. All520complete panels/21histories/inventory/team/recipe/stock/identity/berry discovery and helping claims/bonus rows/skill mirrors preserved, only normal login timestamp/journal. No new400/503. Three fusion skill original iPhone animations remain pending; full game is not accepted.",
+      "verificationScope": "C44 own-only install preserves paired world/help tables; original title, camp, automatic1125, menu roundtrip and full cold save verified. All520complete panels/21histories/inventory/team/recipe/stock/identity/berry discovery and helping claims/bonus rows/skill mirrors preserved, only normal login timestamp/journal. No new400/503. Three fusion skill original iPhone animations remain pending; full game is not accepted. Native four-source79berries at375each, separate1125automatic gain, final180462/emptybox and rank345 reward verified; native normal cooking-entry flush commits pending queue without meal/food use. Full cold preserves stock/energy/receipts; new sleep tips8/44 separately journaled. Different production levels remain pending.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1026,7 +1026,8 @@
       "nativeCampCandyAndColdRestartVerifiedCandidate": 38,
       "nativeTeamRoundTripWithCandyMarkerVerified": true,
       "newHealingWaveNativeUiVerified": true,
-      "nativeNaturalStrengthSkillVerifiedCandidate": 43
+      "nativeNaturalStrengthSkillVerifiedCandidate": 43,
+      "nativeSameLevelFourSourceBerryQueueVerifiedCandidate": 44
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1058,8 +1059,8 @@
       "scenarios": 213,
       "apkReferenceTopics": 114,
       "additionalBranches": 99,
-      "pending": 161,
-      "partial": 52,
+      "pending": 158,
+      "partial": 55,
       "fullGameAccepted": false
     },
     "lastNativeGameplayVerifiedCandidate": 44,
@@ -2486,11 +2487,41 @@
         "originalAppAccessed": false,
         "helpConsumptionClaimsSkillMirrorsAndBonusRowsPreserved": true
       },
-      "nativeFusionAnimationVerified": false
+      "nativeFusionAnimationVerified": false,
+      "nativeBerryQueue": {
+        "candidate": 44,
+        "nativeOriginalCampBerryEatingObserved": true,
+        "earnedBerries": 79,
+        "sourceCount": 4,
+        "productionLevels": [
+          70
+        ],
+        "berryEnergyPerUnit": 375,
+        "nativeEatRequests": 4,
+        "ordinaryAutoBerryGainSeparatelyVerified": 1125,
+        "firstAuthoritativeStrength": 149712,
+        "finalAuthoritativeStrength": 180462,
+        "allEarnedBerryCohortsConsumedExactlyOnce": true,
+        "deferredNativeAnimationNotTreatedAsCommittedStock": true,
+        "interruptedStagesRetainUncommittedStock": true,
+        "normalCookingEntryFlushesNativePendingQueue": true,
+        "mealOrIngredientsConsumed": false,
+        "nativeGreat5And313SleepStyleResultObserved": true,
+        "rankRewardDreamShards": 345,
+        "all520Panels21HistoriesInventoryTeamsRecipesStockDiscoveryIdentityAndSkillReceiptsPreserved": true,
+        "fullProcessColdRestartKeepsEmptyBoxAndEnergy180462": true,
+        "noRepeatedEatOrRewardAfterCold": true,
+        "noNewHttp400Or503": true,
+        "dailyGiftClaimed": false,
+        "differentProductionLevelNativeQueueVerified": false,
+        "productCodeChangedForThisInvestigation": false,
+        "separateNativeColdTipRegistrationPreservesOldTipsAndAdds8And44": true,
+        "originalAppAccessed": false
+      }
     }
   },
   "next": [
-    "Continue213-scenario iPhone ledger:52partial/161pending; full game not accepted.",
+    "Continue213-scenario iPhone ledger:55partial/158pending; full game not accepted.",
     "Verify original iPhone fusion, typed Berry Burst/Draco animation; Healing Wave full result text and power-recovery combination. Continue remaining complex skills.",
     "Verify new measured sound graph/clip playback, daily gift, evolution/items/team and remaining full gameplay. Final regression uses same delivered IPA; preserve later maxima, official-save-copy and editor interfaces."
   ],
