@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-power-items-C36-20261205.md",
+    "progressDocument": "progress/ios-healing-wave-C39-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 38,
+      "candidate": 39,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137137237,
-      "ipaSha256": "a4492ac6049a4e3cb9d5ba3c1208d82e0ddf83d099ba691fa413ae800a05a1d3",
+      "ipaBytes": 137140216,
+      "ipaSha256": "2b6132f718ed4df8759f4cfef6fb2410ad352bb91befce424fb54029eb31a87a",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 110,
+      "serviceModulesVerified": 111,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C36 ordinary Energy Pillow use and cold-save verified. Daily gift, audio, premium-gated note UI, remaining original gameplay and final same-IPA regression remain incomplete.",
+      "currentBlock": "C39 Healing Wave backend and signed-runtime restart pass. Native activation, other complex skills, daily gift, audio, remaining gameplay and final same-IPA regression remain incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 38,
+      "candidate": 39,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,13 +568,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137137237,
-      "ipaSha256": "a4492ac6049a4e3cb9d5ba3c1208d82e0ddf83d099ba691fa413ae800a05a1d3",
+      "ipaBytes": 137140216,
+      "ipaSha256": "2b6132f718ed4df8759f4cfef6fb2410ad352bb91befce424fb54029eb31a87a",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 110,
+      "serviceModulesVerified": 111,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 38,
+      "candidate": 39,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,13 +599,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137137237,
-      "ipaSha256": "a4492ac6049a4e3cb9d5ba3c1208d82e0ddf83d099ba691fa413ae800a05a1d3",
+      "ipaBytes": 137140216,
+      "ipaSha256": "2b6132f718ed4df8759f4cfef6fb2410ad352bb91befce424fb54029eb31a87a",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 110,
+      "serviceModulesVerified": 111,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 38,
-    "installedCandidate": 38,
+    "latestSignedCandidate": 39,
+    "installedCandidate": 39,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -993,7 +993,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 38,
+      "candidate": 39,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C38 update and full cold restart preserve 520 panels, 21 histories, inventory, teams, recipes, stock, wallet and identity. Original third-daily-manual rejection/OK/cancel and existing photo/time graph observed. New measured sound graph/clip playback and Daily Gift claim remain pending; full same-IPA gameplay regression is incomplete. C38 follow-up: native team2→1, Eevee candy68→70, real process restart and native panel70, then team2 restored through full editor-exit/camp flow. One new candy receipt; member energy-clock and one NEW-notice clear independently checked.",
+      "verificationScope": "C39 own update preserves all paired world/help tables. Original camp and Latias help drops observed. Complete process restart preserves all 520 panels, 21 histories, inventories, teams, recipes, receipts and identity; only normal login timestamp and its exact journal differ. New Healing Wave native activation remains pending. Earlier evidence is retained in per-candidate reports; complete same-IPA regression is not accepted.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1024,7 +1024,8 @@
       "existingHistoryPhotoColdRestartVerifiedCandidate": 38,
       "newMeasuredSoundGraphNativeUiVerified": false,
       "nativeCampCandyAndColdRestartVerifiedCandidate": 38,
-      "nativeTeamRoundTripWithCandyMarkerVerified": true
+      "nativeTeamRoundTripWithCandyMarkerVerified": true,
+      "newHealingWaveNativeUiVerified": false
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1053,14 +1054,14 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 210,
+      "scenarios": 211,
       "apkReferenceTopics": 114,
-      "additionalBranches": 96,
-      "pending": 161,
+      "additionalBranches": 97,
+      "pending": 162,
       "partial": 49,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 38,
+    "lastNativeGameplayVerifiedCandidate": 39,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1910,12 +1911,125 @@
         "teamSpBackTo48074Observed": true,
         "noDuplicateCandyRequestOrReceiptAfterRestart": true
       }
+    },
+    "healingWave": {
+      "document": "progress/ios-healing-wave-C39-20261205.json",
+      "candidate": 39,
+      "contract": {
+        "schemaVersion": 1,
+        "platform": "ios",
+        "client": "3.10.0-1614",
+        "candidate": 39,
+        "effect": "HealingWavePickup",
+        "nativeSkill": 35,
+        "effectType": 29,
+        "originalQuantities": {
+          "energyTenths": [
+            60,
+            80,
+            100,
+            130,
+            170,
+            220
+          ],
+          "additionalHelps": [
+            1,
+            2,
+            2,
+            3,
+            4,
+            4
+          ],
+          "namedPartnerAdditionalHelps": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            3
+          ]
+        },
+        "nativeTarget": {
+          "maximumTargets": 2,
+          "signed64IndividualArray": true,
+          "rawEnergyField": "val",
+          "namedPartnerFlag": "add_pickup_effect:Int64"
+        },
+        "targetSelectionPolicy": "local uniform without replacement; not recovered official server selection probabilities",
+        "frozenTeamAndTargetsPersisted": true,
+        "energyAndHelpReceiptAtomic": true,
+        "bonusHelpsDoNotRerollSkills": true,
+        "uncollectedItemsUseExistingPickupFlow": true,
+        "historicalHitsWithoutTeamProvenanceNotRetargeted": true,
+        "privateOriginalDisassemblyPublished": false
+      },
+      "tests": {
+        "focusedRelated": 61,
+        "newHealingTests": 11,
+        "sharedService": 1038,
+        "sharedServiceSeconds": 109.774,
+        "ios": 56,
+        "iosSeconds": 7.968,
+        "assertionFailures": 0,
+        "existingResourceWarnings": true
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 39,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "nativeWireHttpHealingWave": true,
+          "naturalLocalSkillDrawsOnly": true,
+          "onlyPrivateCopyTimeAdvanced": true,
+          "namedPartnerBonusAndEnergyAndUncollectedItemsVerified": true,
+          "allOtherPanelsAnd520IdentitiesAnd21HistoriesPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": false,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        },
+        "restart": {
+          "candidate": 39,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "nativeWireHttpHealingWave": true,
+          "naturalLocalSkillDrawsOnly": true,
+          "onlyPrivateCopyTimeAdvanced": true,
+          "namedPartnerBonusAndEnergyAndUncollectedItemsVerified": true,
+          "allOtherPanelsAnd520IdentitiesAnd21HistoriesPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": true,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        }
+      },
+      "nativeColdRestart": {
+        "candidate": 39,
+        "ownBundleOnly": true,
+        "originalCampObserved": true,
+        "nativeLatiasHelpDropsObserved": true,
+        "trueFullProcessColdRestart": true,
+        "partnerCount": 520,
+        "sleepHistoryCount": 21,
+        "runtimePartnerCount": 520,
+        "successfulBoots": 66,
+        "newHealingWaveNativeActivationObserved": false,
+        "noOriginalAppAccess": true,
+        "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+        "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+        "initialOverstrictWholeWorldAuditRetained": true
+      },
+      "nativeActivationVerified": false
     }
   },
   "next": [
-    "Continue 210-scenario iPhone gameplay ledger: 49 partial, 161 pending. Full game and final same-IPA regression remain unaccepted.",
-    "Verify a genuinely new measured sound-volume graph and separate microphone playback; do not treat synthetic backend graphs as real recordings.",
-    "Continue original gift claim, remaining items/evolution/team/skills, legacy photo reference, local premium toward notes; keep later maxima, official-save-copy and editor interfaces."
+    "Continue 211-scenario iPhone ledger: 49 partial, 162 pending; full game is not accepted.",
+    "Verify native Healing Wave activation and bonus pickup; implement remaining compound skills including Draco Meteor and Metronome without weakening immutable identities.",
+    "Continue new measured graph and separate clip playback, original gift claim, remaining items/evolution/team features, legacy photo reference, premium notes; preserve later maxima, official-save-copy and editor interfaces."
   ],
   "onlineResources": {
     "platform": "android",

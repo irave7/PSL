@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 39,
+  "fullGameAccepted": false,
+  "contract": {
+    "schemaVersion": 1,
+    "platform": "ios",
+    "client": "3.10.0-1614",
+    "candidate": 39,
+    "effect": "HealingWavePickup",
+    "nativeSkill": 35,
+    "effectType": 29,
+    "originalQuantities": {
+      "energyTenths": [
+        60,
+        80,
+        100,
+        130,
+        170,
+        220
+      ],
+      "additionalHelps": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "namedPartnerAdditionalHelps": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "nativeTarget": {
+      "maximumTargets": 2,
+      "signed64IndividualArray": true,
+      "rawEnergyField": "val",
+      "namedPartnerFlag": "add_pickup_effect:Int64"
+    },
+    "targetSelectionPolicy": "local uniform without replacement; not recovered official server selection probabilities",
+    "frozenTeamAndTargetsPersisted": true,
+    "energyAndHelpReceiptAtomic": true,
+    "bonusHelpsDoNotRerollSkills": true,
+    "uncollectedItemsUseExistingPickupFlow": true,
+    "historicalHitsWithoutTeamProvenanceNotRetargeted": true,
+    "privateOriginalDisassemblyPublished": false
+  },
+  "tests": {
+    "focusedRelated": 61,
+    "newHealingTests": 11,
+    "sharedService": 1038,
+    "sharedServiceSeconds": 109.774,
+    "ios": 56,
+    "iosSeconds": 7.968,
+    "assertionFailures": 0,
+    "existingResourceWarnings": true
+  },
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137140216,
+    "ipaSha256": "2b6132f718ed4df8759f4cfef6fb2410ad352bb91befce424fb54029eb31a87a",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 111,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "packagedRuntime": {
+    "first": {
+      "candidate": 39,
+      "phase": "first",
+      "exactSignedRuntimeStart": true,
+      "nativeWireHttpHealingWave": true,
+      "naturalLocalSkillDrawsOnly": true,
+      "onlyPrivateCopyTimeAdvanced": true,
+      "namedPartnerBonusAndEnergyAndUncollectedItemsVerified": true,
+      "allOtherPanelsAnd520IdentitiesAnd21HistoriesPreserved": true,
+      "separateProcessRestartAndRetryExactlyOnce": false,
+      "sourcePairedBackupUnchanged": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    },
+    "restart": {
+      "candidate": 39,
+      "phase": "restart",
+      "exactSignedRuntimeStart": true,
+      "nativeWireHttpHealingWave": true,
+      "naturalLocalSkillDrawsOnly": true,
+      "onlyPrivateCopyTimeAdvanced": true,
+      "namedPartnerBonusAndEnergyAndUncollectedItemsVerified": true,
+      "allOtherPanelsAnd520IdentitiesAnd21HistoriesPreserved": true,
+      "separateProcessRestartAndRetryExactlyOnce": true,
+      "sourcePairedBackupUnchanged": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    }
+  },
+  "nativeUpdate": {
+    "candidate": 39,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeColdRestart": {
+    "candidate": 39,
+    "ownBundleOnly": true,
+    "originalCampObserved": true,
+    "nativeLatiasHelpDropsObserved": true,
+    "trueFullProcessColdRestart": true,
+    "partnerCount": 520,
+    "sleepHistoryCount": 21,
+    "runtimePartnerCount": 520,
+    "successfulBoots": 66,
+    "newHealingWaveNativeActivationObserved": false,
+    "noOriginalAppAccess": true,
+    "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+    "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+    "initialOverstrictWholeWorldAuditRetained": true
+  },
+  "pending": [
+    "Native natural Healing Wave activation and bonus item pickup",
+    "Other complex skills including Draco Meteor and Metronome",
+    "Final same-IPA regression of the complete gameplay ledger"
+  ],
+  "qaProcedureCorrections": [
+    "First packaged QA read the wrong native response field; corrected helper and reran in a fresh copy.",
+    "Initial whole-world cold-save equality rejected the normal login timestamp; independently verified its single exact journal and all other world tables."
+  ]
+}
