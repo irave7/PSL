@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C46 own-only install preserves every paired world/help table. Original title/camp184962/shiny Drifblim model/full cold restart verified. All520panels,21histories,inventories,teams,recipes,stock,identity,skill receipts/help consumption/bonus rows/mirrors preserved; only login time and exact journal changed after cold. No new400/503. C45 native Ghost filter/empty-slot Drifblim add/Team3 activation succeeded; original Team2 configuration retained. Stockpile animation still waits for natural hit; full game not accepted.",
+      "verificationScope": "C46 own-only install preserves every paired world/help table. Original title/camp184962/shiny Drifblim model/full cold restart verified. All520panels,21histories,inventories,teams,recipes,stock,identity,skill receipts/help consumption/bonus rows/mirrors preserved; only login time and exact journal changed after cold. No new400/503. C45 native Ghost filter/empty-slot Drifblim add/Team3 activation succeeded; original Team2 configuration retained. Stockpile animation still waits for natural hit; full game not accepted. Additional native Drifblim first ordinary pickup:2Bluk berries at279each; normal cooking-choice entry flushes one EatBerry, no meal/food spent; final185520/emptybox and discovery2 preserved after cold. No panel/count/skill receipt changes and no repeat pickup/eating.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1029,7 +1029,8 @@
       "nativeNaturalStrengthSkillVerifiedCandidate": 43,
       "nativeSameLevelFourSourceBerryQueueVerifiedCandidate": 44,
       "nativeStockpileModelObserved": true,
-      "nativeStockpileActivationObserved": false
+      "nativeStockpileActivationObserved": false,
+      "nativeOrdinaryDrifblimBerryPickupAndColdVerifiedCandidate": 46
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -2771,7 +2772,26 @@
         "fullColdRestartPreserved": true,
         "stockpileActivationObserved": false
       },
-      "nativeActivationVerified": false
+      "nativeActivationVerified": false,
+      "nativeOrdinaryDrifblim": {
+        "candidate": 46,
+        "nativeOriginalDrifblimBodyDropAndTwoBlukBerriesPicked": true,
+        "noForcedHitOrPhoneClockChange": true,
+        "earnedQuantity": 2,
+        "sourceLevel": 70,
+        "energyPerBerry": 279,
+        "nativeFirstNewBlukToastObserved": true,
+        "berryHistoryCountAndFirstDateDurable": true,
+        "ordinaryPickupDoesNotIncrementStockpileOrAnyPanel": true,
+        "all520Panels21HistoriesAndSkillReceiptsPreserved": true,
+        "nativeDeferredPreviewRetainedExactTwoEarnedBerries": true,
+        "normalCookingChoiceEntryFlushesOneEatReceipt": true,
+        "foodOrMealConsumed": false,
+        "finalAuthoritativeStrength": 185520,
+        "nativeStockpileSkillActivationObserved": false,
+        "coldRestartVerified": true,
+        "officialAppAccessed": false
+      }
     }
   },
   "next": [

@@ -169,5 +169,24 @@
     "Official hidden branch probability and server cap branch are not verified",
     "Restore original active Team2 after natural Stockpile verification; its configuration remains intact",
     "Remaining complete gameplay ledger and final regression on same delivered IPA"
-  ]
+  ],
+  "nativeOrdinaryDrifblim": {
+    "candidate": 46,
+    "nativeOriginalDrifblimBodyDropAndTwoBlukBerriesPicked": true,
+    "noForcedHitOrPhoneClockChange": true,
+    "earnedQuantity": 2,
+    "sourceLevel": 70,
+    "energyPerBerry": 279,
+    "nativeFirstNewBlukToastObserved": true,
+    "berryHistoryCountAndFirstDateDurable": true,
+    "ordinaryPickupDoesNotIncrementStockpileOrAnyPanel": true,
+    "all520Panels21HistoriesAndSkillReceiptsPreserved": true,
+    "nativeDeferredPreviewRetainedExactTwoEarnedBerries": true,
+    "normalCookingChoiceEntryFlushesOneEatReceipt": true,
+    "foodOrMealConsumed": false,
+    "finalAuthoritativeStrength": 185520,
+    "nativeStockpileSkillActivationObserved": false,
+    "coldRestartVerified": true,
+    "officialAppAccessed": false
+  }
 }
