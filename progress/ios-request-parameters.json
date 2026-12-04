@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "status": "signed-mac-verified-awaiting-phone",
+  "nativeUiOnboardingObserved": true,
+  "failureBeforeFix": {
+    "uiCode": "-000002",
+    "route": "/kws/verify-request",
+    "httpStatus": 400,
+    "decodedParameterType": "null"
+  },
+  "cause": "Release SetData fills pmc only; NeedEncrypt=false makes GetPMC return null while pmp remains null.",
+  "fix": {
+    "nativeRequestSerializer": "Original request MakePlainJson via its verified iOS virtual method slot",
+    "parameterContainer": "JSON string in pmc",
+    "localServiceDecoder": true,
+    "preservesNativeInt64Ids": true,
+    "originalAuthenticationEnvelopeRetained": false,
+    "originalGameUiChanged": false
+  },
+  "validation": {
+    "relatedTestsPassed": 45,
+    "packagedStartupRequestsHttp200": 5,
+    "signedAudit": {
+      "schemaVersion": 1,
+      "scope": "mac-static-independent-original-ui-audit",
+      "bundleIdentifier": "io.pokesleepsgp.psl",
+      "signedAndStrictlyVerified": true,
+      "machOBinaries": 73,
+      "resolvedDependencies": 225,
+      "allNativeBinariesArm64AndClear": true,
+      "zipMatchesSignedTree": true,
+      "independentKeychainEntitlements": true,
+      "sharedOfficialCapabilities": false,
+      "originalLicenseFilesIncluded": false,
+      "originalFilesCheckedBeforeSigning": 904,
+      "ipaBytes": 122047323,
+      "ipaSha256": "cb7035244f73807b51c623cd068b147bfc4e75de4cf414f5504d46460811797f",
+      "originalUiExecutionVerified": false,
+      "playableGameVerified": false,
+      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+      "fullWorldIntegration": true,
+      "serviceModulesVerified": 99,
+      "commonDataFilesVerified": 8,
+      "synchronousPreMainGatePrepared": true,
+      "nativeUnkeyedCachePrepared": true,
+      "approvedAppIconApplied": true
+    }
+  },
+  "phoneFixVerified": false,
+  "fullGameAccepted": false,
+  "officialSaveCopyDeferred": true,
+  "originalAppLaunched": false,
+  "originalAppWritten": false,
+  "privateArtifactsPublished": false
+}

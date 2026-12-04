@@ -40,7 +40,7 @@
     "helperVerifiedOnPhone": true,
     "macPreparationComplete": true,
     "embeddedRuntimeProbeCompiled": true,
-    "phoneConnectionDeferred": true,
+    "phoneConnectionDeferred": false,
     "selectedStaticDeclarationClassesMatched": 11,
     "iosNativeIntegrationVerified": false,
     "iosSaveCompatibilityVerified": false,
@@ -54,12 +54,12 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/2026-12-04-ios-local-world-resources.md",
+    "progressDocument": "progress/2026-12-04-ios-request-parameters.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
-    "phoneCurrentlyRequired": false,
+    "phoneCurrentlyRequired": true,
     "privateOriginalUiIntegrationIpaBuilt": true,
-    "originalUiIntegrationExecuted": false,
+    "originalUiIntegrationExecuted": true,
     "playableGame": false,
     "phoneProbe": {
       "schemaVersion": 1,
@@ -95,12 +95,18 @@
       "independentKeychainEntitlements": true,
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
-      "originalFilesCheckedBeforeSigning": 907,
-      "ipaBytes": 121194203,
-      "ipaSha256": "fd52beed4e7567c395c3f9d14ad2f98392469ac72d63e66e1714aac812b56e84",
+      "originalFilesCheckedBeforeSigning": 904,
+      "ipaBytes": 122047323,
+      "ipaSha256": "cb7035244f73807b51c623cd068b147bfc4e75de4cf414f5504d46460811797f",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
-      "serviceMode": "synthetic-empty-world-integration-gate"
+      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+      "fullWorldIntegration": true,
+      "serviceModulesVerified": 99,
+      "commonDataFilesVerified": 8,
+      "synchronousPreMainGatePrepared": true,
+      "nativeUnkeyedCachePrepared": true,
+      "approvedAppIconApplied": true
     },
     "simulator": {
       "originalDeviceBinaryCanRunDirectly": false,
@@ -150,13 +156,38 @@
       "completeIosDownloadVerified": false,
       "iosAppDownloadTransportImplemented": false
     },
-    "sourceChangesNotYetInSignedGameIpa": true
+    "sourceChangesNotYetInSignedGameIpa": false,
+    "onboarding": {
+      "nativeOriginalUiObserved": true,
+      "newGameBlockedByError": "-000002",
+      "actualKwsHttpStatusBeforeFix": 400,
+      "actualRequestParametersBeforeFix": "null",
+      "causeStaticallyConfirmed": true,
+      "fixSigned": true,
+      "fixInstalledOnPhone": false,
+      "macPackagedRegisterAndLoginHttp200": true,
+      "relatedTestsPassed": 45
+    },
+    "branding": {
+      "displayName": "PSLocal",
+      "iconExplicitlyApproved": true,
+      "approvedIconInstalled": true,
+      "otherOriginalUiFilesPreserved": true
+    },
+    "officialSaveCopy": {
+      "implemented": false,
+      "priority": "deferred-until-new-game-playable",
+      "contract": "read-only-export-to-new-independent-local-save",
+      "officialTransferCodesUsed": false,
+      "sharedDocumentsReadOnlyInventory": true,
+      "officialSaveContentsRead": false
+    }
   },
   "next": [
-    "Package reviewed iOS local-world runtime, independent cache format and complete required common data",
-    "Obtain actual iOS resource configuration/catalog; verify direct official static CDN or read-only original cache source",
-    "Verify original UI native startup and normal gameplay on iPhone when the integration gate is ready",
-    "Implement read-only official save-copy entry and complete full-game acceptance; editor interfaces remain reserved"
+    "Install request-parameter fix during coordinated manual-test handoff; verify native new-game startup",
+    "Obtain actual iOS resource configuration/catalog and implement verified downloads",
+    "Complete original-UI local gameplay and restart-save acceptance on iPhone",
+    "Resume read-only official-save-copy import after normal new-game flow works; editor remains deferred"
   ],
   "onlineResources": {
     "platform": "android",
