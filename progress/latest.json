@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-fusion-C44-20261205.md",
+    "progressDocument": "progress/ios-moonlight-C45-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 44,
+      "candidate": 45,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137148290,
-      "ipaSha256": "03aa5ff13955f818cbd3c81e2a470a42d7ad1ec5a7592ea950783a2e861db678",
+      "ipaBytes": 137152129,
+      "ipaSha256": "c0988456bf138aa034c219bd685cfd9b83800c9afc1931aecf8c0f525fee5259",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 115,
+      "serviceModulesVerified": 117,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C44 fusion skills pass1075service/56iOS and exact signed native-wire HTTP/separate restart/retry. Own iPhone camp/menu/cold verified; fusion animations and full gameplay/final same-IPA regression incomplete.",
+      "currentBlock": "C45 Moonlight passes1089service/56iOS and exact signed native-wire HTTP with natural local secondary success/miss and separate restart/retry. Own iPhone camp/menu/automatic2250/cold verified. Moonlight animation, official hidden secondary odds and remaining full gameplay/final same-IPA regression incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 44,
+      "candidate": 45,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,13 +568,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137148290,
-      "ipaSha256": "03aa5ff13955f818cbd3c81e2a470a42d7ad1ec5a7592ea950783a2e861db678",
+      "ipaBytes": 137152129,
+      "ipaSha256": "c0988456bf138aa034c219bd685cfd9b83800c9afc1931aecf8c0f525fee5259",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 115,
+      "serviceModulesVerified": 117,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 44,
+      "candidate": 45,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,13 +599,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137148290,
-      "ipaSha256": "03aa5ff13955f818cbd3c81e2a470a42d7ad1ec5a7592ea950783a2e861db678",
+      "ipaBytes": 137152129,
+      "ipaSha256": "c0988456bf138aa034c219bd685cfd9b83800c9afc1931aecf8c0f525fee5259",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 115,
+      "serviceModulesVerified": 117,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 44,
-    "installedCandidate": 44,
+    "latestSignedCandidate": 45,
+    "installedCandidate": 45,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -993,7 +993,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 44,
+      "candidate": 45,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C44 own-only install preserves paired world/help tables; original title, camp, automatic1125, menu roundtrip and full cold save verified. All520complete panels/21histories/inventory/team/recipe/stock/identity/berry discovery and helping claims/bonus rows/skill mirrors preserved, only normal login timestamp/journal. No new400/503. Three fusion skill original iPhone animations remain pending; full game is not accepted. Native four-source79berries at375each, separate1125automatic gain, final180462/emptybox and rank345 reward verified; native normal cooking-entry flush commits pending queue without meal/food use. Full cold preserves stock/energy/receipts; new sleep tips8/44 separately journaled. Different production levels remain pending.",
+      "verificationScope": "C45 own-only install preserves every paired world/help table. Native original title/camp/normal automatic2250/menu return and cold camp182712 verified. All520complete panels,21histories,inventories,teams,recipes,stock,identity,skill receipts/help consumption/bonus rows/mirrors preserved; only login time and its exact journal changed after cold. No new400/503. Moonlight native animation remains pending; full game not accepted. C44 four-source berry queue proof retained separately.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1056,14 +1056,14 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 213,
+      "scenarios": 214,
       "apkReferenceTopics": 114,
-      "additionalBranches": 99,
-      "pending": 158,
+      "additionalBranches": 100,
+      "pending": 159,
       "partial": 55,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 44,
+    "lastNativeGameplayVerifiedCandidate": 45,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -2518,12 +2518,131 @@
         "separateNativeColdTipRegistrationPreservesOldTipsAndAdds8And44": true,
         "originalAppAccessed": false
       }
+    },
+    "moonlight": {
+      "document": "progress/ios-moonlight-C45-20261205.json",
+      "candidate": 45,
+      "contract": {
+        "schemaVersion": 1,
+        "platform": "ios",
+        "client": "3.10.0-1614",
+        "candidate": 45,
+        "nativeSkill": 17,
+        "effectType": 16,
+        "selfQuantities": [
+          120,
+          162,
+          212,
+          266,
+          336,
+          434
+        ],
+        "secondaryQuantities": [
+          63,
+          77,
+          101,
+          130,
+          172,
+          228
+        ],
+        "selfQuantitySource": "pokemon_main_skills",
+        "secondaryQuantitySource": "main_skill_power_charge2",
+        "nativeTargets": {
+          "cPid": "one decimal individual ID string",
+          "oPids": "empty or one exact signed Int64 array"
+        },
+        "natureAndCap": "Separate original nature correction and active decay per recipient; local cap1500 tenths",
+        "secondaryLottery": "Explicit independent local half-chance followed by uniform non-caster teammate selection; NOT recovered official probability",
+        "originVsMetronome": "Metronome carries chosen effective skill as root id; actSk wrapper NOT enabled by assumption",
+        "oldForecastUpgrade": "Only same saved complete cohort, future only, all item/hit/time/identity fields retained",
+        "contextClock": "Frozen initial draw_time retained through future helping deadline changes",
+        "atomicity": "Both energy rewards and skill claim commit in one world transaction; durable outbox recovery",
+        "nativeUiVerified": false
+      },
+      "tests": {
+        "focusedRelated": 98,
+        "newMoonlightTests": 14,
+        "sharedService": 1089,
+        "sharedServiceSeconds": 111.773,
+        "ios": 56,
+        "iosSeconds": 8.635,
+        "assertionFailures": 0,
+        "existingResourceWarnings": true
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 45,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "existingFullPanelSelectedViaNativeTeamWire": true,
+          "nativeDecimalCasterAndExactInt64OtherArray": true,
+          "naturalLocalSecondarySuccessAndMissBothObserved": true,
+          "officialProbabilityRecovered": false,
+          "originalTwoAmountTablesAndEachRecipientNatureDecayAndCapVerified": true,
+          "oneAtomicReceiptPerActivation": true,
+          "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": false,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        },
+        "restart": {
+          "candidate": 45,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "existingFullPanelSelectedViaNativeTeamWire": true,
+          "nativeDecimalCasterAndExactInt64OtherArray": true,
+          "naturalLocalSecondarySuccessAndMissBothObserved": true,
+          "officialProbabilityRecovered": false,
+          "originalTwoAmountTablesAndEachRecipientNatureDecayAndCapVerified": true,
+          "oneAtomicReceiptPerActivation": true,
+          "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": true,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        }
+      },
+      "nativeUpdate": {
+        "candidate": 45,
+        "installed": true,
+        "ownBundleOnly": true,
+        "backupPairedIntegrity": true,
+        "worldTablesAndIdentityPreservedExceptBootCounter": true,
+        "helpingTablesPreserved": true,
+        "originalAppLaunchedOrWritten": false,
+        "launched": true
+      },
+      "nativeColdRestart": {
+        "candidate": 45,
+        "ownBundleOnly": true,
+        "originalCampObserved": true,
+        "nativeOriginalCampObserved": true,
+        "trueFullProcessColdRestart": true,
+        "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+        "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+        "noNewHttp400Or503": true,
+        "newMoonlightNativeActivationObserved": false,
+        "actualNativePowerPillowClockCompoundScenarioObserved": false,
+        "originalAppAccessed": false,
+        "helpConsumptionClaimsSkillMirrorsAndBonusRowsPreserved": true
+      },
+      "nativeCamp": {
+        "originalTitleCampAndMenuReturnObserved": true,
+        "normalAutomaticHelpingGainObserved": 2250,
+        "originalCampStrengthAfter": 182712
+      },
+      "nativeMoonlightAnimationVerified": false
     }
   },
   "next": [
-    "Continue213-scenario iPhone ledger:55partial/158pending; full game not accepted.",
-    "Verify original iPhone fusion, typed Berry Burst/Draco animation; Healing Wave full result text and power-recovery combination. Continue remaining complex skills.",
-    "Verify new measured sound graph/clip playback, daily gift, evolution/items/team and remaining full gameplay. Final regression uses same delivered IPA; preserve later maxima, official-save-copy and editor interfaces."
+    "Continue214-scenario iPhone ledger:55partial/159pending; full game not accepted.",
+    "Verify Moonlight original native success/miss and fusion/typed Berry Burst/Draco animation. Moonlight secondary50% is explicit local policy, not official recovered odds; Metronome eligibility and origin/effective identity remain unfinished.",
+    "Verify measured audio, daily gift, teams/growth/items and remaining ordinary gameplay. Final regression uses same delivered IPA; preserve later maxima, official-save-copy and editor interfaces."
   ],
   "onlineResources": {
     "platform": "android",

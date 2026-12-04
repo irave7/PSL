@@ -4,12 +4,12 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 44,
-  "lastNativeVerifiedCandidate": 44,
-  "candidateUnderVerification": 44,
+  "installedCandidate": 45,
+  "lastNativeVerifiedCandidate": 45,
+  "candidateUnderVerification": 45,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 158,
+    "pending": 159,
     "partial": 55
   },
   "acceptanceGates": [
@@ -4613,6 +4613,26 @@
         "ios-fusion-C44-20261205.json"
       ],
       "note": "C44補原版effect26/31/33，1075服務/56iOS與簽名包私有副本原版隊伍HTTP/自然3技能/重啟重送通過。真機只驗原版營地、正常自動幫忙、選單往返及全資料冷重啟；不能當成這三種技能的原版動畫已驗。"
+    },
+    {
+      "id": "D099",
+      "group": "skills",
+      "title": "月光自身及額外隊友回復",
+      "operation": "原版營地→月光伙伴自然命中→自身／額外目標動畫→重啟核對",
+      "expected": "兩張原版數量表分別按接受者性格修正，目標與抽選固定，150活力上限及收據一次保存。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C45-backend-and-exact-signed-HTTP-native-moonlight-animation-pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C45-concurrency-rollback-mirror-crash-clock-retime-and-process-retry",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-moonlight-C45-20261205.json"
+      ],
+      "note": "C45補原版effect16雙目標格式與六級兩組數量，額外回復50%為明列本機策略而非官方已核實機率。1089服務/56iOS及簽名包自然成功／未成功HTTP與獨立重啟通過；真機營地／正常2250幫忙／冷重啟保持520伙伴21歷史，月光動畫待驗。"
     }
   ],
   "routeInventory": {
