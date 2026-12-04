@@ -76,7 +76,9 @@
   "nativeTypeUi": {
     "layoutObserved": false,
     "selectionObserved": false,
-    "status": "awaiting-manual-navigation-after-mirroring-noWindowsAvailable"
+    "status": "failed-native-first-use-replaced-by-C30",
+    "firstUseCrashReproduced": true,
+    "fixedInCandidate": 30
   },
   "firstResearchNativeEvidence": "ios-manual-research-C26-20261204.json",
   "packagedFirst": {

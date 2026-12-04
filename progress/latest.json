@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-manual-sleep-type-C27-20261204.md",
+    "progressDocument": "progress/ios-manual-sleep-type-C30-20261204.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -96,8 +96,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137116894,
-      "ipaSha256": "bb906858c8a904f1de8600952aaa28b5ac455654cd5b0485369984c4b720f1eb",
+      "ipaBytes": 137117834,
+      "ipaSha256": "82e0ec78ddd4745ba5fe83ae015e85a8413f40359be8c7caa14f21b70560d8c1",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -172,7 +172,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "Candidate27 installed and booted, original manual first research completed in C26. Mirroring automatic clicks return noWindowsAvailable; awaiting manual navigation for native type-row validation.",
+      "currentBlock": "C30 settings crash and type hit regions fixed and verified. Continue second manual research; mirrored time wheel does not respond to supported scrolling, and new photo persistence is incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -617,7 +617,7 @@
     },
     "latestSignedCandidateInstalled": true,
     "latestSignedCandidate": 24,
-    "installedCandidate": 27,
+    "installedCandidate": 30,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -992,25 +992,23 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 26,
-      "installedCandidate": 27,
+      "candidate": 30,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 519,
-      "originalManualDescriptionAndTimePickersObserved": true,
-      "firstManualResearchNativeObserved": true,
-      "researchSleepMinutes": 480,
-      "researchScore": 94,
-      "researchVisitors": 5,
-      "recruitedPartners": 1,
-      "feedingAndCompletionUserAssisted": true,
+      "originalCampAndMenusObserved": true,
+      "campEnergy": 28464,
+      "originalManualTimeFormObserved": true,
+      "firstUseTypePreferenceCrashFixed": true,
+      "allThreeNativeTypeChoicesCorrectlySelected": true,
+      "selectionRememberedAcrossUpdateAndProcessRestart": true,
       "pairedWorldAndHelpPreservedOnUpdate": true,
-      "newPartnerPreservedInCandidate27Boot": true,
-      "originalTitleCandidate27Observed": true,
-      "sleepTypeUiCandidate27Observed": false,
+      "fullGameAccepted": false,
+      "firstNativeManualResearchEvidenceCandidate": 26,
+      "secondNativeManualResearchVerified": false,
+      "newResearchPhotoPersistenceVerified": false,
       "officialAppOperated": false,
-      "androidOperated": false,
-      "fullGameAccepted": false
+      "androidOperated": false
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1038,11 +1036,11 @@
       "scenarios": 207,
       "apkReferenceTopics": 114,
       "additionalBranches": 93,
-      "partial": 21,
-      "pending": 186,
+      "partial": 22,
+      "pending": 185,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 26,
+    "lastNativeGameplayVerifiedCandidate": 30,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1181,7 +1179,7 @@
       }
     },
     "manualSleepResearch": {
-      "candidate": 27,
+      "candidate": 30,
       "originalTimeForm": true,
       "floatingEntryRemoved": true,
       "forgotMeasurementWordingRemoved": true,
@@ -1193,7 +1191,7 @@
       },
       "selectionStoredLocally": true,
       "nativeFirstResearchVerifiedCandidate": 26,
-      "nativeTypeSelectionVerified": false,
+      "nativeTypeSelectionVerified": true,
       "nativeSecondResearchVerified": false,
       "packagedFirst": {
         "phase": "first",
@@ -1239,20 +1237,22 @@
         "sourceBackupsUnchanged": true
       },
       "tests": {
-        "sharedFullSuite": 970,
-        "sharedRuntimeSeconds": 107.115,
-        "ios": 47,
-        "iosRuntimeSeconds": 5.46,
-        "existingResourceWarningsObserved": true,
-        "assertionFailures": 0
+        "ios": 52,
+        "iosSeconds": 6.799,
+        "nativeFoundationPreferenceTests": 5,
+        "previousFullServiceSuite": 970,
+        "fullServiceSeconds": 107.115,
+        "all104PackagedBackendModulesByteIdenticalToThatTestedBaseline": true
       },
-      "document": "progress/ios-manual-sleep-type-C27-20261204.md"
+      "document": "progress/ios-manual-sleep-type-C30-20261204.md",
+      "firstUseCrashFixed": true,
+      "typeHitRegionsFixed": true
     }
   },
   "next": [
-    "Validate candidate27 inline sleep-type row in the original time form after manual navigation; then finish the second native research and cold restart.",
-    "Persist new original research photos and verify history reload from authoritative local media.",
-    "Continue the 207-scenario native ledger; normal gameplay acceptance precedes requested maximums and editor settings."
+    "Continue native second manual research and resolve time-wheel interaction without changing the original UI.",
+    "Correct the inherited second-entry reward warning and persist new research photos with atomic local history.",
+    "Continue all 207 native gameplay scenarios; complete ordinary gameplay before requested maximums and editor settings."
   ],
   "onlineResources": {
     "platform": "android",
