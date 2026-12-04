@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-moonlight-C45-20261205.md",
+    "progressDocument": "progress/ios-stockpile-C46-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 45,
+      "candidate": 46,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137152129,
-      "ipaSha256": "c0988456bf138aa034c219bd685cfd9b83800c9afc1931aecf8c0f525fee5259",
+      "ipaBytes": 137159819,
+      "ipaSha256": "4bf8da8be77d132129806f4c3b862d219b854532ea3f18cecdd92eb8445f4432",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 117,
+      "serviceModulesVerified": 119,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C45 Moonlight passes1089service/56iOS and exact signed native-wire HTTP with natural local secondary success/miss and separate restart/retry. Own iPhone camp/menu/automatic2250/cold verified. Moonlight animation, official hidden secondary odds and remaining full gameplay/final same-IPA regression incomplete.",
+      "currentBlock": "C46 Stockpile passes1113service/56iOS and exact signed natural two-slot bank/stock-then-release/restart/retry. Original team preparation, Drifblim model, camp and full cold save verified. Actual Stockpile/SpitUp animations, official hidden odds/cap branch and full gameplay/final same-IPA regression remain incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 45,
+      "candidate": 46,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,13 +568,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137152129,
-      "ipaSha256": "c0988456bf138aa034c219bd685cfd9b83800c9afc1931aecf8c0f525fee5259",
+      "ipaBytes": 137159819,
+      "ipaSha256": "4bf8da8be77d132129806f4c3b862d219b854532ea3f18cecdd92eb8445f4432",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 117,
+      "serviceModulesVerified": 119,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 45,
+      "candidate": 46,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,13 +599,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137152129,
-      "ipaSha256": "c0988456bf138aa034c219bd685cfd9b83800c9afc1931aecf8c0f525fee5259",
+      "ipaBytes": 137159819,
+      "ipaSha256": "4bf8da8be77d132129806f4c3b862d219b854532ea3f18cecdd92eb8445f4432",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 117,
+      "serviceModulesVerified": 119,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 45,
-    "installedCandidate": 45,
+    "latestSignedCandidate": 46,
+    "installedCandidate": 46,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -993,7 +993,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 45,
+      "candidate": 46,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C45 own-only install preserves every paired world/help table. Native original title/camp/normal automatic2250/menu return and cold camp182712 verified. All520complete panels,21histories,inventories,teams,recipes,stock,identity,skill receipts/help consumption/bonus rows/mirrors preserved; only login time and its exact journal changed after cold. No new400/503. Moonlight native animation remains pending; full game not accepted. C44 four-source berry queue proof retained separately.",
+      "verificationScope": "C46 own-only install preserves every paired world/help table. Original title/camp184962/shiny Drifblim model/full cold restart verified. All520panels,21histories,inventories,teams,recipes,stock,identity,skill receipts/help consumption/bonus rows/mirrors preserved; only login time and exact journal changed after cold. No new400/503. C45 native Ghost filter/empty-slot Drifblim add/Team3 activation succeeded; original Team2 configuration retained. Stockpile animation still waits for natural hit; full game not accepted.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1027,7 +1027,9 @@
       "nativeTeamRoundTripWithCandyMarkerVerified": true,
       "newHealingWaveNativeUiVerified": true,
       "nativeNaturalStrengthSkillVerifiedCandidate": 43,
-      "nativeSameLevelFourSourceBerryQueueVerifiedCandidate": 44
+      "nativeSameLevelFourSourceBerryQueueVerifiedCandidate": 44,
+      "nativeStockpileModelObserved": true,
+      "nativeStockpileActivationObserved": false
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1056,14 +1058,14 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 214,
+      "scenarios": 215,
       "apkReferenceTopics": 114,
-      "additionalBranches": 100,
-      "pending": 159,
-      "partial": 55,
+      "additionalBranches": 101,
+      "pending": 158,
+      "partial": 57,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 45,
+    "lastNativeGameplayVerifiedCandidate": 46,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -2637,11 +2639,144 @@
         "originalCampStrengthAfter": 182712
       },
       "nativeMoonlightAnimationVerified": false
+    },
+    "stockpile": {
+      "document": "progress/ios-stockpile-C46-20261205.json",
+      "candidate": 46,
+      "contract": {
+        "nativeSkill": 15,
+        "effectType": 14,
+        "levels": 7,
+        "incrementRows": 70,
+        "base": [
+          600,
+          853,
+          1177,
+          1625,
+          2243,
+          3099,
+          4502
+        ],
+        "strengthAtTen": [
+          12120,
+          17231,
+          23776,
+          32827,
+          45309,
+          62600,
+          90940
+        ],
+        "calculation": "Original main-skill base plus prefix sum of original per-count increments; float32 field multiplier then ceil",
+        "nativeWire": "st:Int32 (1=release),cnt:Int32,ene:Int32; stockpile grants no immediate energy",
+        "panelCounter": "skPm.eSCnt; preserve exSkId and mCFoTm",
+        "probability": "Explicit independent local25%release/75%stockpile; not recovered official server odds",
+        "cap": "Local compatibility forces release after ten; native UI models ten counts, original server cap branch still needs actual validation",
+        "forecast": "Real conditional native previews share carry/bank/pity gates and frozen branch; never commit count or grant energy",
+        "bank": "Only earned eligible banked hits receive immutable sequential transition contexts; second before equals first after",
+        "receipt": "Count,strength,claim and receipt in one world transaction; helping mirror grants no duplicate reward",
+        "bonus": "Natural and Hisui bonus transitions share one chronological chain; explicitly deferred bonus is not a native null placeholder",
+        "bonusCollision": "Use a later unused second after issued normal identities; unresolved until due and original strict time<now",
+        "reset": "World team transaction resets only departing individuals; retained/reordered/inactive-team members keep counters",
+        "clock": "Initial lottery time and digest survive helping deadline changes; first legacy choice frozen once",
+        "privateOriginalInstructionsPublished": false,
+        "nativeActivationVerified": false
+      },
+      "tests": {
+        "newStockpileTests": 24,
+        "sharedService": 1113,
+        "sharedServiceSeconds": 113.013,
+        "ios": 56,
+        "iosSeconds": 7.958,
+        "assertionFailures": 0,
+        "existingResourceWarnings": true
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 46,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "existingNativeSelectedDrifblimPanelUsedWithoutEditing": true,
+          "naturalTwoSlotBatchAndStockThenRelease": true,
+          "originalCumulativeMasterQuantitiesAndFloat32FieldGainVerified": true,
+          "onlyCommittedCountAndUpdateTimeChangeOnActor": true,
+          "allOther519PanelsAnd21HistoriesPreserved": true,
+          "countStrengthClaimsAndReceiptAtomic": true,
+          "sourcePairedBackupUnchanged": true,
+          "separateProcessRestartAndOldRetryExactlyOnce": false,
+          "localQuarterReleasePolicyNotOfficialVerifiedOdds": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false,
+          "allTenPriorFutureSequencesTimesItemsAndRawHitsPreserved": true
+        },
+        "restart": {
+          "candidate": 46,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "existingNativeSelectedDrifblimPanelUsedWithoutEditing": true,
+          "naturalTwoSlotBatchAndStockThenRelease": true,
+          "originalCumulativeMasterQuantitiesAndFloat32FieldGainVerified": true,
+          "onlyCommittedCountAndUpdateTimeChangeOnActor": true,
+          "allOther519PanelsAnd21HistoriesPreserved": true,
+          "countStrengthClaimsAndReceiptAtomic": true,
+          "sourcePairedBackupUnchanged": true,
+          "separateProcessRestartAndOldRetryExactlyOnce": true,
+          "localQuarterReleasePolicyNotOfficialVerifiedOdds": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        }
+      },
+      "nativeUpdate": {
+        "candidate": 46,
+        "installed": true,
+        "ownBundleOnly": true,
+        "backupPairedIntegrity": true,
+        "worldTablesAndIdentityPreservedExceptBootCounter": true,
+        "helpingTablesPreserved": true,
+        "originalAppLaunchedOrWritten": false,
+        "launched": true
+      },
+      "nativeColdRestart": {
+        "candidate": 46,
+        "ownBundleOnly": true,
+        "originalCampObserved": true,
+        "nativeOriginalCampObserved": true,
+        "trueFullProcessColdRestart": true,
+        "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+        "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+        "noNewHttp400Or503": true,
+        "newStockpileNativeActivationObserved": false,
+        "actualNativePowerPillowClockCompoundScenarioObserved": false,
+        "originalAppAccessed": false,
+        "helpConsumptionClaimsSkillMirrorsAndBonusRowsPreserved": true
+      },
+      "nativeTeamPreparation": {
+        "candidate": 45,
+        "originalBoxGhostTypeFilterObserved": true,
+        "originalEmptySlotAddAndTeamSwitchObserved": true,
+        "originalTeam2ConfigurationRetained": true,
+        "testTeam3PikachuAndShinyDrifblim": true,
+        "drifblimLevel": 70,
+        "drifblimSp": 8393,
+        "teamSp": 15720
+      },
+      "nativeCamp": {
+        "candidate": 46,
+        "originalTitleAndCampObserved": true,
+        "shinyDrifblimOriginalCampModelObserved": true,
+        "originalCampStrength": 184962,
+        "fullColdRestartPreserved": true,
+        "stockpileActivationObserved": false
+      },
+      "nativeActivationVerified": false
     }
   },
   "next": [
-    "Continue214-scenario iPhone ledger:55partial/159pending; full game not accepted.",
-    "Verify Moonlight original native success/miss and fusion/typed Berry Burst/Draco animation. Moonlight secondary50% is explicit local policy, not official recovered odds; Metronome eligibility and origin/effective identity remain unfinished.",
+    "Continue215-scenario iPhone ledger:57partial/158pending; full game not accepted.",
+    "Verify natural native Stockpile and SpitUp animation on prepared Team3, then restore original Team2. Current25%release and cap forcing are explicit local rules, not recovered official server proof. Continue other complex skills and Metronome eligibility/origin identity.",
     "Verify measured audio, daily gift, teams/growth/items and remaining ordinary gameplay. Final regression uses same delivered IPA; preserve later maxima, official-save-copy and editor interfaces."
   ],
   "onlineResources": {

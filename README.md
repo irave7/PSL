@@ -4,6 +4,7 @@ PSLocal standalone project progress. Full gameplay has not been accepted.
 
 - [Current platform status](progress/latest.json)
 - [iOS detailed gameplay ledger](progress/ios-gameplay-acceptance.md)
+- [C46 Stockpile bank, settlement and native cold regression](progress/ios-stockpile-C46-20261205.md)
 - [C45 Moonlight settlement and native cold regression](progress/ios-moonlight-C45-20261205.md)
 - [C44 fusion settlement, native berry queue and cold regression](progress/ios-fusion-C44-20261205.md)
 - [C43 durable berry discovery and native repeat/cold proof](progress/ios-berry-history-C43-20261205.md)

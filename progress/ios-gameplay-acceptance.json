@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 45,
-  "lastNativeVerifiedCandidate": 45,
-  "candidateUnderVerification": 45,
+  "installedCandidate": 46,
+  "lastNativeVerifiedCandidate": 46,
+  "candidateUnderVerification": 46,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 159,
-    "partial": 55
+    "pending": 158,
+    "partial": 57
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -168,13 +168,13 @@
       "title": "只替換一個隊伍欄位",
       "operation": "營地→寶可夢→編組隊伍→操作→返回營地",
       "expected": "完成「只替換一個隊伍欄位」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-empty-slot-add-team3-switch-C45-and-C46-cold",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-C46-team3-and-all520-panels-preserved",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -182,8 +182,10 @@
         "status": "partial",
         "note": "換隊服務已有測試；逐欄替換、取消及不同隊長組合待當版介面驗證。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-stockpile-C46-20261205.json"
+      ],
+      "note": "C45原版第3隊空欄加入異色隨風球並切換上場，盒子屬性篩選、模型及返回營地正常；第2隊配置保持。C46更新及完整冷重啟保留第3隊兩名伙伴與520完整面板，休息／上場活力全部邊界仍待另驗。"
     },
     {
       "id": "I008",
@@ -308,13 +310,13 @@
       "title": "重啟保留隊伍及在場 休息活力",
       "operation": "營地→寶可夢→編組隊伍→操作→返回營地",
       "expected": "完成「重啟保留隊伍及在場 休息活力」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-empty-slot-add-team3-switch-C45-and-C46-cold",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-C46-team3-and-all520-panels-preserved",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -322,8 +324,10 @@
         "status": "verified",
         "note": "在場活力衰減、退場凍結及回場恢復游標已實測，重啟無重複計入。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-stockpile-C46-20261205.json"
+      ],
+      "note": "C45原版第3隊空欄加入異色隨風球並切換上場，盒子屬性篩選、模型及返回營地正常；第2隊配置保持。C46更新及完整冷重啟保留第3隊兩名伙伴與520完整面板，休息／上場活力全部邊界仍待另驗。"
     },
     {
       "id": "I014",
@@ -4633,6 +4637,26 @@
         "ios-moonlight-C45-20261205.json"
       ],
       "note": "C45補原版effect16雙目標格式與六級兩組數量，額外回復50%為明列本機策略而非官方已核實機率。1089服務/56iOS及簽名包自然成功／未成功HTTP與獨立重啟通過；真機營地／正常2250幫忙／冷重啟保持520伙伴21歷史，月光動畫待驗。"
+    },
+    {
+      "id": "D100",
+      "group": "skills",
+      "title": "蓄力技能銀行、連續計數及釋放",
+      "operation": "原版營地→隨風球自然存兩次→連續蓄力／釋放→非零累積換隊→重啟核對",
+      "expected": "按原版逐次增量累加；預覽不提交計數，兩次依序，能量／個體計數／收據一起保存。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C46-backend-and-exact-signed-natural-two-bank-HTTP-native-animation-pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C46-clock-legacy-pity-Hisui-rollback-concurrency-and-independent-restart",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-stockpile-C46-20261205.json"
+      ],
+      "note": "C46補原版effect14累加表與skPm.eSCnt；25%釋放和10次後強制釋放明列本機策略，非官方已核實機率。1113服務/56iOS及簽名包自然雙次／蓄力後非零釋放／獨立重啟通過，iPhone完成模型／營地／冷重啟，實際技能動畫待自然命中。"
     }
   ],
   "routeInventory": {
