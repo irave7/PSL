@@ -40,7 +40,7 @@
     "helperVerifiedOnPhone": true,
     "macPreparationComplete": true,
     "embeddedRuntimeProbeCompiled": true,
-    "phoneConnectionDeferred": true,
+    "phoneConnectionDeferred": false,
     "selectedStaticDeclarationClassesMatched": 11,
     "iosNativeIntegrationVerified": false,
     "iosSaveCompatibilityVerified": false,
@@ -54,10 +54,10 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/2026-12-04-ios-packaged-chain-pause.md",
+    "progressDocument": "progress/2026-12-04-ios-complete-delivery.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
-    "phoneCurrentlyRequired": false,
+    "phoneCurrentlyRequired": true,
     "privateOriginalUiIntegrationIpaBuilt": true,
     "originalUiIntegrationExecuted": true,
     "playableGame": false,
@@ -154,10 +154,12 @@
         "officialGameplayApiUsed": false
       },
       "completeIosDownloadVerified": false,
-      "iosAppDownloadTransportImplemented": false,
+      "iosAppDownloadTransportImplemented": true,
       "actualIosTupleQualified": true,
       "iosActualIndexHttpStatus": 200,
-      "iosSampleVerified": true
+      "iosSampleVerified": true,
+      "completeIosResourceSourceVerified": true,
+      "macColdHttpsDeliveryVerified": true
     },
     "sourceChangesNotYetInSignedGameIpa": false,
     "onboarding": {
@@ -232,23 +234,18 @@
       },
       "iosResources": {
         "actualIosStaticTablesReadOnly": true,
-        "normalPackageListVerified": true,
-        "normalCdnIndexAndSampleDownloaded": true,
-        "originalCacheBundles": 7364,
-        "originalCacheBytes": 1402608178,
-        "normalSupplementFiles": 48,
-        "normalSupplementBytes": 151117242,
-        "normalSupplementFailures": 0,
+        "originalIosFiles": 8393,
+        "originalBodyBytes": 1628287916,
+        "allCurrentCatalogDependencies": 6896,
+        "missingCurrentCatalogDependencies": 0,
+        "initialRareGapsResolved": 43,
+        "initialRareMissing": 0,
+        "inAppResourceDeliveryImplemented": true,
+        "macColdHttpsDeliveryVerified": true,
+        "nativePhoneResourceDeliveryVerified": false,
         "sceneCount": 69,
         "sceneDependencyBundlesVerified": 923,
-        "sceneFailures": 0,
-        "dynamicBundlesOutsideOriginalCacheAndNormalIndex": 169,
-        "fullResourceCacheVerified": false,
-        "inAppResourceDeliveryImplemented": false,
-        "originalAccountDataRead": false,
-        "originalGameLaunchedOrWrittenByAgent": false,
-        "sceneNonzeroCatalogCrcVerified": 0,
-        "sceneVerificationScope": "UnityFS internal length and trusted original iOS source SHA-256; all relevant catalog CRC values are zero"
+        "newDynamicResourceBundlesHttpVerified": 169
       },
       "apkAcceptance": {
         "source": "acceptance-310-full.json",
@@ -543,11 +540,10 @@
         ]
       },
       "nextRequired": [
-        "Package and audit document+asset metadata with the iOS runtime",
-        "Provide verified lazy resource access without hashing 1.4GB in pre-main startup",
-        "Validate all first-launch HTTP/documents/catalog/normal+rare/message flows together",
-        "Run integrated native camp/team/skill/cooking/research/capture/restart acceptance",
-        "Resolve pending shared backend features and update each platform acceptance separately"
+        "Coordinate iPhone connection and back up only PSLocal save",
+        "Install candidate9 without clearing data and compare save retention",
+        "Verify original native documents/download/camp/help/team/skills/cooking/research/capture/restart",
+        "Resolve remaining shared gameplay and official-save-copy import"
       ]
     },
     "phoneOperationsRequireFreshCoordination": true,
@@ -589,8 +585,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 135139643,
-      "ipaSha256": "56fec0dc0fd599fc09b15ca7b9e865cd35f3a48bb8b512ed4fef385a2efacc05",
+      "ipaBytes": 136634374,
+      "ipaSha256": "dec9c5d2fea9064089fda868b2f172ea764b0e5164f215b96f500216c71fb5b6",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -600,18 +596,23 @@
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
       "approvedAppIconApplied": true,
-      "staticAssetMetadataFilesVerified": 15,
-      "originalDocumentFilesVerified": 10
+      "staticAssetMetadataFilesVerified": 16,
+      "originalDocumentFilesVerified": 10,
+      "nativeResourceTransportLinked": true,
+      "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": false,
-    "latestSignedCandidate": 6,
+    "latestSignedCandidate": 9,
     "installedCandidate": 5,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
-      "status": "mac-packaged-chain-verified-not-native-accepted",
+      "scope": "signed-ios-package-mac-cold-resource-delivery-and-restart",
       "fullGameAccepted": false,
-      "signedCandidate": {
+      "installedPhoneCandidate": 5,
+      "signedCandidate": 9,
+      "phoneQueriedOrChanged": false,
+      "signedAudit": {
         "schemaVersion": 1,
         "scope": "mac-static-independent-original-ui-audit",
         "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -624,8 +625,8 @@
         "sharedOfficialCapabilities": false,
         "originalLicenseFilesIncluded": false,
         "originalFilesCheckedBeforeSigning": 904,
-        "ipaBytes": 135139643,
-        "ipaSha256": "56fec0dc0fd599fc09b15ca7b9e865cd35f3a48bb8b512ed4fef385a2efacc05",
+        "ipaBytes": 136634374,
+        "ipaSha256": "dec9c5d2fea9064089fda868b2f172ea764b0e5164f215b96f500216c71fb5b6",
         "originalUiExecutionVerified": false,
         "playableGameVerified": false,
         "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -635,35 +636,16 @@
         "synchronousPreMainGatePrepared": true,
         "nativeUnkeyedCachePrepared": true,
         "approvedAppIconApplied": true,
-        "staticAssetMetadataFilesVerified": 15,
-        "originalDocumentFilesVerified": 10
-      },
-      "apkSeedEquivalence": {
-        "apkSourceQualified": true,
-        "pairedFileComparisons": [
-          {
-            "file": "world.sqlite",
-            "apkBytes": 4157440,
-            "sameAsIosSeed": true
-          },
-          {
-            "file": "help.sqlite",
-            "apkBytes": 200704,
-            "sameAsIosSeed": true
-          }
-        ],
-        "pokemonCount": 518,
-        "teamRows": 8,
-        "sharedPackagedIdentity": false,
-        "firstInstallOnly": true,
-        "existingWorldPreservedByInstaller": true,
-        "originalAccountImported": false
+        "staticAssetMetadataFilesVerified": 16,
+        "originalDocumentFilesVerified": 10,
+        "nativeResourceTransportLinked": true,
+        "downloadableResourceIndexConfigured": true
       },
       "firstProcess": {
         "phase": "first",
         "packagedEngine": true,
         "partnerCount": 518,
-        "startupSeconds": 0.835,
+        "startupSeconds": 1.058,
         "noPremainBundleBodyReads": true,
         "originalDocumentHttp200": true,
         "normalPackageHttp200": true,
@@ -686,14 +668,32 @@
         "worldReused": false,
         "identityAndMarkerVerified": false,
         "nativeIosGameVerified": false,
-        "resourceCachePrewarmed": true,
-        "inAppDownloadImplemented": false
+        "resourceCachePrewarmed": false,
+        "nativeResourceBridgeCacheVerified": true,
+        "nativeDownloadTransportImplemented": true,
+        "firstInstallHttpsDeliveryVerified": true,
+        "downloadedCompressedRanges": 2130,
+        "newDynamicResourcesHttpVerified": 169,
+        "restartCacheFilesUnchanged": false,
+        "nativeResourceCounters": {
+          "automaticRetries": 4,
+          "networkAttempts": 2134,
+          "verifiedCacheHits": 0,
+          "lastFailureCode": 35
+        },
+        "nativeResourceStartupCounters": {
+          "automaticRetries": 0,
+          "lastFailureCode": 0,
+          "networkAttempts": 0,
+          "verifiedCacheHits": 0
+        },
+        "nativeTransportSourceSha256": "6619b846d793bed10988ea333d783a9ad4bea500cb57bcbec96fcba23f62d853"
       },
       "secondProcess": {
         "phase": "restart",
         "packagedEngine": true,
         "partnerCount": 518,
-        "startupSeconds": 0.891,
+        "startupSeconds": 1.021,
         "noPremainBundleBodyReads": true,
         "originalDocumentHttp200": true,
         "normalPackageHttp200": true,
@@ -716,81 +716,273 @@
         "worldReused": true,
         "identityAndMarkerVerified": true,
         "nativeIosGameVerified": false,
-        "resourceCachePrewarmed": true,
-        "inAppDownloadImplemented": false
+        "resourceCachePrewarmed": false,
+        "nativeResourceBridgeCacheVerified": true,
+        "nativeDownloadTransportImplemented": true,
+        "firstInstallHttpsDeliveryVerified": false,
+        "downloadedCompressedRanges": 2130,
+        "newDynamicResourcesHttpVerified": 169,
+        "restartCacheFilesUnchanged": true,
+        "nativeResourceCounters": {
+          "automaticRetries": 0,
+          "networkAttempts": 0,
+          "verifiedCacheHits": 2130,
+          "lastFailureCode": 0
+        },
+        "nativeResourceStartupCounters": {
+          "automaticRetries": 0,
+          "lastFailureCode": 0,
+          "networkAttempts": 0,
+          "verifiedCacheHits": 0
+        },
+        "nativeTransportSourceSha256": "6619b846d793bed10988ea333d783a9ad4bea500cb57bcbec96fcba23f62d853"
       },
-      "activeMessageCatalog": {
+      "completedResourceCatalogue": {
+        "schemaVersion": 1,
         "platform": "ios",
-        "activeCatalogDependencies": 1009,
-        "verifiedThroughOriginalMsRoutes": 1009,
-        "currentCatalogMissing": 0,
-        "messageGroupPrefixes": [
-          "En",
-          "Fr",
-          "Ge",
-          "It",
-          "JP",
-          "Ko",
-          "Sp",
-          "Tr"
-        ],
-        "otherHistoricalOrUnmappedRoutesStillUnresolved": 1907,
-        "nativeTextRenderingVerified": false
+        "clientVersion": "3.10.0",
+        "totalDeclaredFiles": 8393,
+        "originalBodyBytes": 1628287916,
+        "newIosFiles": 169,
+        "newIosBytes": 22415342,
+        "allCurrentCatalogueDependencies": 6896,
+        "missingCurrentCatalogue": [],
+        "initialRareGapsResolved": 43,
+        "initialRareMissing": [],
+        "nativeStartupAccepted": false,
+        "originalAndSeedSourcesUnmodified": true,
+        "uploaded": true
       },
-      "lazyFileProvider": {
-        "metadataOnlyStartupVerified": true,
-        "corruptionSymlinkFifoRejected": true,
-        "platformVersionChecked": true,
-        "localFileIndexDeclaredBundles": 8224,
-        "inAppDownloadImplemented": false,
-        "requiresPreparedCacheForThisCandidate": true
+      "publicResourceRelease": {
+        "url": "https://github.com/irave7/PSL/releases/tag/ios-3.10.0-resources-r1",
+        "assets": 258,
+        "packs": 256,
+        "compressedBytes": 1358029430,
+        "indexSha256": "66ca8478a6c9c17d1469985a98fbd7d7388c3eceb7ae351ee55877fd054aedae",
+        "allNamesSizesAndGithubSha256Matched": true,
+        "containsSaveOrExecutable": false
       },
-      "catalogChecksumScope": {
-        "sceneDependencies": 923,
-        "nonzeroCatalogCrc": 0,
-        "verification": "UnityFS internal length and trusted original iOS source SHA-256; no additional catalog CRC evidence"
+      "nativeFoundationTests": {
+        "automaticTransientRecovery": true,
+        "boundedRetries": 3,
+        "truncatedTransferResumed": true,
+        "separateProcessCacheReuse": true,
+        "wrongStatusRangeAndHashRejected": true,
+        "symlinkRejected": true,
+        "accountCredentialsSent": false,
+        "failureSimulationUsed": true
       },
-      "remainingDynamicAssets": {
-        "outsideCurrentNormalIndex": 169,
-        "conservativeInitiallyFoundStyleMissing": 43,
-        "initialRareGateVerified": false,
-        "additionalLabelsStillUnderAudit": true,
-        "androidSourceNotSubstituted": true,
-        "androidComparison": {
-          "sameSizeSample": 120,
-          "sha256Different": 120
-        }
+      "earlierCandidate8ColdRun": {
+        "passed": false,
+        "transientRangeBytes": 1301,
+        "recoveredOnManualReplay": true,
+        "automaticRetryFixIncludedInCandidate9": true
       },
-      "phone": {
-        "currentInstalledCandidate": 5,
-        "candidate6Installed": false,
-        "releasedUserMayUnplug": true,
-        "queriesUntilNextCoordination": false
+      "tests": {
+        "ios": 39,
+        "sharedBackendPreviouslyPassed": 925,
+        "sharedBackendRerunForResourceOnlyChanges": false
       },
-      "relatedChecks": {
-        "serviceResourceTestsPassed": 25,
-        "iosTestsPassed": 32
+      "limitations": [
+        "Mac native HTTPS and packaged service evidence does not prove iPhone Unity controller execution",
+        "1907 historical or unmapped message routes remain unclaimed; current 1009 dependencies are covered",
+        "Full ordinary gameplay, official-save-copy import, and editor UI remain incomplete",
+        "Fresh coordinated iPhone connection is required before installation or device queries"
+      ]
+    },
+    "googlePlayOrGmsDependency": false,
+    "resourceDelivery": {
+      "schemaVersion": 1,
+      "date": "2026-12-04",
+      "scope": "signed-ios-package-mac-cold-resource-delivery-and-restart",
+      "fullGameAccepted": false,
+      "installedPhoneCandidate": 5,
+      "signedCandidate": 9,
+      "phoneQueriedOrChanged": false,
+      "signedAudit": {
+        "schemaVersion": 1,
+        "scope": "mac-static-independent-original-ui-audit",
+        "bundleIdentifier": "io.pokesleepsgp.psl",
+        "signedAndStrictlyVerified": true,
+        "machOBinaries": 73,
+        "resolvedDependencies": 225,
+        "allNativeBinariesArm64AndClear": true,
+        "zipMatchesSignedTree": true,
+        "independentKeychainEntitlements": true,
+        "sharedOfficialCapabilities": false,
+        "originalLicenseFilesIncluded": false,
+        "originalFilesCheckedBeforeSigning": 904,
+        "ipaBytes": 136634374,
+        "ipaSha256": "dec9c5d2fea9064089fda868b2f172ea764b0e5164f215b96f500216c71fb5b6",
+        "originalUiExecutionVerified": false,
+        "playableGameVerified": false,
+        "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+        "fullWorldIntegration": true,
+        "serviceModulesVerified": 100,
+        "commonDataFilesVerified": 8,
+        "synchronousPreMainGatePrepared": true,
+        "nativeUnkeyedCachePrepared": true,
+        "approvedAppIconApplied": true,
+        "staticAssetMetadataFilesVerified": 16,
+        "originalDocumentFilesVerified": 10,
+        "nativeResourceTransportLinked": true,
+        "downloadableResourceIndexConfigured": true
       },
-      "next": [
-        "Resolve dynamically selected rare-resource dependencies for the inherited complete dex",
-        "Integrate first-install resource delivery without a Mac dependency",
-        "Run one combined iPhone core-gameplay acceptance when dependencies are ready",
-        "Continue unfinished shared gameplay cases; editing interfaces remain reserved"
-      ],
-      "userPause": {
-        "requested": true,
-        "resumeOnlyOnUserRequest": true,
-        "phoneRequiredNow": false,
-        "phoneOperationsBeforeFreshCoordination": false,
-        "backgroundWorkStartedThisTurn": false
-      }
+      "firstProcess": {
+        "phase": "first",
+        "packagedEngine": true,
+        "partnerCount": 518,
+        "startupSeconds": 1.058,
+        "noPremainBundleBodyReads": true,
+        "originalDocumentHttp200": true,
+        "normalPackageHttp200": true,
+        "normalCatalogRoutes": 8,
+        "messagePackageHttp200": true,
+        "messageRoutesVerified": 1040,
+        "messageRoutesUnresolved": 1907,
+        "sceneBundlesHttpVerified": 923,
+        "apiHttp200": {
+          "/auth/check-register-limit": 200,
+          "/kws/verify-request": 200,
+          "/auth/get-token": 200,
+          "/auth/register-user": 200,
+          "/auth/login": 200,
+          "/api/common/get-asset-url": 200,
+          "/api/support/get-pickup-status": 200,
+          "/api/regular-check": 200,
+          "/api/common/get-all-ud": 200
+        },
+        "worldReused": false,
+        "identityAndMarkerVerified": false,
+        "nativeIosGameVerified": false,
+        "resourceCachePrewarmed": false,
+        "nativeResourceBridgeCacheVerified": true,
+        "nativeDownloadTransportImplemented": true,
+        "firstInstallHttpsDeliveryVerified": true,
+        "downloadedCompressedRanges": 2130,
+        "newDynamicResourcesHttpVerified": 169,
+        "restartCacheFilesUnchanged": false,
+        "nativeResourceCounters": {
+          "automaticRetries": 4,
+          "networkAttempts": 2134,
+          "verifiedCacheHits": 0,
+          "lastFailureCode": 35
+        },
+        "nativeResourceStartupCounters": {
+          "automaticRetries": 0,
+          "lastFailureCode": 0,
+          "networkAttempts": 0,
+          "verifiedCacheHits": 0
+        },
+        "nativeTransportSourceSha256": "6619b846d793bed10988ea333d783a9ad4bea500cb57bcbec96fcba23f62d853"
+      },
+      "secondProcess": {
+        "phase": "restart",
+        "packagedEngine": true,
+        "partnerCount": 518,
+        "startupSeconds": 1.021,
+        "noPremainBundleBodyReads": true,
+        "originalDocumentHttp200": true,
+        "normalPackageHttp200": true,
+        "normalCatalogRoutes": 8,
+        "messagePackageHttp200": true,
+        "messageRoutesVerified": 1040,
+        "messageRoutesUnresolved": 1907,
+        "sceneBundlesHttpVerified": 923,
+        "apiHttp200": {
+          "/auth/check-register-limit": 200,
+          "/kws/verify-request": 200,
+          "/auth/get-token": 200,
+          "/auth/register-user": 200,
+          "/auth/login": 200,
+          "/api/common/get-asset-url": 200,
+          "/api/support/get-pickup-status": 200,
+          "/api/regular-check": 200,
+          "/api/common/get-all-ud": 200
+        },
+        "worldReused": true,
+        "identityAndMarkerVerified": true,
+        "nativeIosGameVerified": false,
+        "resourceCachePrewarmed": false,
+        "nativeResourceBridgeCacheVerified": true,
+        "nativeDownloadTransportImplemented": true,
+        "firstInstallHttpsDeliveryVerified": false,
+        "downloadedCompressedRanges": 2130,
+        "newDynamicResourcesHttpVerified": 169,
+        "restartCacheFilesUnchanged": true,
+        "nativeResourceCounters": {
+          "automaticRetries": 0,
+          "networkAttempts": 0,
+          "verifiedCacheHits": 2130,
+          "lastFailureCode": 0
+        },
+        "nativeResourceStartupCounters": {
+          "automaticRetries": 0,
+          "lastFailureCode": 0,
+          "networkAttempts": 0,
+          "verifiedCacheHits": 0
+        },
+        "nativeTransportSourceSha256": "6619b846d793bed10988ea333d783a9ad4bea500cb57bcbec96fcba23f62d853"
+      },
+      "completedResourceCatalogue": {
+        "schemaVersion": 1,
+        "platform": "ios",
+        "clientVersion": "3.10.0",
+        "totalDeclaredFiles": 8393,
+        "originalBodyBytes": 1628287916,
+        "newIosFiles": 169,
+        "newIosBytes": 22415342,
+        "allCurrentCatalogueDependencies": 6896,
+        "missingCurrentCatalogue": [],
+        "initialRareGapsResolved": 43,
+        "initialRareMissing": [],
+        "nativeStartupAccepted": false,
+        "originalAndSeedSourcesUnmodified": true,
+        "uploaded": true
+      },
+      "publicResourceRelease": {
+        "url": "https://github.com/irave7/PSL/releases/tag/ios-3.10.0-resources-r1",
+        "assets": 258,
+        "packs": 256,
+        "compressedBytes": 1358029430,
+        "indexSha256": "66ca8478a6c9c17d1469985a98fbd7d7388c3eceb7ae351ee55877fd054aedae",
+        "allNamesSizesAndGithubSha256Matched": true,
+        "containsSaveOrExecutable": false
+      },
+      "nativeFoundationTests": {
+        "automaticTransientRecovery": true,
+        "boundedRetries": 3,
+        "truncatedTransferResumed": true,
+        "separateProcessCacheReuse": true,
+        "wrongStatusRangeAndHashRejected": true,
+        "symlinkRejected": true,
+        "accountCredentialsSent": false,
+        "failureSimulationUsed": true
+      },
+      "earlierCandidate8ColdRun": {
+        "passed": false,
+        "transientRangeBytes": 1301,
+        "recoveredOnManualReplay": true,
+        "automaticRetryFixIncludedInCandidate9": true
+      },
+      "tests": {
+        "ios": 39,
+        "sharedBackendPreviouslyPassed": 925,
+        "sharedBackendRerunForResourceOnlyChanges": false
+      },
+      "limitations": [
+        "Mac native HTTPS and packaged service evidence does not prove iPhone Unity controller execution",
+        "1907 historical or unmapped message routes remain unclaimed; current 1009 dependencies are covered",
+        "Full ordinary gameplay, official-save-copy import, and editor UI remain incomplete",
+        "Fresh coordinated iPhone connection is required before installation or device queries"
+      ]
     }
   },
   "next": [
-    "Resolve dynamically selected rare-resource dependencies for the inherited complete dex",
-    "Integrate first-install resource delivery without a Mac dependency",
-    "Run one combined iPhone core-gameplay acceptance when dependencies are ready",
-    "Continue unfinished shared gameplay cases; editing interfaces remain reserved"
+    "Coordinate iPhone connection and back up only PSLocal save",
+    "Install candidate9 without clearing data and compare save retention",
+    "Verify original native documents/download/camp/help/team/skills/cooking/research/capture/restart",
+    "Resolve remaining shared gameplay and official-save-copy import"
   ],
   "onlineResources": {
     "platform": "android",
@@ -822,5 +1014,5 @@
     "fixImplemented": false,
     "document": "progress/2026-12-04-ios-mac-preparation.md"
   },
-  "taskStatus": "paused-at-user-request"
+  "taskStatus": "active"
 }
