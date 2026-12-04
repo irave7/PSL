@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 42,
-  "lastNativeVerifiedCandidate": 42,
-  "candidateUnderVerification": 42,
+  "installedCandidate": 43,
+  "lastNativeVerifiedCandidate": 43,
+  "candidateUnderVerification": 43,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 162,
-    "partial": 50
+    "pending": 160,
+    "partial": 52
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -1927,13 +1927,13 @@
       "title": "樹果圖鑑與發現記錄",
       "operation": "主選單→對應圖鑑／成就→詳情→返回",
       "expected": "完成「樹果圖鑑與發現記錄」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "原版介面完成": "partial-first-NEW-and-same-berry-after-cold-no-NEW-C43-all-details-pending",
+        "數值與存檔正確": "pass-exact-consumption-and-source-level-field-stock-two-commits-C43",
         "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "重試與中斷恢復": "pass-signed-runtime-retry-and-native-interrupted-animation-before-commit-C43",
+        "冷重啟保存": "pass-two-full-process-cold-restarts-first-date-and-count2-C43",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1941,8 +1941,10 @@
         "status": "partial",
         "note": "拾取時的原版登錄提示已看到；全樹果圖鑑、次數及重開後不重登待完整核對。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-berry-history-C43-20261205.json"
+      ],
+      "note": "C43修正03樹果發現未持久化。真機番荔果首次NEW、實際拾取cnt1，冷重啟保持；再次已提交拾取cnt2且首次日期不變、未再NEW，再冷重啟保持。兩筆增量與獨立消耗及來源等級場地庫存逐筆一致，動畫提交前退出不計數。520完整面板/21歷史/庫存/隊伍保持。1065服務/56iOS與簽名包HTTP/重啟/重送通過；全樹果詳情、獎勵、滿包自動策略及歷史缺失計數仍未完整核實。"
     },
     {
       "id": "I082",
@@ -4525,19 +4527,20 @@
       "expected": "按目前研究等級Master兌換碎片，扣道具與加碎片原子保存且不重複",
       "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "partial-native-C36",
-        "數值與存檔正確": "pending",
+        "原版介面完成": "partial-native-activation-and-both-targets-pickup-C42-result-text-pending",
+        "數值與存檔正確": "pass-native-two-targets-energy-and-all14-bonus-pickups-C42",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pass-observed-C36",
+        "冷重啟保存": "pass-before-and-after-pickup-full-cold-receipts-preserved-C42",
         "素材與排版": "pending"
       },
       "evidence": [
         "ios-power-items-C36-20261205.json",
-        "ios-compound-clock-C40-20261205.json"
+        "ios-compound-clock-C40-20261205.json",
+        "ios-typed-berry-C42-20261205.json"
       ],
       "phase": "normal-gameplay",
-      "note": "C36原版夢之塊S詳情4,018、1顆／2顆數量預覽與取消已見；使用1顆庫存34→33，成功提示碎片+4,018，與當前研究等級70的Master乘算一致。冷重啟原版庫存33，碎片、1筆交易與全部伙伴／歷史／隊伍／食譜／限購／身分保持；M/L與其他研究等級待真機。 C40修正活力恢復後的未到期技能時間同步，保留最初draw_time/目標/數量；舊資料僅在除時間外的wire完全相同時修復，先恢復舊收據。1044服務/56iOS及簽名包枕頭HTTP跨速度檔位、重啟、自然技能結算通過；原版複合技能仍待驗。"
+      "note": "C42真機04:25自然技能正常動畫轉場並返回，完整結果文字未讀清。原始兩個目標暴飛龍/音波龍、wire及雜湊保持；一筆技能請求/日誌/收據，活力按性格與衰減tick獨立計算一致。每名7次額外幫忙，共14次，原版營地全數放出拾取，合計33樹果+1食材；與正常幫忙一起逐筆對帳，冷重啟前後14筆消耗/收據/完整面板/21歷史/庫存/隊伍保持，無重發與新400503。期間1125自動樹果能量另列，不算入技能。完整結果文字、枕頭配合及其餘等級邊界待驗。"
     },
     {
       "id": "D096",
@@ -4545,20 +4548,21 @@
       "title": "拉帝亞斯活力恢復與額外幫忙複合技能",
       "operation": "營地→自然產生待發動標記的拉帝亞斯→發動→核對兩名目標→收取額外幫忙→重啟",
       "expected": "活力與每名目標額外幫忙一起原子結算；拉帝歐斯同隊時依Master增加次數；重試不重發。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
-        "數值與存檔正確": "pass-backend-and-exact-signed-runtime-C39-native-activation-pending",
+        "原版介面完成": "partial-native-activation-and-both-targets-pickup-C42-result-text-pending",
+        "數值與存檔正確": "pass-native-two-targets-energy-and-all14-bonus-pickups-C42",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pass-backend-and-independent-runtime-restart-C39-native-pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-before-and-after-pickup-full-cold-receipts-preserved-C42",
         "素材與排版": "pending"
       },
       "evidence": [
         "ios-healing-wave-C39-20261205.json",
-        "ios-compound-clock-C40-20261205.json"
+        "ios-compound-clock-C40-20261205.json",
+        "ios-typed-berry-C42-20261205.json"
       ],
-      "note": "C39補上原版6級用量、最多兩名精確Int64目標及指定同伴加成。1038服務/56iOS通過，簽名包私有副本以自然本地抽選得到技能並完成HTTP/獨立重啟/重試。真機僅驗安裝、營地、拉帝亞斯幫忙與完整存檔保存；未自然發動此技能，不提升原版介面驗收狀態。目標抽選是明列本地策略，非已還原官方伺服器機率。 C40修正活力恢復後的未到期技能時間同步，保留最初draw_time/目標/數量；舊資料僅在除時間外的wire完全相同時修復，先恢復舊收據。1044服務/56iOS及簽名包枕頭HTTP跨速度檔位、重啟、自然技能結算通過；原版複合技能仍待驗。"
+      "note": "C42真機04:25自然技能正常動畫轉場並返回，完整結果文字未讀清。原始兩個目標暴飛龍/音波龍、wire及雜湊保持；一筆技能請求/日誌/收據，活力按性格與衰減tick獨立計算一致。每名7次額外幫忙，共14次，原版營地全數放出拾取，合計33樹果+1食材；與正常幫忙一起逐筆對帳，冷重啟前後14筆消耗/收據/完整面板/21歷史/庫存/隊伍保持，無重發與新400503。期間1125自動樹果能量另列，不算入技能。完整結果文字、枕頭配合及其餘等級邊界待驗。"
     },
     {
       "id": "D097",

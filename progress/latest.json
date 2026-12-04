@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-typed-berry-C42-20261205.md",
+    "progressDocument": "progress/ios-berry-history-C43-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 42,
+      "candidate": 43,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,8 +97,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137146249,
-      "ipaSha256": "b62224b22c0f04dfae57c79132109f75fd4dfbad56fe3962c00d35a8a6cfbe32",
+      "ipaBytes": 137146417,
+      "ipaSha256": "f7e1bf24dd00c1584f19f8c26d7f48512a868b9b997c6f2b405d76430f5ab82c",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C42 typed Berry Burst/Draco and legacy forecast migration signed/runtime tested; native camp and full cold persistence verified. Compound-skill native animation, remaining gameplay and final same-IPA regression remain incomplete.",
+      "currentBlock": "C43 actual native berry discovery, repeat pickup and two cold restarts verified; remaining full gameplay and final same-IPA regression remain incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 42,
+      "candidate": 43,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,8 +568,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137146249,
-      "ipaSha256": "b62224b22c0f04dfae57c79132109f75fd4dfbad56fe3962c00d35a8a6cfbe32",
+      "ipaBytes": 137146417,
+      "ipaSha256": "f7e1bf24dd00c1584f19f8c26d7f48512a868b9b997c6f2b405d76430f5ab82c",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 42,
+      "candidate": 43,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,8 +599,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137146249,
-      "ipaSha256": "b62224b22c0f04dfae57c79132109f75fd4dfbad56fe3962c00d35a8a6cfbe32",
+      "ipaBytes": 137146417,
+      "ipaSha256": "f7e1bf24dd00c1584f19f8c26d7f48512a868b9b997c6f2b405d76430f5ab82c",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 42,
-    "installedCandidate": 42,
+    "latestSignedCandidate": 43,
+    "installedCandidate": 43,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -993,7 +993,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 40,
+      "candidate": 43,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C40 own update preserves paired world/help tables. Original camp, continuous ingredient/berry pickup and true cold-save preservation pass. Native natural Noivern Charge Strength M Lv7 grants13374; original animation and UI delta, exact skill journal/master/float32 growth, separate7500 queued berry journal, one receipt and cold restart verified. Native Healing Wave and power-recovery/compound UI remain pending; final same-IPA full gameplay is not accepted.",
+      "verificationScope": "C43 paired update preserved all tables. Actual first berry discovery1, repeat2, unchanged first date, exact consumption and field stock, both native cold restarts verified. Interrupted precommit animation did not count. Natural Noivern13374 and separate auto1125 verified. All520panels/21histories/unrelated partitions preserved; no new400/503. C42 Healing Wave activation/all14bonus pickups/cold verified, full result text remains pending. Full game not accepted.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1025,8 +1025,8 @@
       "newMeasuredSoundGraphNativeUiVerified": false,
       "nativeCampCandyAndColdRestartVerifiedCandidate": 38,
       "nativeTeamRoundTripWithCandyMarkerVerified": true,
-      "newHealingWaveNativeUiVerified": false,
-      "nativeNaturalStrengthSkillVerifiedCandidate": 40
+      "newHealingWaveNativeUiVerified": true,
+      "nativeNaturalStrengthSkillVerifiedCandidate": 43
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1058,11 +1058,11 @@
       "scenarios": 212,
       "apkReferenceTopics": 114,
       "additionalBranches": 98,
-      "pending": 162,
-      "partial": 50,
+      "pending": 160,
+      "partial": 52,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 42,
+    "lastNativeGameplayVerifiedCandidate": 43,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -2024,7 +2024,44 @@
         "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
         "initialOverstrictWholeWorldAuditRetained": true
       },
-      "nativeActivationVerified": false
+      "nativeActivationVerified": true,
+      "nativeActivationEvidenceCandidate": 42,
+      "nativeFullResultTextRead": false,
+      "nativeActivationAndPickup": {
+        "candidate": 42,
+        "nativeNaturalHealingWaveActivationObserved": true,
+        "nativeSkillLevel": 6,
+        "originalSkillAnimationTransitionAndReturnObserved": true,
+        "originalResultTextFullyRead": false,
+        "originalPendingWireAndTargetContextUnchanged": true,
+        "exactNativeWireHashVerified": true,
+        "oneAdditionalNativeMainSkillRequestJournalReceiptAndConsumedEvent": true,
+        "twoTargetsNatureAdjustedEnergyAndOriginalDecayTickIndependentlyVerified": true,
+        "eachTargetHasSevenBonusHelpsAndFourteenTotal": true,
+        "bonusHelpsHaveNoExtraSkillDraws": true,
+        "all520IdentitiesAndOther518CompletePanelsAnd21HistoriesTeamsRecipesStockPreserved": true,
+        "noNewHttp400Or503": true,
+        "coldRestartPending": false,
+        "officialAppAccessed": false,
+        "trueFullProcessColdRestart": true,
+        "allWorldPartitionsExceptNativeLoginAndItsExactJournalPreserved": true,
+        "allFourteenBonusHelpsAndSkillReceiptPreserved": true,
+        "noRepeatedNativeSkillRequestOrAwardAfterRestart": true,
+        "originalCampObservedAfterColdRestart": true,
+        "nativeBothTargetsBodyAndContinuousFoodBerryPickupObserved": true,
+        "allFourteenBonusHelpRowsFullyCollected": true,
+        "bonusBerryQuantityCollected": 33,
+        "bonusIngredientQuantityCollected": 1,
+        "exactAllOrdinaryAndBonusIngredientInventoryDeltaVerified": true,
+        "exactAllOrdinaryAndBonusSourceLevelFieldBerryDeltaVerified": true,
+        "noAdditionalSkillActivationOrRepeatGrantWhileCollecting": true,
+        "pickupColdRestartPending": false,
+        "nativeCampAfterBonusPickupColdRestartObserved": true,
+        "allFourteenCollectedBonusRowsAndConsumptionReceiptsPreserved": true,
+        "noRepeatedBonusPickupOrSkillAfterColdRestart": true,
+        "all520Panels21HistoriesInventoryTeamsRecipesStockFieldBerriesAndIdentityPreservedAfterPickup": true,
+        "ordinaryAutomaticBerryGain1125SeparatedFromSkillAndBonusPickup": true
+      }
     },
     "compoundSkillClocks": {
       "document": "progress/ios-compound-clock-C40-20261205.json",
@@ -2237,12 +2274,105 @@
         "originalAppAccessed": false
       },
       "nativeSkillActivationVerified": false
+    },
+    "berryDiscovery": {
+      "document": "progress/ios-berry-history-C43-20261205.json",
+      "candidate": 43,
+      "tests": {
+        "focused": 90,
+        "sharedService": 1065,
+        "sharedServiceSeconds": 116.949,
+        "ios": 56,
+        "iosSeconds": 7.881,
+        "assertionFailures": 0,
+        "existingResourceWarnings": true
+      },
+      "correction": {
+        "schemaVersion": 1,
+        "candidate": 43,
+        "platform": "ios",
+        "clientVersion": "3.10.0-1614",
+        "observedDefect": "Repeated first-discovery notification after cold restart; collect03_15 absent despite native manual berry pickups",
+        "nativeCollectionKeyFormat": "{0:D2}_{1}",
+        "nativeBerryType": 3,
+        "nativeIngredientType": 4,
+        "fields": [
+          "cnt:Int32",
+          "regtm:Int64"
+        ],
+        "source": "Pinned original native collection sync and formatter; paired own-world and actual native UI",
+        "correction": "Commit berry discovery delta with the same field-berry stock transaction as the earned pickup",
+        "partitionGuard": "03 requires flditems;04 requires invent; no queries/forecasts/eating count as a pickup",
+        "preserveOriginalRegistrationDateAndOtherMetadata": true,
+        "missingHistoricalCountsNotGuessed": true,
+        "retroactiveCounterRecoveryVerified": false,
+        "automaticFullBagBerryDiscoveryPolicyVerified": false,
+        "nativeUiFixVerified": true,
+        "privateOriginalNativeInstructionsPublished": false
+      },
+      "native": {
+        "candidate": 43,
+        "ownBundleOnly": true,
+        "nativeFirstNewBerryToastObserved": true,
+        "firstActuallyCommittedBerryCount": 1,
+        "secondActuallyCommittedBerryCount": 2,
+        "sameBerryAfterColdPickupNoNewToastObserved": true,
+        "independentConsumptionLedgerMatchesEachExactHistoryAndSourceLevelFieldStockDelta": true,
+        "firstRegistrationDatePreserved": true,
+        "bothFullProcessColdRestartsPreserveHistoryAndStock": true,
+        "interruptedAnimationBeforeCommitDidNotIncreaseDiscovery": true,
+        "all520CompletePanels21SleepHistoriesInventoryTeamsRecipesStockIdentityPreserved": true,
+        "nativeNaturalNoivern13374ObservedAndExactlyOneReceiptAndJournal": true,
+        "ordinaryAutoBerry1125SeparatelyAccounted": true,
+        "noNewHttp400Or503": true,
+        "historicalMissingCountersNotGuessed": true,
+        "allCollectionUiAndRewardsVerified": false,
+        "originalAppAccessed": false
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 43,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "nativeWireHttpRealEarnedBerryPickup": true,
+          "queriesDoNotDiscover": true,
+          "exactNewNative03HistoryCountAndFirstDate": true,
+          "allOtherHistoryRecordsPreserved": true,
+          "originalEatingDoesNotCountAgain": true,
+          "duplicatePickupAndEatingNoAdditionalCounter": true,
+          "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": false,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        },
+        "restart": {
+          "candidate": 43,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "nativeWireHttpRealEarnedBerryPickup": true,
+          "queriesDoNotDiscover": true,
+          "exactNewNative03HistoryCountAndFirstDate": true,
+          "allOtherHistoryRecordsPreserved": true,
+          "originalEatingDoesNotCountAgain": true,
+          "duplicatePickupAndEatingNoAdditionalCounter": true,
+          "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": true,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        }
+      }
     }
   },
   "next": [
-    "Continue 212-scenario iPhone ledger: 50 partial, 162 pending; full game is not accepted.",
-    "Verify native Healing Wave and Draco Meteor animation, quantities and item pickup. Preserve future draws across upgrades and energy-clock changes.",
-    "Continue other compound skills, new measured graph/clip playback, gift claim, items/evolution/team features, legacy media, premium notes and final same-IPA regression; retain later maxima/save-copy/editor interfaces."
+    "Continue212-scenario iPhone ledger:52partial/160pending. Full game remains unaccepted.",
+    "Verify typed Berry Burst/Draco native animation; Healing Wave full result text and power recovery combination. Implement and validate remaining compound skills.",
+    "Continue measured sound graph/clip playback, daily gift, evolution/team/items and all normal gameplay; final regression must use same delivered IPA. Preserve later maxima, official-save-copy and editor interfaces."
   ],
   "onlineResources": {
     "platform": "android",
