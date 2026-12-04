@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "scope": "ios-phone-original-startup-and-local-cache-compatibility",
+  "fullGameAccepted": false,
+  "taskStatus": "active",
+  "installedCandidate": 15,
+  "identity": "independent-PSLocal-only",
+  "previousNativeError": "-000015",
+  "rootCause": "inlined native database open still derived an account key before login state initialization",
+  "fix": "unkeyed client-cache path includes inlined open; original SQLite-open failures, schemas and migrations retained",
+  "cacheCompatibility": {
+    "ownedDevelopmentCacheOnly": true,
+    "sourceBackupRetained": true,
+    "tablesPreserved": 11,
+    "allValuesEqual": true,
+    "authoritativeWorldAndHelpUnchanged": true
+  },
+  "actualPhone": {
+    "serviceReady": true,
+    "localPartners": 518,
+    "titleStartReachedOriginalResourceDownload": true,
+    "initialDownloadMb": 1177.6,
+    "remainingAfterUpdateMb": 1123.8,
+    "originalCampReached": false,
+    "completeFirstDownloadVerified": false,
+    "officialAppOperated": false
+  },
+  "macChecks": {
+    "iosUnitTests": 39,
+    "nativeCanonicalPath": true,
+    "rangeResumeAndBadStatusHashSymlinkRejection": true,
+    "packResumeAndSharedMembers": true,
+    "newProcessCacheWithoutNetwork": true,
+    "realGithubTwoMembersOneNetworkRequest": true
+  },
+  "limitations": [
+    "Native original UI gameplay beyond download remains unverified",
+    "Full ordinary gameplay and official-save-copy import are incomplete",
+    "Android C49 acceptance counts are unchanged"
+  ]
+}

@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/2026-12-04-ios-complete-delivery.md",
+    "progressDocument": "progress/2026-12-04-ios-phone-startup.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -138,7 +138,7 @@
       "normalAndMessageStudioUrlFormatsResolvedFromIos": true,
       "nativeMasterFilenameResolved": true,
       "nativePlainCachePatchPrepared": true,
-      "nativePlainCachePatchExecuted": false
+      "nativePlainCachePatchExecuted": true
     },
     "officialCdn": {
       "androidIndexHttpStatus": 200,
@@ -167,11 +167,12 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "terms documents unavailable in installed build5",
+      "currentBlock": "original first-install resource download in progress; camp not yet reached",
       "termsWebKitFixMacVerified": true,
-      "termsFixInstalled": false,
+      "termsFixInstalled": true,
       "fullNewGameVerified": false,
-      "termsFixSigned": true
+      "termsFixSigned": true,
+      "databaseLoginExceptionFixedOnPhone": true
     },
     "branding": {
       "displayName": "PSLocal",
@@ -573,37 +574,22 @@
       "approvedAppIconApplied": true
     },
     "latestSignedOriginalUiCandidate": {
-      "schemaVersion": 1,
-      "scope": "mac-static-independent-original-ui-audit",
-      "bundleIdentifier": "io.pokesleepsgp.psl",
+      "candidate": 15,
+      "ipaBytes": 136644078,
+      "ipaSha256": "3ac713d7cd701933a100c8d678dd5ae7dfc31c989edc6b834a45a3127f0ebee3",
       "signedAndStrictlyVerified": true,
       "machOBinaries": 73,
       "resolvedDependencies": 225,
-      "allNativeBinariesArm64AndClear": true,
-      "zipMatchesSignedTree": true,
+      "serviceModulesVerified": 101,
+      "originalFilesCheckedBeforeSigning": 904,
       "independentKeychainEntitlements": true,
       "sharedOfficialCapabilities": false,
-      "originalLicenseFilesIncluded": false,
-      "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 136634374,
-      "ipaSha256": "dec9c5d2fea9064089fda868b2f172ea764b0e5164f215b96f500216c71fb5b6",
-      "originalUiExecutionVerified": false,
-      "playableGameVerified": false,
-      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
-      "fullWorldIntegration": true,
-      "serviceModulesVerified": 100,
-      "commonDataFilesVerified": 8,
-      "synchronousPreMainGatePrepared": true,
-      "nativeUnkeyedCachePrepared": true,
-      "approvedAppIconApplied": true,
-      "staticAssetMetadataFilesVerified": 16,
-      "originalDocumentFilesVerified": 10,
-      "nativeResourceTransportLinked": true,
-      "downloadableResourceIndexConfigured": true
+      "originalUiExecutionVerified": true,
+      "playableGameVerified": false
     },
-    "latestSignedCandidateInstalled": false,
-    "latestSignedCandidate": 9,
-    "installedCandidate": 5,
+    "latestSignedCandidateInstalled": true,
+    "latestSignedCandidate": 15,
+    "installedCandidate": 15,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -976,12 +962,39 @@
         "Full ordinary gameplay, official-save-copy import, and editor UI remain incomplete",
         "Fresh coordinated iPhone connection is required before installation or device queries"
       ]
+    },
+    "currentPhoneVerification": {
+      "candidate": 15,
+      "localServiceReady": true,
+      "errorCode": 0,
+      "localPartners": 518,
+      "originalTitleAndLoginObserved": true,
+      "priorDatabaseNullReferenceResolved": true,
+      "firstDownloadPromptMb": 1177.6,
+      "remainingDownloadAfterUpdateMb": 1123.8,
+      "firstDownloadCompleted": false,
+      "campReached": false,
+      "ownWorldAndHelpPreserved": true,
+      "nativeCacheMigrationTablesPreserved": 11,
+      "officialAppOperated": false,
+      "androidOperated": false,
+      "sharedBackendTestsPreviouslyPassed": 937,
+      "iosUnitTestsPassed": 39
+    },
+    "staticDownloadOptimization": {
+      "signedCandidate": 15,
+      "smallPacksDownloadedOnce": true,
+      "packAndMemberSha256Checked": true,
+      "legacyRangeCacheReused": true,
+      "interruptedTransferResumable": true,
+      "macRealGithubTwoBlobsOneNetworkRequest": true,
+      "macNewProcessNetworkRequests": 0,
+      "phoneFullDownloadVerified": false
     }
   },
   "next": [
-    "Coordinate iPhone connection and back up only PSLocal save",
-    "Install candidate9 without clearing data and compare save retention",
-    "Verify original native documents/download/camp/help/team/skills/cooking/research/capture/restart",
+    "Complete iPhone original resource download",
+    "Verify original camp/help/team/skills/cooking/research/capture and cold restart",
     "Resolve remaining shared gameplay and official-save-copy import"
   ],
   "onlineResources": {
