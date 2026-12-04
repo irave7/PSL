@@ -1041,8 +1041,8 @@
       "scenarios": 208,
       "apkReferenceTopics": 114,
       "additionalBranches": 94,
-      "pending": 175,
-      "partial": 33,
+      "pending": 173,
+      "partial": 35,
       "fullGameAccepted": false
     },
     "lastNativeGameplayVerifiedCandidate": 33,
@@ -1292,7 +1292,24 @@
       }
     },
     "updated": "2026-12-05",
-    "autonomousDeviceTestingAuthorized": true
+    "autonomousDeviceTestingAuthorized": true,
+    "sleepPointShop": {
+      "candidate": 33,
+      "phase": "after-restart",
+      "originalNativeExchangeAndSuccessPopupObserved": true,
+      "quantityPreviewThenCancelObserved": true,
+      "pointsBefore": 5499,
+      "pointsAfter": 5349,
+      "biscuitsBefore": 37,
+      "biscuitsAfter": 38,
+      "quantityPurchased": 1,
+      "pointsSpent": 150,
+      "oneNewDurableReceipt": true,
+      "monthlyUsedCount": 1,
+      "cancelledElevenUnitPreviewCreatedNoSecondRequest": true,
+      "oneNativeExchangeRequest": true,
+      "pointsInventoryStockAndReceiptExactlyPreserved": true
+    }
   },
   "next": [
     "Continue remaining 208-scenario native gameplay checks; daily free gift is still unimplemented.",

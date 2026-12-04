@@ -169,5 +169,22 @@
     "androidOperated": false,
     "privatePhoneSaveUploaded": false,
     "rawNativeDisassemblyUploaded": false
+  },
+  "nativeSleepPointShop": {
+    "candidate": 33,
+    "phase": "after-restart",
+    "originalNativeExchangeAndSuccessPopupObserved": true,
+    "quantityPreviewThenCancelObserved": true,
+    "pointsBefore": 5499,
+    "pointsAfter": 5349,
+    "biscuitsBefore": 37,
+    "biscuitsAfter": 38,
+    "quantityPurchased": 1,
+    "pointsSpent": 150,
+    "oneNewDurableReceipt": true,
+    "monthlyUsedCount": 1,
+    "cancelledElevenUnitPreviewCreatedNoSecondRequest": true,
+    "oneNativeExchangeRequest": true,
+    "pointsInventoryStockAndReceiptExactlyPreserved": true
   }
 }
