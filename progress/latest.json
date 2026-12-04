@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 37,
+      "candidate": 38,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137135251,
-      "ipaSha256": "b77d9a9546bc3de9f30909049e1290848456b59775df02725911c0cba5369bcd",
+      "ipaBytes": 137137237,
+      "ipaSha256": "a4492ac6049a4e3cb9d5ba3c1208d82e0ddf83d099ba691fa413ae800a05a1d3",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 109,
+      "serviceModulesVerified": 110,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 37,
+      "candidate": 38,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,13 +568,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137135251,
-      "ipaSha256": "b77d9a9546bc3de9f30909049e1290848456b59775df02725911c0cba5369bcd",
+      "ipaBytes": 137137237,
+      "ipaSha256": "a4492ac6049a4e3cb9d5ba3c1208d82e0ddf83d099ba691fa413ae800a05a1d3",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 109,
+      "serviceModulesVerified": 110,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 37,
+      "candidate": 38,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,13 +599,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137135251,
-      "ipaSha256": "b77d9a9546bc3de9f30909049e1290848456b59775df02725911c0cba5369bcd",
+      "ipaBytes": 137137237,
+      "ipaSha256": "a4492ac6049a4e3cb9d5ba3c1208d82e0ddf83d099ba691fa413ae800a05a1d3",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 109,
+      "serviceModulesVerified": 110,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 37,
-    "installedCandidate": 37,
+    "latestSignedCandidate": 38,
+    "installedCandidate": 38,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -993,7 +993,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 37,
+      "candidate": 38,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1013,13 +1013,16 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C37 independent update/start/camp/general shop and paired save preservation. Actual gift claim remains pending: mirror scroll/drag/PageDown did not reveal the card. Prior C36 items/restarts are version-scoped; full same-IPA regression is incomplete.",
+      "verificationScope": "C38 update and full cold restart preserve 520 panels, 21 histories, inventory, teams, recipes, stock, wallet and identity. Original third-daily-manual rejection/OK/cancel and existing photo/time graph observed. New measured sound graph/clip playback and Daily Gift claim remain pending; full same-IPA gameplay regression is incomplete.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
       "candyConversionAndColdRestartVerified": true,
       "dreamClusterSAndColdRestartVerified": true,
-      "dailyGiftClaimVerified": false
+      "dailyGiftClaimVerified": false,
+      "thirdDailyManualRejectionVerified": true,
+      "existingHistoryPhotoColdRestartVerifiedCandidate": 38,
+      "newMeasuredSoundGraphNativeUiVerified": false
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1055,7 +1058,7 @@
       "partial": 46,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 37,
+    "lastNativeGameplayVerifiedCandidate": 38,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1777,12 +1780,114 @@
         "assertionFailures": 0,
         "existingResourceWarnings": true
       }
+    },
+    "soundVolumeGraphs": {
+      "document": "progress/ios-sound-graph-C38-20261205.json",
+      "candidate": 38,
+      "contract": {
+        "schemaVersion": 1,
+        "platform": "ios",
+        "client": "3.10.0-1614",
+        "candidate": 38,
+        "status": "implemented-signed-runtime-restart-pass-native-measured-graph-pending",
+        "originalMeasurement": {
+          "volumePairs": 8,
+          "threshold": 9,
+          "clipCount": 11
+        },
+        "nativeHistoryFields": {
+          "threshold": "vodb:nullableInt32",
+          "clipCount": "vocn:nullableInt32",
+          "graphReference": "vodt:string"
+        },
+        "graphFormat": "GZip of JSON int[][]; each point is [elapsed minutes from measure-start, signed Int32 volume]",
+        "nativeDecoder": "ZipUtils.Decompress uses System.IO.Compression.GZipStream; TryRestoreData JSON-deserializes then ConvertElapsedDataToUnixTime multiplies minute offsets by60 and adds start",
+        "nativeGraphCache": "Documents/SleepAttachedVoiceData/<measure-start>; no suffix",
+        "actualMicrophoneClips": "Separate native Documents/SleepRecordAudio; not read, uploaded or fabricated by this change",
+        "persistence": "Graph BLOB, SHA256 reference, sleep row, UD journal, research phase and receipt commit in one world transaction",
+        "limits": [
+          "Actual measured iPhone graph render and clip playback remain unverified.",
+          "No claim of recorded-audio upload; graph is not a clip.",
+          "Existing different native cache files preserved as potential pending native data.",
+          "No old raw sound graph is reconstructed if no authoritative bytes were preserved."
+        ],
+        "privateOriginalDisassemblyPublished": false
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 38,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "nativeWireShapedHttpSyntheticVolumeGraph": true,
+          "nativeGzipJsonMinutePairsRoundTrip": true,
+          "thresholdAndClipCountPreserved": true,
+          "oneGraphAndOneReference": true,
+          "all520PanelsAndOld21HistoriesAndInventoryTeamsRecipesStockPreserved": true,
+          "separateProcessRestartAndOldRetryVerified": false,
+          "nativeGraphCacheReconstructedExactly": false,
+          "sourcePairedBackupUnchanged": true,
+          "microphoneRecorded": false,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        },
+        "restart": {
+          "candidate": 38,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "nativeWireShapedHttpSyntheticVolumeGraph": true,
+          "nativeGzipJsonMinutePairsRoundTrip": true,
+          "thresholdAndClipCountPreserved": true,
+          "oneGraphAndOneReference": true,
+          "all520PanelsAndOld21HistoriesAndInventoryTeamsRecipesStockPreserved": true,
+          "separateProcessRestartAndOldRetryVerified": true,
+          "nativeGraphCacheReconstructedExactly": true,
+          "sourcePairedBackupUnchanged": true,
+          "microphoneRecorded": false,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        }
+      },
+      "nativeRegression": {
+        "candidate": 38,
+        "serviceReady": true,
+        "normalNativeTitleCampAndMenuObserved": true,
+        "nativeThirdDailyManualResearchBlockedWithOriginalPopup": true,
+        "popupOkAndCancelReturnNormally": true,
+        "noThirdResearchRequestOrReceiptOrWorldRecord": true,
+        "nativeSavedRattataPhotoAnd60MinuteType1GraphObserved": true,
+        "all520CompletePanels21HistoriesInventoryTeamsRecipesStockAndIdentityPreserved": true,
+        "actualNewMeasuredGraphOrMicrophoneClipVerified": false,
+        "noSyntheticGraphOrClipAddedToPhone": true,
+        "noNewHttp400Or503": true,
+        "pairedBackupQuickCheckPassed": true,
+        "coldRestartPending": false,
+        "originalAppAccessed": false,
+        "nativeColdRestartCampAndHistoryDetailObserved": true,
+        "allPanelsHistoryInventoryTeamsRecipesStockWalletAndIdentityPreservedAcrossRestart": true,
+        "photoAnd60MinuteType1GraphStillVisibleAfterFullProcessRestart": true,
+        "noAdditionalResearchRequestOrReceipt": true,
+        "newMeasuredVolumeGraphNativeUiStillPending": true
+      },
+      "tests": {
+        "focusedRelated": 41,
+        "newSoundTests": 7,
+        "sharedService": 1027,
+        "sharedServiceSeconds": 111.762,
+        "ios": 56,
+        "iosSeconds": 7.879,
+        "assertionFailures": 0,
+        "existingResourceWarnings": true
+      }
     }
   },
   "next": [
-    "Continue 210-scenario native gameplay ledger: 46 partial, 164 pending; final same-IPA regression remains required.",
-    "Verify original Daily Gift claim/popup/repeat when offscreen controls are accessible; current official reward odds remain unverified.",
-    "Continue remaining item/evolution/team/skills and measured sound graph/clip analysis; retain later requested maxima, official-save-copy and editor interfaces."
+    "Continue 210-scenario iPhone gameplay ledger: 46 partial, 164 pending. Full game and final same-IPA regression remain unaccepted.",
+    "Verify a genuinely new measured sound-volume graph and separate microphone playback; do not treat synthetic backend graphs as real recordings.",
+    "Continue original gift claim, remaining items/evolution/team/skills, legacy photo reference, local premium toward notes; keep later maxima, official-save-copy and editor interfaces."
   ],
   "onlineResources": {
     "platform": "android",

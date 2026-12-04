@@ -4,9 +4,9 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 37,
-  "lastNativeVerifiedCandidate": 37,
-  "candidateUnderVerification": 37,
+  "installedCandidate": 38,
+  "lastNativeVerifiedCandidate": 38,
+  "candidateUnderVerification": 38,
   "apkBaselineCases": 114,
   "counts": {
     "pending": 164,
@@ -3520,7 +3520,7 @@
       "iosStatus": "partial",
       "checks": {
         "原版介面完成": "partial-native-C34",
-        "數值與存檔正確": "pending",
+        "數值與存檔正確": "C38-synthetic-sound-graph-and-native-photo-pass-new-measured-graph-pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
         "冷重啟保存": "pass-observed-C34",
@@ -3528,10 +3528,11 @@
       },
       "evidence": [
         "ios-research-media-C33-20261205.json",
-        "ios-photo-cache-C34-20261205.json"
+        "ios-photo-cache-C34-20261205.json",
+        "ios-sound-graph-C38-20261205.json"
       ],
       "phase": "normal-gameplay",
-      "note": "C32研究報告已將原始照片及引用持久化；C34再驗證精確快取重建。新增聲音上傳仍未完成。"
+      "note": "C32新照片與C33/C34持久快取證據保留。C38補存原始音量曲線/門檻/片段數，1027服務/56iOS及精確簽名包HTTP/獨立重啟/曲線快取重建通過。vodt是GZip音量圖，並非麥克風錄音；新曲線畫面及錄音播放仍待真機。"
     },
     {
       "id": "D046",
@@ -3564,16 +3565,17 @@
       "checks": {
         "原版介面完成": "partial-native-C32-and-C33",
         "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
+        "取消與條件不足": "pass-third-daily-reject-C38-other-boundaries-pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-no-third-record-or-receipt-C38",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-research-media-C33-20261205.json"
+        "ios-research-media-C33-20261205.json",
+        "ios-sound-graph-C38-20261205.json"
       ],
       "phase": "normal-gameplay",
-      "note": "C26第一輪、C32第二輪原版UI均完成，第二次仍可研究並只給剩餘6分；第三次UI拒絕待驗。"
+      "note": "C26第一輪與C32第二輪已完成。C38真機第三次登錄正常顯示每日兩次上限，OK及取消正常返回；配對存檔確認無新增研究/收據/歷史，冷重啟保持。其他時間輸入及邊界仍待驗。"
     },
     {
       "id": "D048",
@@ -4317,18 +4319,19 @@
       "checks": {
         "原版介面完成": "partial-native-C32-and-C33",
         "數值與存檔正確": "C27-packaged-two-research-and-restart-pass-native-second-pending",
-        "取消與條件不足": "pending",
+        "取消與條件不足": "pass-third-daily-reject-C38-other-boundaries-pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-no-third-record-or-receipt-C38",
         "素材與排版": "pending"
       },
       "evidence": [
         "ios-manual-research-C26-20261204.json",
         "ios-manual-sleep-type-C27-20261204.json",
-        "ios-research-media-C33-20261205.json"
+        "ios-research-media-C33-20261205.json",
+        "ios-sound-graph-C38-20261205.json"
       ],
       "phase": "normal-gameplay",
-      "note": "C31重疊及早於最新資料由原版UI拒絕；C32合法後續60分鐘成功。未來／過30h／第三次原版UI仍待驗。"
+      "note": "C26第一輪與C32第二輪已完成。C38真機第三次登錄正常顯示每日兩次上限，OK及取消正常返回；配對存檔確認無新增研究/收據/歷史，冷重啟保持。其他時間輸入及邊界仍待驗。"
     },
     {
       "id": "D088",
