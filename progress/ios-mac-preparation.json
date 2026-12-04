@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "scope": "mac-preparation-only",
+  "clientVersion": "3.10.0",
+  "clientBuild": "1614",
+  "playableIpaAvailable": false,
+  "phoneRuntimeVerified": false,
+  "iosSaveCompatible": false,
+  "officialIpaAcquiredPrivately": true,
+  "officialEncryptedBinaryCount": 3,
+  "officialIosMetadata": {
+    "embeddedUnityFsBundles": 812,
+    "embeddedBundleBytes": 52147154,
+    "il2cppExports": 241,
+    "functionStarts": 476356,
+    "encryptedInstructionsDecoded": false
+  },
+  "selectedManagedDeclarations": {
+    "classes": 11,
+    "matchingMethodNameCountStaticShapes": 11,
+    "matchingFieldNames": 11,
+    "nativeAddressesReused": false,
+    "runtimeVerified": false
+  },
+  "baselineRuntimeProbe": {
+    "schemaVersion": 1,
+    "scope": "mac-build-and-static-audit-only",
+    "probeOnly": true,
+    "playableGame": false,
+    "deviceRuntimeVerified": false,
+    "iosSaveCompatible": false,
+    "ipaSha256": "e3698b05269185247659b6b843352c8ef9bf9c9cedc1aaa23f60da8dc8e1175b",
+    "ipaBytes": 21259250,
+    "bundleId": "io.pokesleepsgp.pslruntimeprobe",
+    "signedAndStrictlyVerified": true,
+    "machOBinaryCount": 70,
+    "allNativeBinariesArm64AndClear": true,
+    "dependenciesResolved": 148,
+    "backendFilesVerified": 98,
+    "zipMatchesSignedPayload": true,
+    "nativeGraftPrepared": false,
+    "originalGameFilesIncluded": false,
+    "officialLicenseDataIncluded": false,
+    "graftSegments": []
+  },
+  "macServiceProbe": {
+    "twoIndependentProcesses": true,
+    "persistentIdentityAndStorage": true,
+    "loopbackHttp": true,
+    "syntheticEmptyWorld": true,
+    "phoneExecution": false
+  },
+  "parserTests": {
+    "passed": 11,
+    "proprietaryFixturesRequired": false
+  },
+  "preSignedGraftProbe": {
+    "status": "signed-and-statically-audited",
+    "schemaVersion": 1,
+    "scope": "mac-build-and-static-audit-only",
+    "probeOnly": true,
+    "playableGame": false,
+    "deviceRuntimeVerified": false,
+    "iosSaveCompatible": false,
+    "ipaSha256": "329e67102ed13740874aaf60f4641ebc58e9b037f1a7a94234dbbdcbc094ee48",
+    "ipaBytes": 33358595,
+    "bundleId": "io.pokesleepsgp.pslruntimeprobe",
+    "signedAndStrictlyVerified": true,
+    "machOBinaryCount": 71,
+    "allNativeBinariesArm64AndClear": true,
+    "dependenciesResolved": 154,
+    "backendFilesVerified": 98,
+    "zipMatchesSignedPayload": true,
+    "nativeGraftPrepared": true,
+    "graftTestFunctionBranchVerified": true,
+    "originalGameFilesIncluded": false,
+    "officialLicenseDataIncluded": false,
+    "graftSegments": [
+      "__FRIDA_TEXT0",
+      "__FRIDA_DATA0"
+    ],
+    "graftedBeforeSigning": true,
+    "codeSigningPolicy": "required",
+    "bundledScriptDirectoryOnly": true,
+    "debuggerFreeRunVerified": false,
+    "expectedBaselineValue": 42,
+    "expectedInstrumentedValue": 1042
+  },
+  "iosRemoteResourceIndexObtained": false,
+  "iosRemoteResourceCandidateHttpStatus": 403,
+  "publicDataIncludesOfficialBinary": false,
+  "publicDataIncludesLicenseOrSigningProfile": false,
+  "next": [
+    "Verify independent interoperability helper and runtime on iPhone when available",
+    "Resolve and validate iOS native request/database/startup adaptation",
+    "Prepare separate verified iOS static resource and seed-save delivery",
+    "Verify original UI gameplay and restart persistence"
+  ]
+}

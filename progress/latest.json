@@ -37,11 +37,30 @@
     "officialVersion": "3.10.0 (1614)",
     "encryptedExecutablesObserved": true,
     "independentHelperSigned": true,
-    "helperVerifiedOnPhone": false
+    "helperVerifiedOnPhone": false,
+    "macPreparationComplete": true,
+    "embeddedRuntimeProbeCompiled": true,
+    "phoneConnectionDeferred": true,
+    "selectedStaticDeclarationClassesMatched": 11,
+    "iosNativeIntegrationVerified": false,
+    "iosSaveCompatibilityVerified": false,
+    "macProbe": {
+      "bytes": 33358595,
+      "sha256": "329e67102ed13740874aaf60f4641ebc58e9b037f1a7a94234dbbdcbc094ee48",
+      "signedAndStaticallyAudited": true,
+      "nativeBinaries": 71,
+      "backendModules": 98,
+      "installedOnPhone": false,
+      "debuggerFreeRunVerified": false,
+      "playableGame": false
+    },
+    "progressDocument": "progress/2026-12-04-ios-mac-preparation.md"
   },
   "next": [
-    "Continue the incomplete full-game acceptance matrix and review mechanisms changed by official versions",
-    "Verify the signed iOS interoperability helper on the connected phone, then build an independent iOS runtime"
+    "Verify the independent interoperability helper and runtime probes on iPhone when available",
+    "Validate iOS native startup, transport and database adaptation without reusing Android native addresses",
+    "Prepare verified platform-specific iOS resource and seed-save download",
+    "Fix Android OS activity recreation bootstrap bypass and continue the incomplete full-game acceptance matrix"
   ],
   "onlineResources": {
     "platform": "android",
@@ -66,5 +85,11 @@
     "sameIndexDownloadBytes": 0,
     "unknownOfficialVersionsRequireReview": true,
     "iosRuntimeImplemented": false
+  },
+  "androidKnownIssues": {
+    "nativeProcessRecreationCanBypassBootstrap": true,
+    "rootNativeExitCauseConfirmed": false,
+    "fixImplemented": false,
+    "document": "progress/2026-12-04-ios-mac-preparation.md"
   }
 }
