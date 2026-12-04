@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 39,
-  "lastNativeVerifiedCandidate": 39,
-  "candidateUnderVerification": 39,
+  "installedCandidate": 40,
+  "lastNativeVerifiedCandidate": 40,
+  "candidateUnderVerification": 40,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 162,
-    "partial": 49
+    "pending": 161,
+    "partial": 50
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -540,13 +540,13 @@
       "title": "一般能量類技能",
       "operation": "營地→具有待發動技能的隊員→點擊→技能結果",
       "expected": "完成「一般能量類技能」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "原版介面完成": "pass-Noivern-ChargeStrengthM-Lv7-C40-other-skills-pending",
+        "數值與存檔正確": "pass-independent-float32-and-separate-queued-berry-journal-C40",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-one-skill-receipt-and-world-preserved-C40",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -554,8 +554,10 @@
         "status": "partial",
         "note": "有本地規則與服務測試；需補固定／隨機數量等當版完整原版介面驗收。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-compound-clock-C40-20261205.json"
+      ],
+      "note": "C40原版音波龍自然發動能量填充M Lv7，動畫顯示13374，UI92964→106338；權威技能日誌85464→98838同增13374，另有7500樹果佇列獨立入帳。Master6858及95%島加成的float32進位一致，一筆技能請求/收據/事件，完整重啟保持，無新400/503。其他能量技能、滿值與全部邊界仍待驗。"
     },
     {
       "id": "I024",
@@ -4531,10 +4533,11 @@
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-power-items-C36-20261205.json"
+        "ios-power-items-C36-20261205.json",
+        "ios-compound-clock-C40-20261205.json"
       ],
       "phase": "normal-gameplay",
-      "note": "C36原版夢之塊S詳情4,018、1顆／2顆數量預覽與取消已見；使用1顆庫存34→33，成功提示碎片+4,018，與當前研究等級70的Master乘算一致。冷重啟原版庫存33，碎片、1筆交易與全部伙伴／歷史／隊伍／食譜／限購／身分保持；M/L與其他研究等級待真機。"
+      "note": "C36原版夢之塊S詳情4,018、1顆／2顆數量預覽與取消已見；使用1顆庫存34→33，成功提示碎片+4,018，與當前研究等級70的Master乘算一致。冷重啟原版庫存33，碎片、1筆交易與全部伙伴／歷史／隊伍／食譜／限購／身分保持；M/L與其他研究等級待真機。 C40修正活力恢復後的未到期技能時間同步，保留最初draw_time/目標/數量；舊資料僅在除時間外的wire完全相同時修復，先恢復舊收據。1044服務/56iOS及簽名包枕頭HTTP跨速度檔位、重啟、自然技能結算通過；原版複合技能仍待驗。"
     },
     {
       "id": "D096",
@@ -4552,9 +4555,10 @@
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-healing-wave-C39-20261205.json"
+        "ios-healing-wave-C39-20261205.json",
+        "ios-compound-clock-C40-20261205.json"
       ],
-      "note": "C39補上原版6級用量、最多兩名精確Int64目標及指定同伴加成。1038服務/56iOS通過，簽名包私有副本以自然本地抽選得到技能並完成HTTP/獨立重啟/重試。真機僅驗安裝、營地、拉帝亞斯幫忙與完整存檔保存；未自然發動此技能，不提升原版介面驗收狀態。目標抽選是明列本地策略，非已還原官方伺服器機率。"
+      "note": "C39補上原版6級用量、最多兩名精確Int64目標及指定同伴加成。1038服務/56iOS通過，簽名包私有副本以自然本地抽選得到技能並完成HTTP/獨立重啟/重試。真機僅驗安裝、營地、拉帝亞斯幫忙與完整存檔保存；未自然發動此技能，不提升原版介面驗收狀態。目標抽選是明列本地策略，非已還原官方伺服器機率。 C40修正活力恢復後的未到期技能時間同步，保留最初draw_time/目標/數量；舊資料僅在除時間外的wire完全相同時修復，先恢復舊收據。1044服務/56iOS及簽名包枕頭HTTP跨速度檔位、重啟、自然技能結算通過；原版複合技能仍待驗。"
     }
   ],
   "routeInventory": {
