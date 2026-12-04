@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-notes-box-C35-20261205.md",
+    "progressDocument": "progress/ios-power-items-C36-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -96,13 +96,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137127311,
-      "ipaSha256": "e31678d66f44153c88bcd77d20abc195cd06a466175adcc03aa3d96fe3cf64ad",
+      "ipaBytes": 137130536,
+      "ipaSha256": "b4d75d913b5278410382370a7eb79e19f2c307f7d5adc64d58bfa409e8c64c30",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 107,
+      "serviceModulesVerified": 108,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -172,7 +172,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C35 native favorite, filter, SP sort and restart are verified. Sleep-note backend/restart is prepared; the original note editor needs the pending local premium feature. Full 209-scenario gameplay remains incomplete.",
+      "currentBlock": "C36 ordinary Energy Pillow use and cold-save verified. Daily gift, audio, premium-gated note UI, remaining original gameplay and final same-IPA regression remain incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -616,8 +616,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 33,
-    "installedCandidate": 30,
+    "latestSignedCandidate": 36,
+    "installedCandidate": 36,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -992,7 +992,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 35,
+      "candidate": 36,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1012,9 +1012,11 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "Incremental C35 update: original Camp/Box, favorite, type filter, SP sort and favorite cold restart. Manual research/photo capability evidence remains C32-C34; full same-IPA regression incomplete. Normal two-candy growth/EXP/shards/SP and cold restart also verified.",
+      "verificationScope": "Incremental C36: original Energy Pillow detail/cancel/use/rejection, 90→140 energy, 39→38 inventory and true cold restart. Prior research/photo and Box evidence remains version-scoped; full same-IPA gameplay regression is incomplete.",
       "originalFavoriteColdRestartVerified": true,
-      "normalCandyGrowthAndColdRestartVerified": true
+      "normalCandyGrowthAndColdRestartVerified": true,
+      "energyPillowAndColdRestartVerified": true,
+      "candyConversionAndColdRestartVerified": true
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1046,11 +1048,11 @@
       "scenarios": 209,
       "apkReferenceTopics": 114,
       "additionalBranches": 95,
-      "pending": 167,
-      "partial": 42,
+      "pending": 165,
+      "partial": 44,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 35,
+    "lastNativeGameplayVerifiedCandidate": 36,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1547,12 +1549,146 @@
         "localIdentityPreserved": true,
         "normalProfileLoginTimeOnlyChanged": true,
         "noSecondGrowthRequestOrReceipt": true
+      },
+      "nativeCandyConversion": {
+        "candidate": 35,
+        "originalItemDetailQuantityAndSuccessPopupObserved": true,
+        "detailCancelDidNotConsume": true,
+        "handyCandyBefore": 79,
+        "handyCandyAfter": 78,
+        "familyCandyBefore": 40,
+        "familyCandyAfter": 43,
+        "ratioIndependentlyMatchesCurrentMaster": true,
+        "targetIsNativeFamilyCandyId": true,
+        "oneNativeExchangeRequestAndReceipt": true,
+        "onlyTwoInventoryCountsChanged": true,
+        "allPokemonHistoryTeamsRecipesAndShopStockPreserved": true,
+        "dreamShardsUnchanged": 737346,
+        "noNewHttp400Or503": true,
+        "coldRestartPending": false,
+        "originalPanelCandy43Level2Sp264ObservedAfterColdRestart": true,
+        "all520CompletePanelsAnd21HistoriesPreserved": true,
+        "allInventoryTeamsRecipesAndShopStockPreserved": true,
+        "localIdentityPreserved": true,
+        "profilePreservedExceptNormalLoginTime": true,
+        "noDuplicateCandyRequestOrReceipt": true,
+        "noNewHttp400Or503AfterRestart": true
+      }
+    },
+    "powerItems": {
+      "document": "progress/ios-power-items-C36-20261205.md",
+      "candidate": 36,
+      "nativePowerRecover": {
+        "candidate": 36,
+        "originalDetailCancelAndSuccessObserved": true,
+        "originalEnergyBefore": 90,
+        "originalEnergyAfter": 140,
+        "originalPanelLevel70AndSp10451Unchanged": true,
+        "originalBagBefore": 39,
+        "originalBagAfter": 38,
+        "originalRepeatedUseBlockedAt140WithoutSecondConsumption": true,
+        "oneNativeRequestAndMutation": true,
+        "rawPowerAndPartialDecayTickIndependentlyVerified": true,
+        "helpingClockUpdatedWithoutPanelRecalculation": true,
+        "allOther519CompletePanelsAnd21SleepHistoriesPreserved": true,
+        "inventoryOnlyOnePillowConsumed": true,
+        "teamsRecipesShopStockAndLocalIdentityPreserved": true,
+        "coldRestartPending": false,
+        "noNewHttp400Or503": true,
+        "officialAppAccessed": false,
+        "originalPanelAndBagObservedAfterColdRestart": true,
+        "all520CompletePanelsInventoryHistoryTeamsRecipesAndStockPreserved": true,
+        "profilePreservedExceptNormalLoginTime": true,
+        "noDuplicateRequestOrReceiptAfterRestart": true
+      },
+      "localPolicy": {
+        "route": "/api/item/use-power-recover",
+        "requestFields": [
+          "udVer",
+          "tgtin",
+          "tzof",
+          "stzof"
+        ],
+        "targetFields": [
+          "pid",
+          "item",
+          "num"
+        ],
+        "responseData": [
+          "UD"
+        ],
+        "originalUiEligibility": "current energy below 100; result may exceed 100",
+        "nativeInventoryType": 22,
+        "originalMasterItems": [
+          {
+            "id": 1,
+            "displayGain": 50
+          },
+          {
+            "id": 2,
+            "displayGain": 20
+          }
+        ],
+        "localPolicy": "local-power-recover-native-master-v1",
+        "localPolicyDetails": "Master display amount converted to raw tenths; beneficial nature only; result capped at150. Each requested use must start below100.",
+        "closedOfficialServerFormulaRecovered": false,
+        "beneficialNatureAndMultiUseNativeUiVerified": false,
+        "atomicInventoryAndPokemonCommit": true,
+        "clockOutboxInSameTransaction": true,
+        "partialHelpingWorkAndBankedSkillsPreserved": true
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 36,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "originalWireShapedHttpPowerRecover": true,
+          "oneItemAndOneTargetOnly": true,
+          "originalRawPowerUnitsAndPartialDecayTickPreserved": true,
+          "oneDurableMutationAndClockReceipt": true,
+          "unrelatedPanelsHistoryInventoryTeamsRecipesAndStockPreserved": true,
+          "sourcePairedBackupUnchanged": true,
+          "separateProcessRestartAndOldRetryVerified": false,
+          "partnerCount": 520,
+          "verifiedMediaReferences": 15,
+          "nativeResourceBridgeIsExplicitTestFixture": true,
+          "resourceFetchAllowed": false,
+          "phoneDataWritten": false,
+          "nativeUiVerified": false
+        },
+        "restart": {
+          "candidate": 36,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "originalWireShapedHttpPowerRecover": true,
+          "oneItemAndOneTargetOnly": true,
+          "originalRawPowerUnitsAndPartialDecayTickPreserved": true,
+          "oneDurableMutationAndClockReceipt": true,
+          "unrelatedPanelsHistoryInventoryTeamsRecipesAndStockPreserved": true,
+          "sourcePairedBackupUnchanged": true,
+          "separateProcessRestartAndOldRetryVerified": true,
+          "partnerCount": 520,
+          "verifiedMediaReferences": 15,
+          "nativeResourceBridgeIsExplicitTestFixture": true,
+          "resourceFetchAllowed": false,
+          "phoneDataWritten": false,
+          "nativeUiVerified": false
+        }
+      },
+      "tests": {
+        "focusedPowerRecovery": 9,
+        "sharedService": 1006,
+        "sharedServiceSeconds": 114.153,
+        "ios": 56,
+        "iosSeconds": 8.347,
+        "existingResourceWarnings": true,
+        "assertionFailures": 0
       }
     }
   },
   "next": [
-    "Continue 209-scenario native gameplay ledger: 42 partial, 167 pending; all still require final same-IPA regression.",
-    "Verify original nickname text input, normal growth/items and local premium feature before original note editor submission.",
+    "Continue 209-scenario native gameplay ledger: 44 partial, 165 pending; final same-IPA regression is still required.",
+    "Verify remaining original items, evolution, nickname entry, teams, skills and local premium before the note editor UI.",
     "Resolve daily gift provenance, old C26 photo reference and measured audio; retain later maximums, official-save-copy and editor interfaces."
   ],
   "onlineResources": {

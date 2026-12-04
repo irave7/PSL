@@ -188,5 +188,29 @@
     "localIdentityPreserved": true,
     "normalProfileLoginTimeOnlyChanged": true,
     "noSecondGrowthRequestOrReceipt": true
+  },
+  "nativeCandyConversion": {
+    "candidate": 35,
+    "originalItemDetailQuantityAndSuccessPopupObserved": true,
+    "detailCancelDidNotConsume": true,
+    "handyCandyBefore": 79,
+    "handyCandyAfter": 78,
+    "familyCandyBefore": 40,
+    "familyCandyAfter": 43,
+    "ratioIndependentlyMatchesCurrentMaster": true,
+    "targetIsNativeFamilyCandyId": true,
+    "oneNativeExchangeRequestAndReceipt": true,
+    "onlyTwoInventoryCountsChanged": true,
+    "allPokemonHistoryTeamsRecipesAndShopStockPreserved": true,
+    "dreamShardsUnchanged": 737346,
+    "noNewHttp400Or503": true,
+    "coldRestartPending": false,
+    "originalPanelCandy43Level2Sp264ObservedAfterColdRestart": true,
+    "all520CompletePanelsAnd21HistoriesPreserved": true,
+    "allInventoryTeamsRecipesAndShopStockPreserved": true,
+    "localIdentityPreserved": true,
+    "profilePreservedExceptNormalLoginTime": true,
+    "noDuplicateCandyRequestOrReceipt": true,
+    "noNewHttp400Or503AfterRestart": true
   }
 }

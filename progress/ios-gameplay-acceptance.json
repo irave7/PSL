@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 35,
-  "lastNativeVerifiedCandidate": 35,
-  "candidateUnderVerification": 35,
+  "installedCandidate": 36,
+  "lastNativeVerifiedCandidate": 36,
+  "candidateUnderVerification": 36,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 167,
-    "partial": 42
+    "pending": 165,
+    "partial": 44
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -1824,13 +1824,13 @@
       "title": "活力枕頭",
       "operation": "寶可夢→盒子→指定個體→目標操作→返回",
       "expected": "完成「活力枕頭」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-C36",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-observed-C36",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1838,8 +1838,10 @@
         "status": "pending",
         "note": "活力枕頭使用、性格修正、上限及幫忙時鐘銜接待核驗。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-power-items-C36-20261205.json"
+      ],
+      "note": "C35原版活力100阻止使用；C36原版拉帝亞斯使用枕頭，活力90→140、庫存39→38，取消及恢復後再用均不扣第二顆。冷重啟原版仍140/庫存38；完整面板、21筆歷史、隊伍、食譜與限購保持。Master單位與幫忙計時核對通過；性格增益／多目標僅服務測試，本地重建規則不冒充官方伺服器公式。"
     },
     {
       "id": "I078",
@@ -1870,13 +1872,13 @@
       "title": "萬能糖果轉換",
       "operation": "寶可夢→盒子→指定個體→目標操作→返回",
       "expected": "完成「萬能糖果轉換」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-C35",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-observed-C35",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1884,8 +1886,10 @@
         "status": "verified",
         "note": "指定萬能糖果M×2→家族糖果40、進化與冷啟動已實測。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "note": "C35原版1顆萬能糖果S轉換、取消與成功提示已見；庫存79→78，對應家族糖果40→43，Master比例一致。冷重啟原版仍糖果43/Lv2/SP264，完整資料保持且無重複交易。M/L、批量與其他家族待原版實測。"
     },
     {
       "id": "I080",
@@ -3669,18 +3673,19 @@
       "expected": "消耗與面板原子保存，不多扣或回退",
       "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "partial-native-C35",
+        "原版介面完成": "partial-native-C36",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pass-observed-C35",
+        "冷重啟保存": "pass-observed-C36",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-notes-box-C35-20261205.json"
+        "ios-notes-box-C35-20261205.json",
+        "ios-power-items-C36-20261205.json"
       ],
       "phase": "normal-gameplay",
-      "note": "C35正常糖果升級後完整關閉重開，原版Lv2/SP264/糖果40/距下一級31EXP及權威面板相同；無第二次升級請求或收據。進化／種子中斷仍待驗。"
+      "note": "C35正常糖果升級與轉換、C36活力枕頭，原版操作後冷重啟保存通過。枕頭僅1請求/1交易，已有幫忙進度透過持久收據銜接；進化與種子真機中斷仍待驗。"
     },
     {
       "id": "D054",
