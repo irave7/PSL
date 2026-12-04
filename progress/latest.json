@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-12-04",
   "clientVersion": "3.10.0",
-  "candidate": 44,
+  "candidate": 49,
   "fullGameAccepted": false,
   "mainAcceptance": {
     "verified": 39,
@@ -20,23 +20,51 @@
     "firstInstallOnly": true,
     "existingProgressPreserved": true,
     "offlineBundledFallbackVerified": true,
-    "bulkResourcesStillBundled": true
+    "bulkResourcesStillBundled": false
   },
   "apk": {
-    "file": "PokemonSleep-3.10.0-local-online-save-C44-20261204.apk",
-    "bytes": 1635036589,
-    "sha256": "2d2617b111b130acb09f66fdb7326306bade07f7f484bceff65e3d9197d38493",
+    "file": "PokemonSleep-3.10.0-local-online-resources-C49-20261204.apk",
+    "bytes": 169740951,
+    "sha256": "fb8fa353bedafd2915a842ef3291a960b0cab684e3de4b2c451d1d55a475b845",
     "delivery": "local-artifact"
   },
   "ios": {
     "preparationStarted": true,
     "deviceAndSigningReadinessChecked": true,
-    "officialIpaAvailable": false,
-    "downloadLoginPending": true,
-    "ipaAvailable": false
+    "officialIpaAvailable": true,
+    "downloadLoginPending": false,
+    "ipaAvailable": false,
+    "officialVersion": "3.10.0 (1614)",
+    "encryptedExecutablesObserved": true,
+    "independentHelperSigned": true,
+    "helperVerifiedOnPhone": false
   },
   "next": [
-    "Official iOS IPA acquisition and encryption/layout inspection",
-    "Independent iOS runtime and signing prototype"
-  ]
+    "Continue the incomplete full-game acceptance matrix and review mechanisms changed by official versions",
+    "Verify the signed iOS interoperability helper on the connected phone, then build an independent iOS runtime"
+  ],
+  "onlineResources": {
+    "platform": "android",
+    "resourceRelease": "android-resources-3.10.0-c44-v1",
+    "indexSha256": "a347475f94baa23afc8b4be4c7a9476f90522a78cd16a1eaddcc386010bc6813",
+    "verifiedPackCount": 256,
+    "verifiedBytes": 1463341087,
+    "cloudDownloadTestLineage": [
+      45,
+      46,
+      47
+    ],
+    "latestZeroCacheFullDownloadRetested": false,
+    "c49CampAndBoxVerified": true,
+    "offlineColdCampVerified": true,
+    "noDuplicateDownloadJobs": true
+  },
+  "updatePolicy": {
+    "document": "docs/resource-update-policy.md",
+    "platformSpecificResources": true,
+    "existingSavesPreserved": true,
+    "sameIndexDownloadBytes": 0,
+    "unknownOfficialVersionsRequireReview": true,
+    "iosRuntimeImplemented": false
+  }
 }

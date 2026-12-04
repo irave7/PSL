@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "platform": "android",
+  "clientVersion": "3.10.0",
+  "format": "deflate-ranges-v1",
+  "releaseTag": "android-resources-3.10.0-c44-v1",
+  "indexUrl": "https://github.com/irave7/PSL/releases/download/android-resources-3.10.0-c44-v1/resource-index-android-3.10.0.json",
+  "indexSha256": "a347475f94baa23afc8b4be4c7a9476f90522a78cd16a1eaddcc386010bc6813",
+  "indexBytes": 3154935,
+  "packCount": 256,
+  "uniqueBundles": 8366,
+  "compressedBytes": 1463341087,
+  "containsSaveData": false,
+  "containsExecutableCode": false,
+  "discoveryOnly": true,
+  "note": "Apps use their embedded pinned index; this metadata does not authorize automatic native, gameplay or save updates."
+}
