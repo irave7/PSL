@@ -2,12 +2,8 @@
   "schemaVersion": 1,
   "date": "2026-12-04",
   "clientVersion": "3.10.0",
-  "candidate": 42,
+  "candidate": 44,
   "fullGameAccepted": false,
-  "tests": {
-    "service": 912,
-    "frozenResearch": 67
-  },
   "mainAcceptance": {
     "verified": 39,
     "partial": 58,
@@ -19,9 +15,28 @@
     "partners": 518,
     "manifest": "saves/android/latest.json"
   },
+  "onlineSaveDownload": {
+    "verifiedOnAndroid": true,
+    "firstInstallOnly": true,
+    "existingProgressPreserved": true,
+    "offlineBundledFallbackVerified": true,
+    "bulkResourcesStillBundled": true
+  },
+  "apk": {
+    "file": "PokemonSleep-3.10.0-local-online-save-C44-20261204.apk",
+    "bytes": 1635036589,
+    "sha256": "2d2617b111b130acb09f66fdb7326306bade07f7f484bceff65e3d9197d38493",
+    "delivery": "local-artifact"
+  },
+  "ios": {
+    "preparationStarted": true,
+    "deviceAndSigningReadinessChecked": true,
+    "officialIpaAvailable": false,
+    "downloadLoginPending": true,
+    "ipaAvailable": false
+  },
   "next": [
-    "APK online inherited-save download and verification",
-    "APK delivery",
-    "IPA port project"
+    "Official iOS IPA acquisition and encryption/layout inspection",
+    "Independent iOS runtime and signing prototype"
   ]
 }
