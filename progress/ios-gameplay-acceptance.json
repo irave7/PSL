@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 36,
-  "lastNativeVerifiedCandidate": 36,
-  "candidateUnderVerification": 36,
+  "installedCandidate": 37,
+  "lastNativeVerifiedCandidate": 37,
+  "candidateUnderVerification": 37,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 165,
-    "partial": 45
+    "pending": 164,
+    "partial": 46
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4467,20 +4467,21 @@
       "title": "每日免費禮物",
       "operation": "商店→每日免費禮物→領取→重開",
       "expected": "本地每日發放、容量與收據一致，不回503；機率來源未核實須標明",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "數值與存檔正確": "C37-service-and-signed-runtime-pass-native-claim-pending",
         "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
+        "重試與中斷恢復": "C37-service-and-separate-process-restart-pass-native-claim-pending",
         "冷重啟保存": "pending",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-research-media-C33-20261205.json"
+        "ios-daily-gift-C37-20261205.json",
+        "local-service/test_daily_gift_protocol.py"
       ],
       "phase": "normal-gameplay",
-      "note": "已觀察到未實作路由；原生請求及回覆欄位已核對，獎品池及機率仍待處理，不算可用。"
+      "note": "C37原版每日好禮協定、本地04:00日界、499次歷史觀測權重及原子收據已實作。1020服務/56iOS及精確簽名包HTTP獨立重啟通過；真機營地/商店正常且520伙伴/21歷史保留。鏡像未能捲到按鈕，未領取，原版領取/結果/已領狀態仍待驗；不宣稱官方3.10機率。"
     },
     {
       "id": "D095",

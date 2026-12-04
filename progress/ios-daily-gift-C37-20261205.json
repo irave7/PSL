@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 37,
+  "fullGameAccepted": false,
+  "dailyGiftContract": {
+    "schemaVersion": 1,
+    "platform": "ios",
+    "client": "3.10.0-1614",
+    "path": "/api/dia-shop/daily-bonus",
+    "nativeRequestKeys": [
+      "udVer",
+      "sc",
+      "tzof",
+      "stzof"
+    ],
+    "nativeDataKeys": [
+      "result",
+      "UD"
+    ],
+    "nativeResultKeys": [
+      "rType",
+      "id",
+      "cnt"
+    ],
+    "dailyMarker": "main.dbonus.ymd:nullable Int32 YYYYMMDD",
+    "status": "implemented-C37-build-and-signed-runtime-pass-native-claim-pending",
+    "remaining": [
+      "Original iPhone gift claim, result popup, claimed state, restart and repeat remain unverified; mirrored scroll/drag/PageDown did not reveal card.",
+      "Current official3.10 probabilities are unverified; versioned empirical local policy remains explicit.",
+      "Final same-IPA regression across all native error and capacity branches."
+    ],
+    "officialGiftProbabilityVerified": false,
+    "privateDisassemblyPublished": false,
+    "nativeDailyMarker": "main.dbonus.ymd:nullable Int32 YYYYMMDD",
+    "nativeDailyRolloverHour": 4,
+    "requestScType": "Int32 scene: 1 general store, 2 sleep-research store (pinned native callers)",
+    "uiShopReachedOnCandidate": 37,
+    "mirrorShopScrollingSupported": false,
+    "sourceGameBodyChanged": false,
+    "notes": [
+      "Own C33 General Store opens normally; supported scroll commands did not reveal the lower gift card.",
+      "Do not treat this computer-control limitation as a product defect."
+    ],
+    "nativeResultMapping": {
+      "rType": "original ItemTypes enum",
+      "id": "numeric string parsed by original client",
+      "cnt": "Int32 item count"
+    },
+    "implementedCandidate": 37,
+    "policy": "local-daily-gift-empirical-20231220-v1",
+    "probabilityProvenance": {
+      "kind": "primary-observation-study",
+      "observations": 499,
+      "samplingDates": "2023-12-14 through 2023-12-20",
+      "url": "https://wikiwiki.jp/poke_sleep/%E6%A4%9C%E8%A8%BC/%E3%83%87%E3%82%A4%E3%83%AA%E3%83%BC%E3%82%AE%E3%83%95%E3%83%88",
+      "currentOfficial310OddsProven": false
+    },
+    "nativeErrorEnums": {
+      "26402": "FAILED_DAILY_BONUS_ITEM",
+      "26403": "FAILED_DAILY_BONUS_FULL_ITEM_BAG",
+      "26404": "FAILED_DAILY_BONUS_MINUS_DIA"
+    },
+    "nativeNegativeWalletCheck": "original CheckRequestFreeItem checks sign of DiaAll, not the paid/free components",
+    "bagPolicy": "Original client blocks initially full consumable bag. The primary observation study reports one free slot permits all3biscuits; diamond gifts also require a spare slot."
+  },
+  "tests": {
+    "focusedRelated": 55,
+    "sharedService": 1020,
+    "sharedServiceSeconds": 109.887,
+    "ios": 56,
+    "iosSeconds": 8.429,
+    "assertionFailures": 0,
+    "existingResourceWarnings": true
+  },
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137135251,
+    "ipaSha256": "b77d9a9546bc3de9f30909049e1290848456b59775df02725911c0cba5369bcd",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 109,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "packagedRuntime": {
+    "first": {
+      "candidate": 37,
+      "phase": "first",
+      "exactSignedRuntimeStart": true,
+      "originalWireShapedHttpDailyGift": true,
+      "resultMatchesPersistentPrfAndEmpiricalPool": true,
+      "oneDurableClaimOnly": true,
+      "unrelatedWorldPartitionsPreserved": true,
+      "sourcePairedBackupUnchanged": true,
+      "independentProcessRestartOldRetryAndOriginalRepeatCodeVerified": false,
+      "partnerCount": 520,
+      "verifiedSleepMediaReferences": 15,
+      "nativeResourceBridgeIsExplicitTestFixture": true,
+      "resourceFetchAllowed": false,
+      "phoneDataWritten": false,
+      "nativeUiVerified": false,
+      "officialCurrentOddsKnown": false
+    },
+    "restart": {
+      "candidate": 37,
+      "phase": "restart",
+      "exactSignedRuntimeStart": true,
+      "originalWireShapedHttpDailyGift": true,
+      "resultMatchesPersistentPrfAndEmpiricalPool": true,
+      "oneDurableClaimOnly": true,
+      "unrelatedWorldPartitionsPreserved": true,
+      "sourcePairedBackupUnchanged": true,
+      "independentProcessRestartOldRetryAndOriginalRepeatCodeVerified": true,
+      "partnerCount": 520,
+      "verifiedSleepMediaReferences": 15,
+      "nativeResourceBridgeIsExplicitTestFixture": true,
+      "resourceFetchAllowed": false,
+      "phoneDataWritten": false,
+      "nativeUiVerified": false,
+      "officialCurrentOddsKnown": false
+    }
+  },
+  "phoneUpdate": {
+    "candidate": 37,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true,
+    "launchRecoveredAfterMirrorReconnect": true
+  },
+  "nativeBoot": {
+    "candidate": 37,
+    "serviceReady": true,
+    "nativeTitleAndCampAndGeneralShopObserved": true,
+    "ownedInstallPreservedAllPairedTables": true,
+    "partners": 520,
+    "histories": 21,
+    "allPanelsHistoriesInventoryTeamsRecipesStockAndIdentityPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "giftClaimNativeUiVerified": false,
+    "giftClaimNotAttempted": true,
+    "dailyGiftReceipts": 0,
+    "scrollAndDragAndPageDownDidNotRevealOffscreenGiftCard": true,
+    "offscreenControlNotAClaimedProductFailure": true
+  },
+  "limits": [
+    "Original gift claim UI not verified; no claim sent or reward granted on phone.",
+    "Historical499-draw study is not official/current3.10 odds.",
+    "Native bridge in Mac runtime QA is an explicit no-download fixture.",
+    "Full game remains unaccepted; permanent premium/maxima/editor not enabled."
+  ],
+  "publishedPrivateData": false
+}
