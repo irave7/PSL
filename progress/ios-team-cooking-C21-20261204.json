@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "platform": "ios",
+  "candidate": 21,
+  "scope": "original-ui-team-change-and-manual-cooking",
+  "fullGameAccepted": false,
+  "team": {
+    "originalTeamSwitchConfirmationObserved": true,
+    "originalReturnToCampObserved": true,
+    "originalTeamSpBefore": 48074,
+    "originalTeamSpAfter": 31687,
+    "changedTeamRows": 2
+  },
+  "cooking": {
+    "originalUiObserved": true,
+    "recipeId": 3011,
+    "ingredientKey": "04_8",
+    "ingredientBefore": 23,
+    "ingredientUsed": 7,
+    "ingredientAfter": 16,
+    "extraIngredients": 0,
+    "baseEnergyPreview": 814,
+    "fieldBonusPercent": 95,
+    "resultEnergy": 1587,
+    "energyBefore": 21252,
+    "energyAfter": 22839,
+    "recipeLevelShown": 2,
+    "recipeEnergySaved": 1587,
+    "nextLevelRemainingShown": 737
+  },
+  "checks": {
+    "energyDifferenceMatches": true,
+    "onlyMilkInventoryChanged": true,
+    "milkDecrementMatches": true,
+    "partnerCountPreserved": true,
+    "requestedCaptainAvatarPreserved": true
+  },
+  "limitations": [
+    "Cold restart after this cooking not yet performed",
+    "Background refund-notification and generate-friend-code routes observed but not implemented; not claiming zero errors across all menus",
+    "Sleep native flow awaits first microphone permission decision",
+    "Camp candy bubble tap has not yet established a receive-candy receipt"
+  ]
+}

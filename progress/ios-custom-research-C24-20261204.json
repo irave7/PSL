@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "platform": "ios",
+  "candidate": 24,
+  "ipaBytes": 137112249,
+  "ipaSha256": "78f7b3f08623b9559126aed670636549873865084abc25eaab6b14fb39e1dff8",
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137112249,
+    "ipaSha256": "78f7b3f08623b9559126aed670636549873865084abc25eaab6b14fb39e1dff8",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 103,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "lastNativeGameplayCandidate": 21,
+  "fullGameAccepted": false,
+  "nativeCustomEntryVerified": false,
+  "nativeGameplay": {
+    "teamFiveSwitchPassed": true,
+    "manualMilkCookingEnergy": 1587,
+    "milkBefore": 23,
+    "milkAfter": 16,
+    "campEnergyBefore": 21252,
+    "campEnergyAfter": 22839,
+    "captainRibbonAvatarAfterColdRestartPassed": true,
+    "sleepStartObserved": true,
+    "sleepRecordCallsAfterShortMeasurement": 0,
+    "shortMeasurementEndedByStoppingOwnedProcess": true,
+    "microphonePermissionUserGranted": true
+  },
+  "customResearch": {
+    "durationMinutes": [
+      1,
+      780
+    ],
+    "score": [
+      0,
+      100
+    ],
+    "nativeSleepTypes": [
+      0,
+      1,
+      4
+    ],
+    "ordinaryMeasurementRulesChanged": false,
+    "customInputsIndependent": true,
+    "microphoneNeeded": false,
+    "atomicCommit": true,
+    "unfinishedUnrecordedStartArchived": true,
+    "recordedOrFeedingResearchProtected": true,
+    "partialHistoryCompatibilityFixed": true,
+    "userRequestedGameStyleEntryImplemented": true,
+    "entryPlacementNativeVerificationPending": true
+  },
+  "tests": {
+    "sharedFullSuiteBeforePartialHistoryCompatibilityFix": 951,
+    "relatedAfterCompatibilityFix": 65,
+    "ios": 44
+  },
+  "packagedFirst": {
+    "phase": "first",
+    "packagedEngine": true,
+    "originalPhoneDataWritten": false,
+    "nativeUiVerified": false,
+    "customDurationSeconds": 120,
+    "customScore": 73,
+    "customType": 4,
+    "visitorCount": 4,
+    "beforeBox": 518,
+    "afterBox": 519,
+    "feedingAndReportCommitted": true,
+    "retryDidNotReroll": true,
+    "captainAvatarPreserved": true,
+    "recipeHistoryPreserved": true,
+    "cookingMilkPreserved": true,
+    "ownedSourceBackupsUnchanged": true
+  },
+  "packagedRestart": {
+    "phase": "restart",
+    "packagedEngine": true,
+    "separateProcess": true,
+    "nativeUiVerified": false,
+    "boxCount": 519,
+    "recruitedPanelPreserved": true,
+    "oldCustomRetryDidNotCreateNewResearch": true,
+    "feedingRetryDidNotRecruitTwice": true,
+    "captainAvatarPreserved": true,
+    "originalPhoneDataWritten": false,
+    "ownedSourceBackupsUnchanged": true
+  },
+  "phone": {
+    "installed": true,
+    "savePreserved": true,
+    "launched": false,
+    "launchDeferred": "iPhone and Mac locked; awaiting user unlock",
+    "officialAppOperated": false,
+    "androidOperated": false
+  },
+  "remaining": [
+    "Original iPhone custom UI, title return, photography, feeding and Box after cold restart still unverified",
+    "Full gameplay ledger remains incomplete",
+    "refund-notification and generate-friend-code observed but not implemented"
+  ]
+}

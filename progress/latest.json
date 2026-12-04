@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-camp-avatar-C21-20261204.md",
+    "progressDocument": "progress/ios-custom-research-C24-20261204.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -549,36 +549,70 @@
     },
     "phoneOperationsRequireFreshCoordination": true,
     "installedOriginalUiCandidate": {
-      "candidate": 21,
-      "ipaBytes": 137097881,
-      "ipaSha256": "2ea4c53f3806679398c967a1d307dbda4653118735b8981b347dfcdd87c5f3a4",
+      "candidate": 24,
+      "schemaVersion": 1,
+      "scope": "mac-static-independent-original-ui-audit",
+      "bundleIdentifier": "io.pokesleepsgp.psl",
       "signedAndStrictlyVerified": true,
       "machOBinaries": 73,
-      "resolvedDependencies": 225,
-      "serviceModulesVerified": 101,
-      "originalFilesCheckedBeforeSigning": 904,
+      "resolvedDependencies": 228,
+      "allNativeBinariesArm64AndClear": true,
+      "zipMatchesSignedTree": true,
       "independentKeychainEntitlements": true,
       "sharedOfficialCapabilities": false,
-      "originalUiExecutionVerified": true,
-      "playableGameVerified": false
+      "originalLicenseFilesIncluded": false,
+      "originalFilesCheckedBeforeSigning": 904,
+      "ipaBytes": 137112249,
+      "ipaSha256": "78f7b3f08623b9559126aed670636549873865084abc25eaab6b14fb39e1dff8",
+      "originalUiExecutionVerified": false,
+      "playableGameVerified": false,
+      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+      "fullWorldIntegration": true,
+      "serviceModulesVerified": 103,
+      "commonDataFilesVerified": 8,
+      "synchronousPreMainGatePrepared": true,
+      "nativeUnkeyedCachePrepared": true,
+      "approvedAppIconApplied": true,
+      "staticAssetMetadataFilesVerified": 16,
+      "originalDocumentFilesVerified": 10,
+      "privateInitialSaveMediaFilesVerified": 15,
+      "nativeResourceTransportLinked": true,
+      "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 21,
-      "ipaBytes": 137097881,
-      "ipaSha256": "2ea4c53f3806679398c967a1d307dbda4653118735b8981b347dfcdd87c5f3a4",
+      "candidate": 24,
+      "schemaVersion": 1,
+      "scope": "mac-static-independent-original-ui-audit",
+      "bundleIdentifier": "io.pokesleepsgp.psl",
       "signedAndStrictlyVerified": true,
       "machOBinaries": 73,
-      "resolvedDependencies": 225,
-      "serviceModulesVerified": 101,
-      "originalFilesCheckedBeforeSigning": 904,
+      "resolvedDependencies": 228,
+      "allNativeBinariesArm64AndClear": true,
+      "zipMatchesSignedTree": true,
       "independentKeychainEntitlements": true,
       "sharedOfficialCapabilities": false,
-      "originalUiExecutionVerified": true,
-      "playableGameVerified": false
+      "originalLicenseFilesIncluded": false,
+      "originalFilesCheckedBeforeSigning": 904,
+      "ipaBytes": 137112249,
+      "ipaSha256": "78f7b3f08623b9559126aed670636549873865084abc25eaab6b14fb39e1dff8",
+      "originalUiExecutionVerified": false,
+      "playableGameVerified": false,
+      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+      "fullWorldIntegration": true,
+      "serviceModulesVerified": 103,
+      "commonDataFilesVerified": 8,
+      "synchronousPreMainGatePrepared": true,
+      "nativeUnkeyedCachePrepared": true,
+      "approvedAppIconApplied": true,
+      "staticAssetMetadataFilesVerified": 16,
+      "originalDocumentFilesVerified": 10,
+      "privateInitialSaveMediaFilesVerified": 15,
+      "nativeResourceTransportLinked": true,
+      "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 21,
-    "installedCandidate": 21,
+    "latestSignedCandidate": 24,
+    "installedCandidate": 24,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -976,7 +1010,13 @@
       "finalRelatedTestsPassed": 37,
       "fullGameAccepted": false,
       "requestedAvatarApplicationScope": "Pinned original captain 2000-hour ribbon, saved via profile protocol on stopped owned-world copy; original UI display confirmed after cold restart. Native picker scrolling remains a tool limitation.",
-      "remainingScope": "196-scenario detailed iOS ledger; most ordinary gameplay branches still pending"
+      "remainingScope": "196-scenario detailed iOS ledger; most ordinary gameplay branches still pending",
+      "scope": "Last observed original iPhone gameplay; candidate 24 is installed but not launched because both devices are locked.",
+      "fiveMemberTeamSwitchObserved": true,
+      "manualCookingObserved": {
+        "ingredientUsed": 7,
+        "energyAdded": 1587
+      }
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1001,18 +1041,92 @@
     },
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
-      "scenarios": 196,
+      "scenarios": 207,
       "apkReferenceTopics": 114,
-      "additionalBranches": 82,
-      "partial": 5,
-      "pending": 191,
+      "additionalBranches": 93,
+      "partial": 13,
+      "pending": 194,
       "fullGameAccepted": false
+    },
+    "lastNativeGameplayVerifiedCandidate": 21,
+    "customResearch": {
+      "candidate": 24,
+      "inputs": {
+        "durationMinutes": [
+          1,
+          780
+        ],
+        "score": [
+          0,
+          100
+        ],
+        "nativeSleepTypes": [
+          0,
+          1,
+          4
+        ],
+        "ordinaryMeasurementRulesChanged": false,
+        "customInputsIndependent": true,
+        "microphoneNeeded": false,
+        "atomicCommit": true,
+        "unfinishedUnrecordedStartArchived": true,
+        "recordedOrFeedingResearchProtected": true,
+        "partialHistoryCompatibilityFixed": true,
+        "userRequestedGameStyleEntryImplemented": true,
+        "entryPlacementNativeVerificationPending": true
+      },
+      "packagedFirst": {
+        "phase": "first",
+        "packagedEngine": true,
+        "originalPhoneDataWritten": false,
+        "nativeUiVerified": false,
+        "customDurationSeconds": 120,
+        "customScore": 73,
+        "customType": 4,
+        "visitorCount": 4,
+        "beforeBox": 518,
+        "afterBox": 519,
+        "feedingAndReportCommitted": true,
+        "retryDidNotReroll": true,
+        "captainAvatarPreserved": true,
+        "recipeHistoryPreserved": true,
+        "cookingMilkPreserved": true,
+        "ownedSourceBackupsUnchanged": true
+      },
+      "packagedSeparateProcessRestart": {
+        "phase": "restart",
+        "packagedEngine": true,
+        "separateProcess": true,
+        "nativeUiVerified": false,
+        "boxCount": 519,
+        "recruitedPanelPreserved": true,
+        "oldCustomRetryDidNotCreateNewResearch": true,
+        "feedingRetryDidNotRecruitTwice": true,
+        "captainAvatarPreserved": true,
+        "originalPhoneDataWritten": false,
+        "ownedSourceBackupsUnchanged": true
+      },
+      "nativeEntryVerified": false,
+      "phoneState": {
+        "installed": true,
+        "savePreserved": true,
+        "launched": false,
+        "launchDeferred": "iPhone and Mac locked; awaiting user unlock",
+        "officialAppOperated": false,
+        "androidOperated": false
+      },
+      "tests": {
+        "sharedFullSuiteBeforePartialHistoryCompatibilityFix": 951,
+        "relatedAfterCompatibilityFix": 65,
+        "ios": 44
+      },
+      "document": "progress/ios-custom-research-C24-20261204.md"
     }
   },
   "next": [
-    "Continue the 196-scenario iPhone original-UI gameplay ledger, fixing every observed failure with accounting and restart checks",
-    "Verify iPhone team/help/skills/cooking/research/feeding/recruitment, dynamic media and durable cold-restart recovery",
-    "After normal gameplay acceptance apply requested safe legal maxima, local pass/camp effects, shiny camp Snorlax and maximum-level nightcap Pikachu; editor UI later"
+    "Unlock Mac and iPhone, then verify candidate 24 local custom UI into the original research, photography, feeding and recruitment scenes",
+    "Cold-restart the iPhone after recruitment and compare authoritative world/help state; packaged Mac copy already passes, native UI remains pending",
+    "Continue the 207-scenario gameplay ledger, including observed refund notification and researcher code gaps; later apply requested local maximums and optional settings"
   ],
   "onlineResources": {
     "platform": "android",
