@@ -4,12 +4,12 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 46,
-  "lastNativeVerifiedCandidate": 46,
-  "candidateUnderVerification": 46,
+  "installedCandidate": 47,
+  "lastNativeVerifiedCandidate": 47,
+  "candidateUnderVerification": 47,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 158,
+    "pending": 160,
     "partial": 57
   },
   "acceptanceGates": [
@@ -4649,14 +4649,55 @@
         "原版介面完成": "pending",
         "數值與存檔正確": "pass-C46-backend-and-exact-signed-natural-two-bank-HTTP-native-animation-pending",
         "取消與條件不足": "pending",
-        "重試與中斷恢復": "pass-C46-clock-legacy-pity-Hisui-rollback-concurrency-and-independent-restart",
+        "重試與中斷恢復": "pass-C47-unexecuted-natural-and-pity-bank-held-or-collected-cold-repair-native-activation-pending",
         "冷重啟保存": "pending",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-stockpile-C46-20261205.json"
+        "ios-stockpile-C46-20261205.json",
+        "ios-bad-dreams-C47-20261205.json"
       ],
-      "note": "C46補原版effect14累加表與skPm.eSCnt；25%釋放和10次後強制釋放明列本機策略，非官方已核實機率。1113服務/56iOS及簽名包自然雙次／蓄力後非零釋放／獨立重啟通過，iPhone完成模型／營地／冷重啟，實際技能動畫待自然命中。"
+      "note": "C46補原版effect14累加表與skPm.eSCnt；25%釋放和10次後強制釋放明列本機策略，非官方已核實機率。1113服務/56iOS及簽名包自然雙次／蓄力後非零釋放／獨立重啟通過，iPhone完成模型／營地／冷重啟，實際技能動畫待自然命中。 C47精確簽名包額外發現並修復尚未點擊的蓄力銀行啟動讀取錯欄位；同一失敗配對副本不重置，兩次未領結果保持。原版iPhone帶銀行重啟仍待自然命中。"
+    },
+    {
+      "id": "D101",
+      "group": "skills",
+      "title": "惡夢能量與非惡屬性隊友活力扣減",
+      "operation": "原版營地→達克萊伊自然雙次命中→能量及活力動畫→重啟核對",
+      "expected": "七級Master數量按float32營地進位，非惡屬性每次扣12活力最低0，惡屬性免除；同交易與收據保存。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C47-backend-and-exact-signed-natural-double-HTTP-native-animation-pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C47-rollback-concurrent-retry-mirror-crash-real-help-clock-and-independent-restart",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-bad-dreams-C47-20261205.json"
+      ],
+      "note": "C47補技能22／effect20、同一幫忙隊伍完整種族參照與原版固定120單位扣減；1129服務／56iOS及簽名包雙次自然命中、兩名惡免除／三名非惡扣減或歸零通過。真機原版營地與完整冷重啟保持520伙伴21歷史，惡夢動畫待驗。命中沿用明列本機策略，不冒充官方伺服器機率。"
+    },
+    {
+      "id": "D102",
+      "group": "persistence_and_isolation",
+      "title": "蓄力已進銀行但未發動時完整重啟",
+      "operation": "原版隨風球自然進銀行→普通物品先拾取／暫留→未點技能直接完全退出→重開後逐次發動",
+      "expected": "啟動讀取已驗證的權威銀行結果，不改原始抽選、不清空技能；兩次待領身分與計數不變，發動後各計一次。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C47-exact-rejected-paired-save-repaired-without-reset-and-all-logical-tables-preserved",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C47-natural-or-pity-times-held-or-collected-and-separate-signed-process-restart",
+        "冷重啟保存": "pass-exact-signed-paired-copy-native-pending-bank-cold-still-pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-bad-dreams-C47-20261205.json"
+      ],
+      "note": "C47第一份候選包被簽名程式獨立重啟攔截，未安裝到手機；修正從保底／銀行權威表核對結果。保留原失敗資料，修正版原地重啟，兩次未發蓄力和全部世界資料保持，只正常啟動計數／單調時鐘前進；另一全新副本也通過。iPhone實際帶待領銀行的重啟仍待自然命中，不將副本證據移作原版動畫。"
     }
   ],
   "routeInventory": {
