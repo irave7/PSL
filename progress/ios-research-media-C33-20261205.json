@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 33,
+  "fullGameAccepted": false,
+  "fixes": {
+    "dynamicPhotoPersistence": "Original report photo bytes and references commit in the same local world transaction as research rewards.",
+    "coldRestart": "Runtime boot now resolves both initial manifest media and new world BLOBs using the same exact-byte verifier as native photo URLs.",
+    "shortManualResearch": "Explicit manual input accepts at least one minute; measured sleep retains its original 90-minute policy.",
+    "secondEntryWarning": "Second registration enters original time form without obsolete reward-only warning; native date validation and daily limit remain."
+  },
+  "nativeResearch": {
+    "executedCandidate": 32,
+    "autonomousAssistantUi": true,
+    "userClicksRequired": false,
+    "originalManualFormAndConfirmation": true,
+    "datesSetThroughExplicitUsbNativePickerCallbackFixture": true,
+    "timeWheelGestureVerified": false,
+    "secondResearchNumber": 2,
+    "durationMinutes": 60,
+    "nativeSleepType": 1,
+    "score": 6,
+    "visitorCount": 3,
+    "manualPhotoAndQuickResearchObserved": true,
+    "bonusThenGreatBiscuitObserved": true,
+    "newPartner": "Rattata",
+    "recruited": 1,
+    "boxBefore": 519,
+    "boxAfter": 520,
+    "photoSelectedInOriginalUi": true,
+    "returnedToCamp": true,
+    "researchRewardUi": {
+      "exp": 52,
+      "shards": 92
+    },
+    "noNewHttp400Or503DuringResearch": true
+  },
+  "coldRestartRegression": {
+    "candidate32Failed": true,
+    "phase": "start-local-service",
+    "cause": "static-manifest-only readiness rejected the newly saved photo",
+    "worldDataLost": false,
+    "fixedCandidate": 33
+  },
+  "nativeCandidate33": {
+    "coldStartupRecovered": true,
+    "campObserved": true,
+    "historyPhotoAndGraphObserved": true,
+    "boxObserved": 520,
+    "newPartnerPanelObserved": {
+      "species": "Rattata",
+      "level": 1,
+      "sp": 259
+    },
+    "secondFullProcessRestartCampObserved": true,
+    "candidate": 33,
+    "phase": "after",
+    "serviceReady": true,
+    "partnerCount": 520,
+    "sleepHistoryCount": 21,
+    "verifiedMediaReferences": 15,
+    "dynamicPhotoDigestValid": true,
+    "ownBundleOnly": true,
+    "successfulBoots": 36,
+    "newRecruitedPanelExactlyPreserved": true,
+    "allSleepHistoriesExactlyPreserved": true,
+    "photoExactlyPreserved": true,
+    "semanticJsonComparison": true
+  },
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137123050,
+    "ipaSha256": "db285d21af00f9034eb60468922445ecf9acfca1fa97c7d7c83f966c014aa3c5",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 105,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "phoneUpdate": {
+    "candidate": 33,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "packagedRuntime": {
+    "first": {
+      "candidate": 33,
+      "phase": "first",
+      "exactSignedPythonRuntimeStart": true,
+      "nativeResourceBridgeIsTestFixture": true,
+      "noResourceDownload": true,
+      "phoneDataWritten": false,
+      "partnerCount": 520,
+      "verifiedSleepMediaReferences": 15,
+      "dynamicPhotoHttpExactBytes": true,
+      "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+      "sourcePairedBackupUnchanged": true,
+      "successfulBoots": 35,
+      "nativeUiVerified": false
+    },
+    "restart": {
+      "candidate": 33,
+      "phase": "restart",
+      "exactSignedPythonRuntimeStart": true,
+      "nativeResourceBridgeIsTestFixture": true,
+      "noResourceDownload": true,
+      "phoneDataWritten": false,
+      "partnerCount": 520,
+      "verifiedSleepMediaReferences": 15,
+      "dynamicPhotoHttpExactBytes": true,
+      "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+      "sourcePairedBackupUnchanged": true,
+      "successfulBoots": 36,
+      "nativeUiVerified": false
+    }
+  },
+  "media": {
+    "newPhoneGeneratedPhotoBlobs": 1,
+    "nativeResearchReportUploadObserved": true,
+    "separateRegistrationUiObserved": false,
+    "hashValidatedAfterRestart": true,
+    "nativeCacheDeletedForRedownloadTest": false,
+    "newAudioUploadImplemented": false,
+    "privateMediaUploaded": false
+  },
+  "tests": {
+    "sharedService": 985,
+    "sharedServiceSeconds": 108.374,
+    "ios": 56,
+    "iosSeconds": 8.079,
+    "existingResourceWarnings": true
+  },
+  "pending": [
+    "Original time-wheel gestures through mirroring remain unverified; test dates used explicit native callback fixture.",
+    "History media recovery after removing rebuildable native cache, separate photo registration UI, and new measured audio.",
+    "Legacy pre-fix research photo references need recovery review.",
+    "Daily free gift route is still unimplemented; native request/result fields inspected, reward policy unresolved.",
+    "Remaining detailed ordinary-gameplay ledger, then requested maximums and editor UI."
+  ],
+  "privacy": {
+    "officialAppOperated": false,
+    "androidOperated": false,
+    "privatePhoneSaveUploaded": false,
+    "rawNativeDisassemblyUploaded": false
+  }
+}

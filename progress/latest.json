@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-manual-sleep-type-C30-20261204.md",
+    "progressDocument": "progress/ios-research-media-C33-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -96,13 +96,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137117834,
-      "ipaSha256": "82e0ec78ddd4745ba5fe83ae015e85a8413f40359be8c7caa14f21b70560d8c1",
+      "ipaBytes": 137123050,
+      "ipaSha256": "db285d21af00f9034eb60468922445ecf9acfca1fa97c7d7c83f966c014aa3c5",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 104,
+      "serviceModulesVerified": 105,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -172,7 +172,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C30 settings crash and type hit regions fixed and verified. Continue second manual research; mirrored time wheel does not respond to supported scrolling, and new photo persistence is incomplete.",
+      "currentBlock": "Original manual second research and new photo cold-start fixed and observed. Full 208-scenario gameplay remains incomplete; daily free gift and new audio upload are pending.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -552,7 +552,7 @@
         "Resolve remaining shared gameplay and official-save-copy import"
       ]
     },
-    "phoneOperationsRequireFreshCoordination": true,
+    "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
       "candidate": 24,
       "schemaVersion": 1,
@@ -585,7 +585,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 24,
+      "candidate": 33,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -598,13 +598,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137112249,
-      "ipaSha256": "78f7b3f08623b9559126aed670636549873865084abc25eaab6b14fb39e1dff8",
+      "ipaBytes": 137123050,
+      "ipaSha256": "db285d21af00f9034eb60468922445ecf9acfca1fa97c7d7c83f966c014aa3c5",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 103,
+      "serviceModulesVerified": 105,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -616,7 +616,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 24,
+    "latestSignedCandidate": 33,
     "installedCandidate": 30,
     "packagedChain": {
       "schemaVersion": 1,
@@ -992,12 +992,12 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 30,
+      "candidate": 33,
       "localServiceReady": true,
       "errorCode": 0,
-      "localPartners": 519,
+      "localPartners": 520,
+      "sleepHistoryRows": 21,
       "originalCampAndMenusObserved": true,
-      "campEnergy": 28464,
       "originalManualTimeFormObserved": true,
       "firstUseTypePreferenceCrashFixed": true,
       "allThreeNativeTypeChoicesCorrectlySelected": true,
@@ -1005,8 +1005,10 @@
       "pairedWorldAndHelpPreservedOnUpdate": true,
       "fullGameAccepted": false,
       "firstNativeManualResearchEvidenceCandidate": 26,
-      "secondNativeManualResearchVerified": false,
-      "newResearchPhotoPersistenceVerified": false,
+      "secondNativeManualResearchVerified": true,
+      "secondNativeManualResearchExecutedCandidate": 32,
+      "newResearchPhotoPersistenceVerified": true,
+      "completeRestartAfterNewResearchVerified": true,
       "officialAppOperated": false,
       "androidOperated": false
     },
@@ -1029,18 +1031,21 @@
       "verifiedFiles": 15,
       "publiclyUploaded": false,
       "originalUiInheritedDownloadCompleted": true,
-      "dynamicNewResearchMediaStillPending": true
+      "dynamicNewResearchMediaStillPending": true,
+      "dynamicNewResearchPhotoVerified": true,
+      "dynamicNewResearchAudioPending": true
     },
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
-      "scenarios": 207,
+      "machineDocument": "progress/ios-gameplay-acceptance.json",
+      "scenarios": 208,
       "apkReferenceTopics": 114,
-      "additionalBranches": 93,
-      "partial": 22,
-      "pending": 185,
+      "additionalBranches": 94,
+      "pending": 175,
+      "partial": 33,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 30,
+    "lastNativeGameplayVerifiedCandidate": 33,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1179,7 +1184,7 @@
       }
     },
     "manualSleepResearch": {
-      "candidate": 30,
+      "candidate": 33,
       "originalTimeForm": true,
       "floatingEntryRemoved": true,
       "forgotMeasurementWordingRemoved": true,
@@ -1192,7 +1197,7 @@
       "selectionStoredLocally": true,
       "nativeFirstResearchVerifiedCandidate": 26,
       "nativeTypeSelectionVerified": true,
-      "nativeSecondResearchVerified": false,
+      "nativeSecondResearchVerified": true,
       "packagedFirst": {
         "phase": "first",
         "candidate": 27,
@@ -1237,22 +1242,62 @@
         "sourceBackupsUnchanged": true
       },
       "tests": {
-        "ios": 52,
-        "iosSeconds": 6.799,
-        "nativeFoundationPreferenceTests": 5,
-        "previousFullServiceSuite": 970,
-        "fullServiceSeconds": 107.115,
-        "all104PackagedBackendModulesByteIdenticalToThatTestedBaseline": true
+        "sharedService": 985,
+        "sharedServiceSeconds": 108.374,
+        "ios": 56,
+        "iosSeconds": 8.079,
+        "existingResourceWarnings": true
       },
-      "document": "progress/ios-manual-sleep-type-C30-20261204.md",
+      "document": "progress/ios-research-media-C33-20261205.md",
       "firstUseCrashFixed": true,
-      "typeHitRegionsFixed": true
-    }
+      "typeHitRegionsFixed": true,
+      "minimumManualMinutes": 1,
+      "ordinaryMeasuredMinimumMinutes": 90,
+      "nativeSecondResearchExecutedCandidate": 32,
+      "nativeNewPhotoSaved": true,
+      "coldRestartPhotoVerifiedCandidate": 33,
+      "timeWheelGestureVerified": false,
+      "datesUsedExplicitUsbNativeCallbackFixture": true,
+      "packagedRuntime": {
+        "first": {
+          "candidate": 33,
+          "phase": "first",
+          "exactSignedPythonRuntimeStart": true,
+          "nativeResourceBridgeIsTestFixture": true,
+          "noResourceDownload": true,
+          "phoneDataWritten": false,
+          "partnerCount": 520,
+          "verifiedSleepMediaReferences": 15,
+          "dynamicPhotoHttpExactBytes": true,
+          "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+          "sourcePairedBackupUnchanged": true,
+          "successfulBoots": 35,
+          "nativeUiVerified": false
+        },
+        "restart": {
+          "candidate": 33,
+          "phase": "restart",
+          "exactSignedPythonRuntimeStart": true,
+          "nativeResourceBridgeIsTestFixture": true,
+          "noResourceDownload": true,
+          "phoneDataWritten": false,
+          "partnerCount": 520,
+          "verifiedSleepMediaReferences": 15,
+          "dynamicPhotoHttpExactBytes": true,
+          "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+          "sourcePairedBackupUnchanged": true,
+          "successfulBoots": 36,
+          "nativeUiVerified": false
+        }
+      }
+    },
+    "updated": "2026-12-05",
+    "autonomousDeviceTestingAuthorized": true
   },
   "next": [
-    "Continue native second manual research and resolve time-wheel interaction without changing the original UI.",
-    "Correct the inherited second-entry reward warning and persist new research photos with atomic local history.",
-    "Continue all 207 native gameplay scenarios; complete ordinary gameplay before requested maximums and editor settings."
+    "Continue remaining 208-scenario native gameplay checks; daily free gift is still unimplemented.",
+    "Verify cache rebuilding for new photos, legacy media recovery, and measured audio upload.",
+    "Complete ordinary gameplay before requested maximums, local premium/camp effects, official-save-copy import and editor UI."
   ],
   "onlineResources": {
     "platform": "android",
