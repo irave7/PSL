@@ -4,12 +4,12 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 43,
-  "lastNativeVerifiedCandidate": 43,
-  "candidateUnderVerification": 43,
+  "installedCandidate": 44,
+  "lastNativeVerifiedCandidate": 44,
+  "candidateUnderVerification": 44,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 160,
+    "pending": 161,
     "partial": 52
   },
   "acceptanceGates": [
@@ -4583,6 +4583,26 @@
         "ios-typed-berry-C42-20261205.json"
       ],
       "note": "C42支援原版effect19/30。1057服務/56iOS與簽名包原版wire HTTP/獨立重啟通過；基本bery與add_berry_num分開，結算合併一次。舊版新增隊伍依賴時保留未到期序號/時間/物品/命中結果，只在完整保存隊伍可供證明時補資料；無來源歷史不補發。C41已驗營地連續拾取與全存檔冷重啟，不能推定拉帝歐斯技能動畫已驗。"
+    },
+    {
+      "id": "D098",
+      "group": "skills",
+      "title": "食材／碎片能量／鍋容量三種原版複合技能",
+      "operation": "原版營地→具有自然命中的對應伙伴→技能動畫→料理或背包核對→重啟",
+      "expected": "22級組件數量按Master、成功率上限不擋另一效果、鍋滿保留整體技能，兩項效果與物品／收據一次保存。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C44-backend-and-exact-signed-HTTP-native-fusion-animation-pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C44-concurrency-rollback-mirror-crash-and-separate-process-retry",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-fusion-C44-20261205.json"
+      ],
+      "note": "C44補原版effect26/31/33，1075服務/56iOS與簽名包私有副本原版隊伍HTTP/自然3技能/重啟重送通過。真機只驗原版營地、正常自動幫忙、選單往返及全資料冷重啟；不能當成這三種技能的原版動畫已驗。"
     }
   ],
   "routeInventory": {

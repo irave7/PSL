@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-berry-history-C43-20261205.md",
+    "progressDocument": "progress/ios-fusion-C44-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 43,
+      "candidate": 44,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137146417,
-      "ipaSha256": "f7e1bf24dd00c1584f19f8c26d7f48512a868b9b997c6f2b405d76430f5ab82c",
+      "ipaBytes": 137148290,
+      "ipaSha256": "03aa5ff13955f818cbd3c81e2a470a42d7ad1ec5a7592ea950783a2e861db678",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 114,
+      "serviceModulesVerified": 115,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C43 actual native berry discovery, repeat pickup and two cold restarts verified; remaining full gameplay and final same-IPA regression remain incomplete.",
+      "currentBlock": "C44 fusion skills pass1075service/56iOS and exact signed native-wire HTTP/separate restart/retry. Own iPhone camp/menu/cold verified; fusion animations and full gameplay/final same-IPA regression incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 43,
+      "candidate": 44,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,13 +568,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137146417,
-      "ipaSha256": "f7e1bf24dd00c1584f19f8c26d7f48512a868b9b997c6f2b405d76430f5ab82c",
+      "ipaBytes": 137148290,
+      "ipaSha256": "03aa5ff13955f818cbd3c81e2a470a42d7ad1ec5a7592ea950783a2e861db678",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 114,
+      "serviceModulesVerified": 115,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 43,
+      "candidate": 44,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,13 +599,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137146417,
-      "ipaSha256": "f7e1bf24dd00c1584f19f8c26d7f48512a868b9b997c6f2b405d76430f5ab82c",
+      "ipaBytes": 137148290,
+      "ipaSha256": "03aa5ff13955f818cbd3c81e2a470a42d7ad1ec5a7592ea950783a2e861db678",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 114,
+      "serviceModulesVerified": 115,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 43,
-    "installedCandidate": 43,
+    "latestSignedCandidate": 44,
+    "installedCandidate": 44,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -993,7 +993,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 43,
+      "candidate": 44,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C43 paired update preserved all tables. Actual first berry discovery1, repeat2, unchanged first date, exact consumption and field stock, both native cold restarts verified. Interrupted precommit animation did not count. Natural Noivern13374 and separate auto1125 verified. All520panels/21histories/unrelated partitions preserved; no new400/503. C42 Healing Wave activation/all14bonus pickups/cold verified, full result text remains pending. Full game not accepted.",
+      "verificationScope": "C44 own-only install preserves paired world/help tables; original title, camp, automatic1125, menu roundtrip and full cold save verified. All520complete panels/21histories/inventory/team/recipe/stock/identity/berry discovery and helping claims/bonus rows/skill mirrors preserved, only normal login timestamp/journal. No new400/503. Three fusion skill original iPhone animations remain pending; full game is not accepted.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1055,14 +1055,14 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 212,
+      "scenarios": 213,
       "apkReferenceTopics": 114,
-      "additionalBranches": 98,
-      "pending": 160,
+      "additionalBranches": 99,
+      "pending": 161,
       "partial": 52,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 43,
+    "lastNativeGameplayVerifiedCandidate": 44,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -2367,12 +2367,132 @@
           "officialAppAccessed": false
         }
       }
+    },
+    "fusionSkills": {
+      "document": "progress/ios-fusion-C44-20261205.json",
+      "candidate": 44,
+      "contract": {
+        "schemaVersion": 1,
+        "platform": "ios",
+        "client": "3.10.0-1614",
+        "candidate": 44,
+        "effects": {
+          "26": [
+            9,
+            13
+          ],
+          "31": [
+            3,
+            1
+          ],
+          "33": [
+            10,
+            13
+          ]
+        },
+        "nativeSkills": [
+          31,
+          39,
+          41
+        ],
+        "nativeLevels": [
+          7,
+          8,
+          7
+        ],
+        "quantitiesSource": "Pinned original pokemon_main_skill_fusion_param, ordered rows; original GetEffectNum",
+        "targetWire": "Required empty tgt dictionary; original fusion result calculates per-component quantities from Master, no client amount/target",
+        "successCapDoesNotBlockOtherFusionComponent": true,
+        "potCapBlocksWholePotFusion": true,
+        "successDisplayUsesRemainingPerThousandDividedByTen": true,
+        "strengthFieldRounding": "float32 multiply then ceil",
+        "bothComponentsSameWorldReceipt": true,
+        "ingredientDiscoveryAndStockSameTransaction": true,
+        "ingredientSelection": "Existing named independent local discovered-food selection; not recovered official server RNG",
+        "privateOriginalInstructionsPublished": false,
+        "nativeUiVerified": false
+      },
+      "tests": {
+        "focusedRelated": 79,
+        "newFusionTests": 10,
+        "sharedService": 1075,
+        "sharedServiceSeconds": 112.228,
+        "ios": 56,
+        "iosSeconds": 8.156,
+        "assertionFailures": 0,
+        "existingResourceWarnings": true
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 44,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "existingFullPanelsSelectedViaNativeTeamWire": true,
+          "allThreeNativeWireFusionSkills": true,
+          "noClientAmountsOrForgedHits": true,
+          "naturalLocalDrawsOnly": true,
+          "onlyPrivateCopyTimeAdvanced": true,
+          "originalComponentQuantitiesFieldRoundingStockHistoryAndBuffsVerified": true,
+          "oneAtomicReceiptPerActivation": true,
+          "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": false,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        },
+        "restart": {
+          "candidate": 44,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "existingFullPanelsSelectedViaNativeTeamWire": true,
+          "allThreeNativeWireFusionSkills": true,
+          "noClientAmountsOrForgedHits": true,
+          "naturalLocalDrawsOnly": true,
+          "onlyPrivateCopyTimeAdvanced": true,
+          "originalComponentQuantitiesFieldRoundingStockHistoryAndBuffsVerified": true,
+          "oneAtomicReceiptPerActivation": true,
+          "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+          "separateProcessRestartAndRetryExactlyOnce": true,
+          "sourcePairedBackupUnchanged": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        }
+      },
+      "nativeUpdate": {
+        "candidate": 44,
+        "installed": true,
+        "ownBundleOnly": true,
+        "backupPairedIntegrity": true,
+        "worldTablesAndIdentityPreservedExceptBootCounter": true,
+        "helpingTablesPreserved": true,
+        "originalAppLaunchedOrWritten": false,
+        "launched": true
+      },
+      "nativeColdRestart": {
+        "candidate": 44,
+        "ownBundleOnly": true,
+        "originalCampObserved": true,
+        "nativeOriginalCampObserved": true,
+        "trueFullProcessColdRestart": true,
+        "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+        "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+        "noNewHttp400Or503": true,
+        "newFusionNativeActivationObserved": false,
+        "actualNativePowerPillowClockCompoundScenarioObserved": false,
+        "originalAppAccessed": false,
+        "helpConsumptionClaimsSkillMirrorsAndBonusRowsPreserved": true
+      },
+      "nativeFusionAnimationVerified": false
     }
   },
   "next": [
-    "Continue212-scenario iPhone ledger:52partial/160pending. Full game remains unaccepted.",
-    "Verify typed Berry Burst/Draco native animation; Healing Wave full result text and power recovery combination. Implement and validate remaining compound skills.",
-    "Continue measured sound graph/clip playback, daily gift, evolution/team/items and all normal gameplay; final regression must use same delivered IPA. Preserve later maxima, official-save-copy and editor interfaces."
+    "Continue213-scenario iPhone ledger:52partial/161pending; full game not accepted.",
+    "Verify original iPhone fusion, typed Berry Burst/Draco animation; Healing Wave full result text and power-recovery combination. Continue remaining complex skills.",
+    "Verify new measured sound graph/clip playback, daily gift, evolution/items/team and remaining full gameplay. Final regression uses same delivered IPA; preserve later maxima, official-save-copy and editor interfaces."
   ],
   "onlineResources": {
     "platform": "android",

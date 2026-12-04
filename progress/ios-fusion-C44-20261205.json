@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 44,
+  "fullGameAccepted": false,
+  "contract": {
+    "schemaVersion": 1,
+    "platform": "ios",
+    "client": "3.10.0-1614",
+    "candidate": 44,
+    "effects": {
+      "26": [
+        9,
+        13
+      ],
+      "31": [
+        3,
+        1
+      ],
+      "33": [
+        10,
+        13
+      ]
+    },
+    "nativeSkills": [
+      31,
+      39,
+      41
+    ],
+    "nativeLevels": [
+      7,
+      8,
+      7
+    ],
+    "quantitiesSource": "Pinned original pokemon_main_skill_fusion_param, ordered rows; original GetEffectNum",
+    "targetWire": "Required empty tgt dictionary; original fusion result calculates per-component quantities from Master, no client amount/target",
+    "successCapDoesNotBlockOtherFusionComponent": true,
+    "potCapBlocksWholePotFusion": true,
+    "successDisplayUsesRemainingPerThousandDividedByTen": true,
+    "strengthFieldRounding": "float32 multiply then ceil",
+    "bothComponentsSameWorldReceipt": true,
+    "ingredientDiscoveryAndStockSameTransaction": true,
+    "ingredientSelection": "Existing named independent local discovered-food selection; not recovered official server RNG",
+    "privateOriginalInstructionsPublished": false,
+    "nativeUiVerified": false
+  },
+  "tests": {
+    "focusedRelated": 79,
+    "newFusionTests": 10,
+    "sharedService": 1075,
+    "sharedServiceSeconds": 112.228,
+    "ios": 56,
+    "iosSeconds": 8.156,
+    "assertionFailures": 0,
+    "existingResourceWarnings": true
+  },
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137148290,
+    "ipaSha256": "03aa5ff13955f818cbd3c81e2a470a42d7ad1ec5a7592ea950783a2e861db678",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 115,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "packagedRuntime": {
+    "first": {
+      "candidate": 44,
+      "phase": "first",
+      "exactSignedRuntimeStart": true,
+      "existingFullPanelsSelectedViaNativeTeamWire": true,
+      "allThreeNativeWireFusionSkills": true,
+      "noClientAmountsOrForgedHits": true,
+      "naturalLocalDrawsOnly": true,
+      "onlyPrivateCopyTimeAdvanced": true,
+      "originalComponentQuantitiesFieldRoundingStockHistoryAndBuffsVerified": true,
+      "oneAtomicReceiptPerActivation": true,
+      "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+      "separateProcessRestartAndRetryExactlyOnce": false,
+      "sourcePairedBackupUnchanged": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    },
+    "restart": {
+      "candidate": 44,
+      "phase": "restart",
+      "exactSignedRuntimeStart": true,
+      "existingFullPanelsSelectedViaNativeTeamWire": true,
+      "allThreeNativeWireFusionSkills": true,
+      "noClientAmountsOrForgedHits": true,
+      "naturalLocalDrawsOnly": true,
+      "onlyPrivateCopyTimeAdvanced": true,
+      "originalComponentQuantitiesFieldRoundingStockHistoryAndBuffsVerified": true,
+      "oneAtomicReceiptPerActivation": true,
+      "all520Panels21HistoriesAndUnrelatedPartitionsPreserved": true,
+      "separateProcessRestartAndRetryExactlyOnce": true,
+      "sourcePairedBackupUnchanged": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    }
+  },
+  "nativeUpdate": {
+    "candidate": 44,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeColdRestart": {
+    "candidate": 44,
+    "ownBundleOnly": true,
+    "originalCampObserved": true,
+    "nativeOriginalCampObserved": true,
+    "trueFullProcessColdRestart": true,
+    "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+    "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+    "noNewHttp400Or503": true,
+    "newFusionNativeActivationObserved": false,
+    "actualNativePowerPillowClockCompoundScenarioObserved": false,
+    "originalAppAccessed": false,
+    "helpConsumptionClaimsSkillMirrorsAndBonusRowsPreserved": true
+  },
+  "nativeFusionAnimationVerified": false,
+  "pending": [
+    "Original native iPhone animation for all three fusion types and all UI cap branches",
+    "Remaining complex skills, new sound graphs/audio, daily gift and whole gameplay ledger",
+    "Final full regression on the same delivered IPA"
+  ]
+}
