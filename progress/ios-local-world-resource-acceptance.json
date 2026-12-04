@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "scope": "mac-local-world-and-platform-resource-contracts",
+  "clientVersion": "3.10.0",
+  "build": "1614",
+  "nativeIosContracts": {
+    "methodModuleVerified": true,
+    "normalAndMessageStudioPlatformNumber": 1,
+    "normalAndMessageStudioUrlFormatsResolvedFromIos": true,
+    "nativeMasterFilenameResolved": true,
+    "nativePlainCachePatchPrepared": true,
+    "nativePlainCachePatchExecuted": false
+  },
+  "platformResourceIsolationTests": {
+    "assetCases": 19,
+    "messageStudioCases": 9,
+    "lifecycleCases": 2,
+    "sleepAttachmentCases": 5,
+    "iosParserAndInstallerCases": 29,
+    "allPassed": true
+  },
+  "macLocalWorld": {
+    "realCommonMasterAndParameters": true,
+    "commonMasterAlsoIosQualified": false,
+    "neutralSeedPartners": 518,
+    "typedLocalLoginHttp200": true,
+    "twoIndependentProcesses": true,
+    "successfulBoots": [
+      1,
+      2
+    ],
+    "identityPreserved": true,
+    "progressSurvivesClientCacheReset": true,
+    "freshInstallDistinctIdentity": true,
+    "sourceSeedsUnchanged": true,
+    "pairedDatabaseIntegrity": true,
+    "unlimitedBiscuits": false,
+    "forcedCriticals": false,
+    "nativeIosGameExecutionVerified": false
+  },
+  "officialCdn": {
+    "androidIndexHttpStatus": 200,
+    "iosIndexUsingAndroidTupleHttpStatus": 403,
+    "androidSampleBundle": {
+      "file": "d42cef8a1c758f6121a14d3ebbb1ec3c.bundle",
+      "bytes": 1373,
+      "verified": true,
+      "reused": false,
+      "source": "official-static-cdn",
+      "platform": "android",
+      "iosDownloadVerified": false,
+      "officialGameplayApiUsed": false
+    },
+    "completeIosDownloadVerified": false,
+    "iosAppDownloadTransportImplemented": false
+  },
+  "phoneAccessedThisTurn": false,
+  "androidEmulatorsAccessedThisTurn": false,
+  "playableIpaAvailable": false,
+  "officialSaveCopyImplemented": false,
+  "privateDataPublished": false
+}

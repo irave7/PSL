@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/2026-12-04-ios-host-original-ui.md",
+    "progressDocument": "progress/2026-12-04-ios-local-world-resources.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": false,
@@ -106,13 +106,57 @@
       "originalDeviceBinaryCanRunDirectly": false,
       "selfOwnedRuntimeMayHaveSimulatorBuild": true,
       "simulatorRuntimeInstalled": false
-    }
+    },
+    "macLocalWorldService": {
+      "realCommonMasterAndParameters": true,
+      "commonMasterAlsoIosQualified": false,
+      "neutralSeedPartners": 518,
+      "typedLocalLoginHttp200": true,
+      "twoIndependentProcesses": true,
+      "successfulBoots": [
+        1,
+        2
+      ],
+      "identityPreserved": true,
+      "progressSurvivesClientCacheReset": true,
+      "freshInstallDistinctIdentity": true,
+      "sourceSeedsUnchanged": true,
+      "pairedDatabaseIntegrity": true,
+      "unlimitedBiscuits": false,
+      "forcedCriticals": false,
+      "nativeIosGameExecutionVerified": false
+    },
+    "resourcePlatformContracts": {
+      "methodModuleVerified": true,
+      "normalAndMessageStudioPlatformNumber": 1,
+      "normalAndMessageStudioUrlFormatsResolvedFromIos": true,
+      "nativeMasterFilenameResolved": true,
+      "nativePlainCachePatchPrepared": true,
+      "nativePlainCachePatchExecuted": false
+    },
+    "officialCdn": {
+      "androidIndexHttpStatus": 200,
+      "iosIndexUsingAndroidTupleHttpStatus": 403,
+      "androidSampleBundle": {
+        "file": "d42cef8a1c758f6121a14d3ebbb1ec3c.bundle",
+        "bytes": 1373,
+        "verified": true,
+        "reused": false,
+        "source": "official-static-cdn",
+        "platform": "android",
+        "iosDownloadVerified": false,
+        "officialGameplayApiUsed": false
+      },
+      "completeIosDownloadVerified": false,
+      "iosAppDownloadTransportImplemented": false
+    },
+    "sourceChangesNotYetInSignedGameIpa": true
   },
   "next": [
-    "Complete reviewed iOS native startup, master-data and request/response adaptation",
-    "Qualify the complete iOS resource catalog and normal local-game policy",
-    "Implement read-only exported-save copy into a new independent local identity",
-    "Verify original UI on iPhone, then normal gameplay and restart persistence; Android work is currently deferred"
+    "Package reviewed iOS local-world runtime, independent cache format and complete required common data",
+    "Obtain actual iOS resource configuration/catalog; verify direct official static CDN or read-only original cache source",
+    "Verify original UI native startup and normal gameplay on iPhone when the integration gate is ready",
+    "Implement read-only official save-copy entry and complete full-game acceptance; editor interfaces remain reserved"
   ],
   "onlineResources": {
     "platform": "android",
