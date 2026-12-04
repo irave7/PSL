@@ -176,7 +176,7 @@
     }
   },
   "remaining": [
-    "Full209-scenario same-IPA regression",
+    "Full210-scenario same-IPA regression",
     "Original nickname text entry and complete list scrolling",
     "Daily gift provenance and route",
     "New measured audio upload",
@@ -186,5 +186,26 @@
   ],
   "publicRecordContainsPrivateSaveOrMedia": false,
   "officialAppAccessed": false,
-  "androidOperated": false
+  "androidOperated": false,
+  "nativeDreamCluster": {
+    "candidate": 36,
+    "originalDetailRatio4018Observed": true,
+    "originalOneAndTwoItemQuantityPreviewsObserved": true,
+    "cancelledTwoItemPreviewDidNotSubmit": true,
+    "originalOneItemSuccessPopup4018Observed": true,
+    "itemCountBefore": 34,
+    "itemCountAfter": 33,
+    "dreamShardsAdded": 4018,
+    "rank70MasterRatioIndependentlyMatches": true,
+    "oneNativeRequestAndOneDurableReceipt": true,
+    "all520Panels21HistoriesTeamsRecipesStockAndIdentityPreserved": true,
+    "onlyOneInventoryCountChanged": true,
+    "noNewHttp400Or503": true,
+    "coldRestartPending": false,
+    "officialAppAccessed": false,
+    "originalItem33AndRatioObservedAfterColdRestart": true,
+    "allPanelsInventoryHistoriesTeamsRecipesStockAndIdentityPreservedAcrossRestart": true,
+    "shardsAndReceiptExactlyPreservedAcrossRestart": true,
+    "noDuplicateCoinRequestAfterRestart": true
+  }
 }

@@ -10,7 +10,7 @@
   "apkBaselineCases": 114,
   "counts": {
     "pending": 165,
-    "partial": 44
+    "partial": 45
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4502,6 +4502,27 @@
       ],
       "phase": "normal-gameplay",
       "note": "C34原版筆記入口正常顯示進階票證資格提示。C35新增原生格式本地儲存，簽名包HTTP與獨立進程重啟／舊請求重送通過；未啟用進階票證，原版編輯提交尚未驗。"
+    },
+    {
+      "id": "D096",
+      "group": "box_and_growth",
+      "title": "夢之塊兌換",
+      "operation": "個體→使用道具→夢之塊→數量預覽／取消／使用→重開",
+      "expected": "按目前研究等級Master兌換碎片，扣道具與加碎片原子保存且不重複",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "partial-native-C36",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pass-observed-C36",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-power-items-C36-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": "C36原版夢之塊S詳情4,018、1顆／2顆數量預覽與取消已見；使用1顆庫存34→33，成功提示碎片+4,018，與當前研究等級70的Master乘算一致。冷重啟原版庫存33，碎片、1筆交易與全部伙伴／歷史／隊伍／食譜／限購／身分保持；M/L與其他研究等級待真機。"
     }
   ],
   "routeInventory": {
