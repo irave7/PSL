@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-photo-cache-C34-20261205.md",
+    "progressDocument": "progress/ios-notes-box-C35-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -96,13 +96,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137125032,
-      "ipaSha256": "4e646463f8e384b3580485ce90481f4e8fb6afbbdaf1465495661a271dee7a5b",
+      "ipaBytes": 137127311,
+      "ipaSha256": "e31678d66f44153c88bcd77d20abc195cd06a466175adcc03aa3d96fe3cf64ad",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 106,
+      "serviceModulesVerified": 107,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -172,7 +172,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C34 history photo cache restoration and cold restart are verified. The complete 208-scenario gameplay ledger remains incomplete; daily free gift, audio upload and other ordinary branches are pending.",
+      "currentBlock": "C35 native favorite, filter, SP sort and restart are verified. Sleep-note backend/restart is prepared; the original note editor needs the pending local premium feature. Full 209-scenario gameplay remains incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -992,7 +992,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 34,
+      "candidate": 35,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1011,7 +1011,9 @@
       "completeRestartAfterNewResearchVerified": true,
       "officialAppOperated": false,
       "androidOperated": false,
-      "researchPhotoCacheRebuildVerified": true
+      "researchPhotoCacheRebuildVerified": true,
+      "verificationScope": "Incremental C35 update: original Camp/Box, favorite, type filter, SP sort and favorite cold restart. Manual research/photo capability evidence remains C32-C34; full same-IPA regression incomplete.",
+      "originalFavoriteColdRestartVerified": true
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1040,14 +1042,14 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 208,
+      "scenarios": 209,
       "apkReferenceTopics": 114,
-      "additionalBranches": 94,
-      "pending": 172,
-      "partial": 36,
+      "additionalBranches": 95,
+      "pending": 170,
+      "partial": 39,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 34,
+    "lastNativeGameplayVerifiedCandidate": 35,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1410,12 +1412,119 @@
         "iosSeconds": 7.906,
         "existingResourceWarnings": true
       }
+    },
+    "notesAndBox": {
+      "document": "progress/ios-notes-box-C35-20261205.md",
+      "candidate": 35,
+      "notes": {
+        "originalRoute": "/api/sleep/memo",
+        "originalBatchFields": [
+          "smst",
+          "memo",
+          "mlng"
+        ],
+        "responseDataFields": [
+          "UD"
+        ],
+        "exactUnicodePreserved": true,
+        "emptyStringDeletes": true,
+        "atomicBatch": true,
+        "oldRetryCannotUndoNewerNote": true,
+        "independentFromResearchRewardsAndPhotoBytes": true,
+        "originalPremiumGateObservedCandidate": 34,
+        "originalPremiumGateClosedNormally": true,
+        "nativeEditorSubmissionVerified": false,
+        "reason": "Original editor requires premium pass; current ordinary save has no active premium entitlement. No billing or entitlement bypass performed."
+      },
+      "nativeBox": {
+        "candidate": 35,
+        "originalCampAndBoxObserved": true,
+        "boxCount": 520,
+        "originalFavoriteSetAndListStarObserved": true,
+        "exactlyOneFavoriteRequest": true,
+        "onlyOnePanelFavoriteAndUpdateTimeChanged": true,
+        "originalNicknamePopupOpened": true,
+        "mirroringTypingAndPasteDidNotChangeField": true,
+        "nicknameCancelledWithoutRequest": true,
+        "originalNormalTypeFilterCount": 34,
+        "filterCountIndependentlyMatchesMaster": true,
+        "originalSpSortObserved": true,
+        "firstFourSpSortedSpeciesIndependentlyMatchStoredPanels": true,
+        "resetReturns520AndRegistrationSort": true,
+        "sleepInventoryTeamRecipeAndShopStockPreserved": true,
+        "profilePreservedExceptNormalLoginTime": true,
+        "identityPreserved": true,
+        "noNewHttp400Or503": true,
+        "coldRestartPending": false,
+        "officialAppAccessed": false,
+        "originalBoxStarAfterColdRestartObserved": true,
+        "allPokemonPanelsAndOtherVerifiedPartitionsPreserved": true
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 35,
+          "phase": "first",
+          "exactSignedPythonRuntimeStart": true,
+          "nativeResourceBridgeIsTestFixture": true,
+          "noResourceDownload": true,
+          "phoneDataWritten": false,
+          "partnerCount": 520,
+          "verifiedSleepMediaReferences": 15,
+          "oldNoteRetryIsIdempotent": false,
+          "dynamicPhotoHttpExactBytes": true,
+          "nativePhotoCache": {
+            "alreadyExact": 0,
+            "differentExistingPreserved": 0,
+            "references": 15,
+            "restored": 15,
+            "worldWritten": false
+          },
+          "allAuthoritativePhotosMaterializedExactly": true,
+          "sourcePairedBackupUnchanged": true,
+          "successfulBoots": 35,
+          "nativeUiVerified": false,
+          "originalWireShapedHttpNoteAndExactUnicodeVerified": true,
+          "allGameplayFieldsPreservedExceptIntentionalNoteFields": true
+        },
+        "restart": {
+          "candidate": 35,
+          "phase": "restart",
+          "exactSignedPythonRuntimeStart": true,
+          "nativeResourceBridgeIsTestFixture": true,
+          "noResourceDownload": true,
+          "phoneDataWritten": false,
+          "partnerCount": 520,
+          "verifiedSleepMediaReferences": 15,
+          "originalWireShapedHttpNoteAndExactUnicodeVerified": true,
+          "oldNoteRetryIsIdempotent": true,
+          "dynamicPhotoHttpExactBytes": true,
+          "nativePhotoCache": {
+            "alreadyExact": 15,
+            "differentExistingPreserved": 0,
+            "references": 15,
+            "restored": 0,
+            "worldWritten": false
+          },
+          "allAuthoritativePhotosMaterializedExactly": true,
+          "allGameplayFieldsPreservedExceptIntentionalNoteFields": true,
+          "sourcePairedBackupUnchanged": true,
+          "successfulBoots": 36,
+          "nativeUiVerified": false
+        }
+      },
+      "tests": {
+        "sharedService": 997,
+        "sharedServiceSeconds": 114.255,
+        "ios": 56,
+        "iosSeconds": 8.591,
+        "existingResourceWarnings": true
+      }
     }
   },
   "next": [
-    "Continue the 208-scenario native gameplay ledger; 36 partially verified, 172 pending. Daily gift remains unimplemented pending reward-policy provenance.",
-    "Recover the pre-fix C26 missing photo reference and verify new measured audio upload.",
-    "Complete ordinary gameplay before requested maximums, permanent local premium/camp effects, official-save-copy import and editor UI."
+    "Continue 209-scenario native gameplay ledger: 39 partial, 170 pending; all still require final same-IPA regression.",
+    "Verify original nickname text input, normal growth/items and local premium feature before original note editor submission.",
+    "Resolve daily gift provenance, old C26 photo reference and measured audio; retain later maximums, official-save-copy and editor interfaces."
   ],
   "onlineResources": {
     "platform": "android",

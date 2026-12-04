@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 34,
-  "lastNativeVerifiedCandidate": 34,
-  "candidateUnderVerification": 34,
+  "installedCandidate": 35,
+  "lastNativeVerifiedCandidate": 35,
+  "candidateUnderVerification": 35,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 172,
-    "partial": 36
+    "pending": 170,
+    "partial": 39
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -1517,7 +1517,7 @@
       "expected": "完成「盒子列表 排序與篩選」，結果符合當前Master及對應原生規則。",
       "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "partial",
+        "原版介面完成": "partial-native-C35",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
@@ -1529,8 +1529,10 @@
         "status": "partial",
         "note": "列表與指定詳情能打開；全部排序、篩選組合及長列表待完整當版實測。"
       },
-      "evidence": [],
-      "note": "真機盒子518/1400與模型已見；全部排序及篩選待驗。"
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "note": "C35原版一般屬性篩選34隻，獨立Master計數一致；一般篩選與全盒SP排序前4個物種均與存檔排序一致，重設回520隻及登錄日期排序。全部條件與長列表仍待驗。"
     },
     {
       "id": "I065",
@@ -1584,13 +1586,13 @@
       "title": "收藏",
       "operation": "寶可夢→盒子→指定個體→目標操作→返回",
       "expected": "完成「收藏」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-C35",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-observed-C35",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1598,8 +1600,10 @@
         "status": "partial",
         "note": "3.9.1曾實測保存；3.10.0收藏、取消收藏及篩選重開待重驗。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "note": "C35原版面板設收藏，列表星號可見；只更新1隻的favfl與updAt。完整關閉重開後星號、520隻完整面板與其他資料均保持；取消收藏及全部保護分支待驗。"
     },
     {
       "id": "I068",
@@ -1607,9 +1611,9 @@
       "title": "暱稱",
       "operation": "寶可夢→盒子→指定個體→目標操作→返回",
       "expected": "完成「暱稱」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-native-C35",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
@@ -1621,8 +1625,10 @@
         "status": "partial",
         "note": "3.9.1曾實測保存；3.10.0輸入、取消、字數邊界及重開待重驗。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "note": "C35原版暱稱彈窗可開與取消；鏡像打字／貼上未送入文字，沒有提交暱稱請求。只能確認取消不改資料，實際輸入與保存仍待驗。"
     },
     {
       "id": "I069",
@@ -4463,6 +4469,27 @@
       ],
       "phase": "normal-gameplay",
       "note": "已觀察到未實作路由；原生請求及回覆欄位已核對，獎品池及機率仍待處理，不算可用。"
+    },
+    {
+      "id": "D095",
+      "group": "sleep_research",
+      "title": "睡眠筆記與票證資格",
+      "operation": "睡眠資料→詳情→筆記→新增／修改／刪除→重開",
+      "expected": "原版資格提示正常；筆記單獨保存，不改照片與研究獎勵",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "premium-gate-only-observed-C34",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-notes-box-C35-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": "C34原版筆記入口正常顯示進階票證資格提示。C35新增原生格式本地儲存，簽名包HTTP與獨立進程重啟／舊請求重送通過；未啟用進階票證，原版編輯提交尚未驗。"
     }
   ],
   "routeInventory": {
