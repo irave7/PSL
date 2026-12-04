@@ -2,9 +2,9 @@
 
 PSLocal 獨立本機版本的資源與開發驗收記錄。
 
-目前 iOS 為 C33（2026-12-05）：已在原版 iPhone 介面完成第二次手動研究、拍照、餵食與收服；新伙伴及照片在冷重啟後保留。完整遊玩仍未驗收。
+目前 iOS 為 C34（2026-12-05）：第二次手動研究、拍照、餵食與收服已實測；本輪修復缺少的照片快取，原版歷史頁及完整關閉重開均正常，520 隻伙伴與 21 筆歷史保留。完整遊玩仍未驗收。
 
-- [最新 iOS 實測與已知限制](progress/ios-research-media-C33-20261205.md)
+- [最新 iOS 實測與已知限制](progress/ios-photo-cache-C34-20261205.md)
 - [208 個 iOS 操作情境](progress/ios-gameplay-acceptance.md)
 - [機器驗收清單](progress/ios-gameplay-acceptance.json)
 - [跨平台最新狀態](progress/latest.json)

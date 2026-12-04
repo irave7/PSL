@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-research-media-C33-20261205.md",
+    "progressDocument": "progress/ios-photo-cache-C34-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -96,13 +96,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137123050,
-      "ipaSha256": "db285d21af00f9034eb60468922445ecf9acfca1fa97c7d7c83f966c014aa3c5",
+      "ipaBytes": 137125032,
+      "ipaSha256": "4e646463f8e384b3580485ce90481f4e8fb6afbbdaf1465495661a271dee7a5b",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 105,
+      "serviceModulesVerified": 106,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -172,7 +172,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "Original manual second research and new photo cold-start fixed and observed. Full 208-scenario gameplay remains incomplete; daily free gift and new audio upload are pending.",
+      "currentBlock": "C34 history photo cache restoration and cold restart are verified. The complete 208-scenario gameplay ledger remains incomplete; daily free gift, audio upload and other ordinary branches are pending.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -992,7 +992,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 33,
+      "candidate": 34,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1010,7 +1010,8 @@
       "newResearchPhotoPersistenceVerified": true,
       "completeRestartAfterNewResearchVerified": true,
       "officialAppOperated": false,
-      "androidOperated": false
+      "androidOperated": false,
+      "researchPhotoCacheRebuildVerified": true
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1033,7 +1034,8 @@
       "originalUiInheritedDownloadCompleted": true,
       "dynamicNewResearchMediaStillPending": true,
       "dynamicNewResearchPhotoVerified": true,
-      "dynamicNewResearchAudioPending": true
+      "dynamicNewResearchAudioPending": true,
+      "nativePhotoCacheRebuildVerified": true
     },
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
@@ -1041,11 +1043,11 @@
       "scenarios": 208,
       "apkReferenceTopics": 114,
       "additionalBranches": 94,
-      "pending": 173,
-      "partial": 35,
+      "pending": 172,
+      "partial": 36,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 33,
+    "lastNativeGameplayVerifiedCandidate": 34,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1309,12 +1311,111 @@
       "cancelledElevenUnitPreviewCreatedNoSecondRequest": true,
       "oneNativeExchangeRequest": true,
       "pointsInventoryStockAndReceiptExactlyPreserved": true
+    },
+    "photoCacheRebuild": {
+      "document": "progress/ios-photo-cache-C34-20261205.md",
+      "candidate": 34,
+      "nativeCache": {
+        "candidate": 34,
+        "singleCacheMovedUnderCandidate33": true,
+        "rebuiltByCandidate34Startup": true,
+        "ownBundleOnly": true,
+        "exactOriginalPhotoBytes": true,
+        "nativePhotoCache": {
+          "alreadyExact": 14,
+          "differentExistingPreserved": 0,
+          "references": 15,
+          "restored": 1,
+          "worldWritten": false
+        },
+        "partnerCount": 520,
+        "verifiedMediaReferences": 15,
+        "privateBackupStillExact": true,
+        "worldWrittenByChecker": false,
+        "officialAppAccessed": false,
+        "nativeHistoryPhotoObserved": true
+      },
+      "coldRestart": {
+        "candidate": 34,
+        "originalHistoryThumbnailAndDetailRestored": true,
+        "fullProcessRestartThenHistoryThumbnailObserved": true,
+        "allPokemonPanelsAndSleepRowsExactlyPreserved": true,
+        "partnerCount": 520,
+        "sleepHistoryCount": 21,
+        "localIdentityInventoryTeamsRecipesAndShopStockPreserved": true,
+        "originalPhotoBlobExactlyPreserved": true,
+        "nativeSleepPhotoCacheAfterRestart": {
+          "alreadyExact": 15,
+          "differentExistingPreserved": 0,
+          "references": 15,
+          "restored": 0,
+          "worldWritten": false
+        },
+        "successfulBootsIncreasedOnce": true,
+        "noNewHttp400Or503DuringCacheVerification": true,
+        "officialAppAccessed": false
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 34,
+          "phase": "first",
+          "exactSignedPythonRuntimeStart": true,
+          "nativeResourceBridgeIsTestFixture": true,
+          "noResourceDownload": true,
+          "phoneDataWritten": false,
+          "partnerCount": 520,
+          "verifiedSleepMediaReferences": 15,
+          "dynamicPhotoHttpExactBytes": true,
+          "nativePhotoCache": {
+            "alreadyExact": 0,
+            "differentExistingPreserved": 0,
+            "references": 15,
+            "restored": 15,
+            "worldWritten": false
+          },
+          "allAuthoritativePhotosMaterializedExactly": true,
+          "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+          "sourcePairedBackupUnchanged": true,
+          "successfulBoots": 35,
+          "nativeUiVerified": false
+        },
+        "restart": {
+          "candidate": 34,
+          "phase": "restart",
+          "exactSignedPythonRuntimeStart": true,
+          "nativeResourceBridgeIsTestFixture": true,
+          "noResourceDownload": true,
+          "phoneDataWritten": false,
+          "partnerCount": 520,
+          "verifiedSleepMediaReferences": 15,
+          "dynamicPhotoHttpExactBytes": true,
+          "nativePhotoCache": {
+            "alreadyExact": 15,
+            "differentExistingPreserved": 0,
+            "references": 15,
+            "restored": 0,
+            "worldWritten": false
+          },
+          "allAuthoritativePhotosMaterializedExactly": true,
+          "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+          "sourcePairedBackupUnchanged": true,
+          "successfulBoots": 36,
+          "nativeUiVerified": false
+        }
+      },
+      "tests": {
+        "sharedService": 990,
+        "sharedServiceSeconds": 107.872,
+        "ios": 56,
+        "iosSeconds": 7.906,
+        "existingResourceWarnings": true
+      }
     }
   },
   "next": [
-    "Continue remaining 208-scenario native gameplay checks; daily free gift is still unimplemented.",
-    "Verify cache rebuilding for new photos, legacy media recovery, and measured audio upload.",
-    "Complete ordinary gameplay before requested maximums, local premium/camp effects, official-save-copy import and editor UI."
+    "Continue the 208-scenario native gameplay ledger; 36 partially verified, 172 pending. Daily gift remains unimplemented pending reward-policy provenance.",
+    "Recover the pre-fix C26 missing photo reference and verify new measured audio upload.",
+    "Complete ordinary gameplay before requested maximums, permanent local premium/camp effects, official-save-copy import and editor UI."
   ],
   "onlineResources": {
     "platform": "android",

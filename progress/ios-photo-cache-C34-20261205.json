@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 34,
+  "fullGameAccepted": false,
+  "defect": {
+    "reproducedCandidate": 33,
+    "missingSingleRebuildableCache": true,
+    "originalNativeHistoryShowedPlaceholder": true,
+    "authoritativePhotoWasIntact": true,
+    "cause": "Native attachment download is part of transfer/setup; ordinary history does not restore a removed file."
+  },
+  "fix": {
+    "mode": "restore-missing-native-photo-cache-before-Unity-start",
+    "authority": "initial preserved attachments and dynamic world photo BLOBs",
+    "originalBytesUnchanged": true,
+    "nativeTimestampFilenames": true,
+    "existingDifferentPendingPhotosPreserved": true,
+    "atomicNoReplacePublication": true,
+    "worldWrittenByCacheRepair": false
+  },
+  "phoneUpdate": {
+    "candidate": 34,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeCache": {
+    "candidate": 34,
+    "singleCacheMovedUnderCandidate33": true,
+    "rebuiltByCandidate34Startup": true,
+    "ownBundleOnly": true,
+    "exactOriginalPhotoBytes": true,
+    "nativePhotoCache": {
+      "alreadyExact": 14,
+      "differentExistingPreserved": 0,
+      "references": 15,
+      "restored": 1,
+      "worldWritten": false
+    },
+    "partnerCount": 520,
+    "verifiedMediaReferences": 15,
+    "privateBackupStillExact": true,
+    "worldWrittenByChecker": false,
+    "officialAppAccessed": false,
+    "nativeHistoryPhotoObserved": true
+  },
+  "coldRestart": {
+    "candidate": 34,
+    "originalHistoryThumbnailAndDetailRestored": true,
+    "fullProcessRestartThenHistoryThumbnailObserved": true,
+    "allPokemonPanelsAndSleepRowsExactlyPreserved": true,
+    "partnerCount": 520,
+    "sleepHistoryCount": 21,
+    "localIdentityInventoryTeamsRecipesAndShopStockPreserved": true,
+    "originalPhotoBlobExactlyPreserved": true,
+    "nativeSleepPhotoCacheAfterRestart": {
+      "alreadyExact": 15,
+      "differentExistingPreserved": 0,
+      "references": 15,
+      "restored": 0,
+      "worldWritten": false
+    },
+    "successfulBootsIncreasedOnce": true,
+    "noNewHttp400Or503DuringCacheVerification": true,
+    "officialAppAccessed": false
+  },
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137125032,
+    "ipaSha256": "4e646463f8e384b3580485ce90481f4e8fb6afbbdaf1465495661a271dee7a5b",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 106,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "packagedRuntime": {
+    "first": {
+      "candidate": 34,
+      "phase": "first",
+      "exactSignedPythonRuntimeStart": true,
+      "nativeResourceBridgeIsTestFixture": true,
+      "noResourceDownload": true,
+      "phoneDataWritten": false,
+      "partnerCount": 520,
+      "verifiedSleepMediaReferences": 15,
+      "dynamicPhotoHttpExactBytes": true,
+      "nativePhotoCache": {
+        "alreadyExact": 0,
+        "differentExistingPreserved": 0,
+        "references": 15,
+        "restored": 15,
+        "worldWritten": false
+      },
+      "allAuthoritativePhotosMaterializedExactly": true,
+      "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+      "sourcePairedBackupUnchanged": true,
+      "successfulBoots": 35,
+      "nativeUiVerified": false
+    },
+    "restart": {
+      "candidate": 34,
+      "phase": "restart",
+      "exactSignedPythonRuntimeStart": true,
+      "nativeResourceBridgeIsTestFixture": true,
+      "noResourceDownload": true,
+      "phoneDataWritten": false,
+      "partnerCount": 520,
+      "verifiedSleepMediaReferences": 15,
+      "dynamicPhotoHttpExactBytes": true,
+      "nativePhotoCache": {
+        "alreadyExact": 15,
+        "differentExistingPreserved": 0,
+        "references": 15,
+        "restored": 0,
+        "worldWritten": false
+      },
+      "allAuthoritativePhotosMaterializedExactly": true,
+      "allPokemonSleepTeamRecipeInventoryProfilePreserved": true,
+      "sourcePairedBackupUnchanged": true,
+      "successfulBoots": 36,
+      "nativeUiVerified": false
+    }
+  },
+  "tests": {
+    "sharedService": 990,
+    "sharedServiceSeconds": 107.872,
+    "ios": 56,
+    "iosSeconds": 7.906,
+    "existingResourceWarnings": true
+  },
+  "limitations": [
+    "Native HTTPS resource bridge in Mac bootstrap QA is an explicit test fixture that rejects all downloads; native image display was separately observed on iPhone.",
+    "Original time-wheel gestures still unverified; the earlier research used explicit native callback fixtures.",
+    "C26 pre-fix photo without an authoritative reference remains in native cache and private backup; recovery migration is pending.",
+    "New measured audio upload and separate original photo-registration UI remain pending.",
+    "Daily gift reward pool/probabilities remain unverified and its route unimplemented.",
+    "All ordinary gameplay is not accepted; requested maximums and editor UI remain later work."
+  ],
+  "privacy": {
+    "officialAppAccessed": false,
+    "androidOperated": false,
+    "privateSavePublished": false,
+    "privateMediaPublished": false,
+    "rawNativeDisassemblyPublished": false
+  }
+}
