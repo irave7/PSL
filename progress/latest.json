@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-profile-background-C25-20261204.md",
+    "progressDocument": "progress/ios-manual-sleep-type-C27-20261204.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -96,13 +96,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137113813,
-      "ipaSha256": "f914d79ee0faa9c797a211ed3e6fa1f111f8612382830d2868cbcebeff7a7f07",
+      "ipaBytes": 137116894,
+      "ipaSha256": "bb906858c8a904f1de8600952aaa28b5ac455654cd5b0485369984c4b720f1eb",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 103,
+      "serviceModulesVerified": 104,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -172,7 +172,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "Candidate 25 installed with preserved save; manual Mac/iPhone unlock pending before original UI verification.",
+      "currentBlock": "Candidate27 installed and booted, original manual first research completed in C26. Mirroring automatic clicks return noWindowsAvailable; awaiting manual navigation for native type-row validation.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -617,7 +617,7 @@
     },
     "latestSignedCandidateInstalled": true,
     "latestSignedCandidate": 24,
-    "installedCandidate": 25,
+    "installedCandidate": 27,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -992,36 +992,25 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 21,
+      "candidate": 26,
+      "installedCandidate": 27,
       "localServiceReady": true,
       "errorCode": 0,
-      "localPartners": 518,
-      "originalTitleAndLoginObserved": true,
-      "priorDatabaseNullReferenceResolved": true,
-      "firstDownloadPromptMb": 1177.6,
-      "remainingDownloadAfterUpdateMb": 1123.8,
-      "firstDownloadCompleted": true,
-      "campReached": true,
-      "ownWorldAndHelpPreserved": true,
-      "nativeCacheMigrationTablesPreserved": 11,
+      "localPartners": 519,
+      "originalManualDescriptionAndTimePickersObserved": true,
+      "firstManualResearchNativeObserved": true,
+      "researchSleepMinutes": 480,
+      "researchScore": 94,
+      "researchVisitors": 5,
+      "recruitedPartners": 1,
+      "feedingAndCompletionUserAssisted": true,
+      "pairedWorldAndHelpPreservedOnUpdate": true,
+      "newPartnerPreservedInCandidate27Boot": true,
+      "originalTitleCandidate27Observed": true,
+      "sleepTypeUiCandidate27Observed": false,
       "officialAppOperated": false,
       "androidOperated": false,
-      "sharedBackendTestsPreviouslyPassed": 941,
-      "iosUnitTestsPassed": 43,
-      "boxReached": true,
-      "boxCount": 518,
-      "requestedCaptainRibbonAvatarShownAfterColdRestart": true,
-      "nativeOrdinaryAvatarSubmissionCompleted": true,
-      "finalRelatedTestsPassed": 37,
-      "fullGameAccepted": false,
-      "requestedAvatarApplicationScope": "Pinned original captain 2000-hour ribbon, saved via profile protocol on stopped owned-world copy; original UI display confirmed after cold restart. Native picker scrolling remains a tool limitation.",
-      "remainingScope": "207-scenario detailed iOS ledger; candidate 25 original custom research and background calls remain unverified on phone.",
-      "scope": "Last observed original iPhone gameplay: candidate 21. Candidate 25 is installed but not launched; Mac and iPhone manual unlock is pending.",
-      "fiveMemberTeamSwitchObserved": true,
-      "manualCookingObserved": {
-        "ingredientUsed": 7,
-        "energyAdded": 1587
-      }
+      "fullGameAccepted": false
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1049,11 +1038,11 @@
       "scenarios": 207,
       "apkReferenceTopics": 114,
       "additionalBranches": 93,
-      "partial": 13,
-      "pending": 194,
+      "partial": 21,
+      "pending": 186,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 21,
+    "lastNativeGameplayVerifiedCandidate": 26,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1136,7 +1125,9 @@
         "ios": 44,
         "sharedFullSuiteCurrentCandidate": 961
       },
-      "document": "progress/ios-profile-background-C25-20261204.md"
+      "document": "progress/ios-profile-background-C25-20261204.md",
+      "supersededByOriginalManualEntry": true,
+      "currentProductEntry": false
     },
     "profileBackground": {
       "candidate": 25,
@@ -1156,12 +1147,112 @@
         "existingResourceWarningsObserved": true,
         "assertionFailures": 0
       }
+    },
+    "previousNativeGameplayMilestone": {
+      "candidate": 21,
+      "localServiceReady": true,
+      "errorCode": 0,
+      "localPartners": 518,
+      "originalTitleAndLoginObserved": true,
+      "priorDatabaseNullReferenceResolved": true,
+      "firstDownloadPromptMb": 1177.6,
+      "remainingDownloadAfterUpdateMb": 1123.8,
+      "firstDownloadCompleted": true,
+      "campReached": true,
+      "ownWorldAndHelpPreserved": true,
+      "nativeCacheMigrationTablesPreserved": 11,
+      "officialAppOperated": false,
+      "androidOperated": false,
+      "sharedBackendTestsPreviouslyPassed": 941,
+      "iosUnitTestsPassed": 43,
+      "boxReached": true,
+      "boxCount": 518,
+      "requestedCaptainRibbonAvatarShownAfterColdRestart": true,
+      "nativeOrdinaryAvatarSubmissionCompleted": true,
+      "finalRelatedTestsPassed": 37,
+      "fullGameAccepted": false,
+      "requestedAvatarApplicationScope": "Pinned original captain 2000-hour ribbon, saved via profile protocol on stopped owned-world copy; original UI display confirmed after cold restart. Native picker scrolling remains a tool limitation.",
+      "remainingScope": "207-scenario detailed iOS ledger; candidate 25 original custom research and background calls remain unverified on phone.",
+      "scope": "Last observed original iPhone gameplay: candidate 21. Candidate 25 is installed but not launched; Mac and iPhone manual unlock is pending.",
+      "fiveMemberTeamSwitchObserved": true,
+      "manualCookingObserved": {
+        "ingredientUsed": 7,
+        "energyAdded": 1587
+      }
+    },
+    "manualSleepResearch": {
+      "candidate": 27,
+      "originalTimeForm": true,
+      "floatingEntryRemoved": true,
+      "forgotMeasurementWordingRemoved": true,
+      "typePlacement": "below-wake-time-above-register",
+      "typeValues": {
+        "dozing": 4,
+        "snoozing": 1,
+        "slumbering": 0
+      },
+      "selectionStoredLocally": true,
+      "nativeFirstResearchVerifiedCandidate": 26,
+      "nativeTypeSelectionVerified": false,
+      "nativeSecondResearchVerified": false,
+      "packagedFirst": {
+        "phase": "first",
+        "candidate": 27,
+        "exactPackagedEngine": true,
+        "nativeUiVerified": false,
+        "originalManualPmcRequests": true,
+        "selectedNativeTypesVerified": [
+          4,
+          1
+        ],
+        "fullIntervalGraphPointsVerified": true,
+        "firstAndSecondResearchAndRecruit": true,
+        "scores": [
+          100,
+          0
+        ],
+        "visitorCounts": [
+          5,
+          3
+        ],
+        "beforeBox": 518,
+        "afterBox": 520,
+        "secondResearchAtZeroRemainingScore": true,
+        "captainAvatarPreserved": true,
+        "cookingHistoryPreserved": true,
+        "isolatedTestOnlyMasterBiscuitsGranted": 2,
+        "originalPhoneDataWritten": false,
+        "sourceBackupsUnchanged": true
+      },
+      "packagedRestart": {
+        "phase": "restart",
+        "candidate": 27,
+        "exactPackagedEngine": true,
+        "separateProcess": true,
+        "nativeUiVerified": false,
+        "boxCount": 520,
+        "bothRecruitedPanelsPreserved": true,
+        "originalRecordAndFeedAndReportRetriesDidNotMutateWorld": true,
+        "captainAvatarPreserved": true,
+        "cookingHistoryPreserved": true,
+        "originalPhoneDataWritten": false,
+        "sourceBackupsUnchanged": true
+      },
+      "tests": {
+        "sharedFullSuite": 970,
+        "sharedRuntimeSeconds": 107.115,
+        "ios": 47,
+        "iosRuntimeSeconds": 5.46,
+        "existingResourceWarningsObserved": true,
+        "assertionFailures": 0
+      },
+      "document": "progress/ios-manual-sleep-type-C27-20261204.md"
     }
   },
   "next": [
-    "After manual Mac and iPhone unlock, open installed candidate 25 and verify custom UI into original research, photography, feeding and recruitment scenes.",
-    "Cold restart candidate 25 after research, then compare authoritative world/help and validate both background calls from original UI.",
-    "Continue the 207-scenario gameplay ledger; normal gameplay acceptance precedes requested maximums and optional editor settings."
+    "Validate candidate27 inline sleep-type row in the original time form after manual navigation; then finish the second native research and cold restart.",
+    "Persist new original research photos and verify history reload from authoritative local media.",
+    "Continue the 207-scenario native ledger; normal gameplay acceptance precedes requested maximums and editor settings."
   ],
   "onlineResources": {
     "platform": "android",

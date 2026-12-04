@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 27,
+  "fullGameAccepted": false,
+  "manualEntry": {
+    "originalTimeForm": true,
+    "globalOverlay": false,
+    "forgotMeasurementWordingRemoved": true,
+    "typeSelectorPlacement": "below-wake-time-above-register",
+    "nativeTypeValues": {
+      "dozing": 4,
+      "snoozing": 1,
+      "slumbering": 0
+    },
+    "selectionRemembered": true,
+    "oldResearchNotRerolled": true
+  },
+  "tests": {
+    "sharedFullSuite": 970,
+    "sharedRuntimeSeconds": 107.115,
+    "ios": 47,
+    "iosRuntimeSeconds": 5.46,
+    "existingResourceWarningsObserved": true,
+    "assertionFailures": 0
+  },
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137116894,
+    "ipaSha256": "bb906858c8a904f1de8600952aaa28b5ac455654cd5b0485369984c4b720f1eb",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 104,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "phoneUpdate": {
+    "candidate": 27,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "phoneBoot": {
+    "serviceReady": true,
+    "errorCode": 0,
+    "successfulBoots": 24,
+    "partnerCount": 519,
+    "originalTitleObserved": true
+  },
+  "nativeTypeUi": {
+    "layoutObserved": false,
+    "selectionObserved": false,
+    "status": "awaiting-manual-navigation-after-mirroring-noWindowsAvailable"
+  },
+  "firstResearchNativeEvidence": "ios-manual-research-C26-20261204.json",
+  "packagedFirst": {
+    "phase": "first",
+    "candidate": 27,
+    "exactPackagedEngine": true,
+    "nativeUiVerified": false,
+    "originalManualPmcRequests": true,
+    "selectedNativeTypesVerified": [
+      4,
+      1
+    ],
+    "fullIntervalGraphPointsVerified": true,
+    "firstAndSecondResearchAndRecruit": true,
+    "scores": [
+      100,
+      0
+    ],
+    "visitorCounts": [
+      5,
+      3
+    ],
+    "beforeBox": 518,
+    "afterBox": 520,
+    "secondResearchAtZeroRemainingScore": true,
+    "captainAvatarPreserved": true,
+    "cookingHistoryPreserved": true,
+    "isolatedTestOnlyMasterBiscuitsGranted": 2,
+    "originalPhoneDataWritten": false,
+    "sourceBackupsUnchanged": true
+  },
+  "packagedRestart": {
+    "phase": "restart",
+    "candidate": 27,
+    "exactPackagedEngine": true,
+    "separateProcess": true,
+    "nativeUiVerified": false,
+    "boxCount": 520,
+    "bothRecruitedPanelsPreserved": true,
+    "originalRecordAndFeedAndReportRetriesDidNotMutateWorld": true,
+    "captainAvatarPreserved": true,
+    "cookingHistoryPreserved": true,
+    "originalPhoneDataWritten": false,
+    "sourceBackupsUnchanged": true
+  },
+  "remaining": [
+    "Original second manual research and sleep-type selection still require phone validation.",
+    "New research photo persistence is incomplete.",
+    "Complete ordinary gameplay acceptance and later requested maximums/editor options remain pending."
+  ]
+}

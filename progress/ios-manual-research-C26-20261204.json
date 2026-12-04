@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "platform": "ios",
+  "candidate": 26,
+  "clientVersion": "3.10.0",
+  "fullGameAccepted": false,
+  "manualEntry": {
+    "originalDescriptionPopup": true,
+    "forgotMeasurementTextRemoved": true,
+    "description": "設定就寢與起床時間後，即可進行睡眠研究。",
+    "originalTimePickers": true,
+    "globalOverlay": false
+  },
+  "nativeEvidence": {
+    "installedAndLaunched": true,
+    "pairedWorldAndHelpPreservedOnUpdate": true,
+    "descriptionChangesObserved": 4,
+    "finishChangesObserved": 1,
+    "manualRecordSuccessful": true,
+    "returnedToOriginalTitle": true,
+    "resumedOriginalSleepReport": true,
+    "sleepMinutes": 480,
+    "sleepScore": 94,
+    "visitorCount": 5,
+    "recruitedCount": 1,
+    "beforeBox": 518,
+    "afterBox": 519,
+    "feedingAndCompletionUserAssisted": true,
+    "officialAppLaunchedOrWritten": false
+  },
+  "limitations": [
+    "Full research photo persistence has not passed; dynamic attachment support remains incomplete.",
+    "The native second manual research and its restart still require validation.",
+    "Sleep type selector requested after this build is candidate27 work, not candidate26 evidence."
+  ]
+}
