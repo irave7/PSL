@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C38 update and full cold restart preserve 520 panels, 21 histories, inventory, teams, recipes, stock, wallet and identity. Original third-daily-manual rejection/OK/cancel and existing photo/time graph observed. New measured sound graph/clip playback and Daily Gift claim remain pending; full same-IPA gameplay regression is incomplete.",
+      "verificationScope": "C38 update and full cold restart preserve 520 panels, 21 histories, inventory, teams, recipes, stock, wallet and identity. Original third-daily-manual rejection/OK/cancel and existing photo/time graph observed. New measured sound graph/clip playback and Daily Gift claim remain pending; full same-IPA gameplay regression is incomplete. C38 follow-up: native team2→1, Eevee candy68→70, real process restart and native panel70, then team2 restored through full editor-exit/camp flow. One new candy receipt; member energy-clock and one NEW-notice clear independently checked.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1022,7 +1022,9 @@
       "dailyGiftClaimVerified": false,
       "thirdDailyManualRejectionVerified": true,
       "existingHistoryPhotoColdRestartVerifiedCandidate": 38,
-      "newMeasuredSoundGraphNativeUiVerified": false
+      "newMeasuredSoundGraphNativeUiVerified": false,
+      "nativeCampCandyAndColdRestartVerifiedCandidate": 38,
+      "nativeTeamRoundTripWithCandyMarkerVerified": true
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1054,8 +1056,8 @@
       "scenarios": 210,
       "apkReferenceTopics": 114,
       "additionalBranches": 96,
-      "pending": 164,
-      "partial": 46,
+      "pending": 161,
+      "partial": 49,
       "fullGameAccepted": false
     },
     "lastNativeGameplayVerifiedCandidate": 38,
@@ -1881,11 +1883,37 @@
         "iosSeconds": 7.879,
         "assertionFailures": 0,
         "existingResourceWarnings": true
+      },
+      "nativeCampCandyAndRoundTripTeams": {
+        "candidate": 38,
+        "nativeTeam2To1Observed": true,
+        "teamSp48074To31687Observed": true,
+        "nativeEeveeCandyBubbleClickedAndChangedToHelpBubble": true,
+        "oneAdditionalNativeReceiveCandyRequestAndReceipt": true,
+        "inheritedCandyReceiptsPreserved": true,
+        "nativeMasterAmount": 2,
+        "familyCandyBefore": 68,
+        "familyCandyAfter": 70,
+        "onlyOneCandyInventoryRowChanged": true,
+        "recipientAndReadyMarkerMatchAuthoritativeFieldItem": true,
+        "nextCandyMarkerScheduledInFuture": true,
+        "all520IndividualIdentitiesSpeciesLevelSpNatureSkillsIngredientsRetained": true,
+        "only10TeamMemberEnergyClocksChangedExactlyByNativePowerRule": true,
+        "all21HistoriesRecipesStockAndIdentityPreserved": true,
+        "originalAppAccessed": false,
+        "coldRestartPending": false,
+        "originalTeam2RestorationPending": false,
+        "noNewHttp400Or503": true,
+        "originalEeveePanelCandyCountObservedAfterColdRestart": true,
+        "originalPanelViewClearedOnlyItsNewInfoNoticeThroughNativeRequest": true,
+        "originalTeam2RestoredThroughNativeUi": true,
+        "teamSpBackTo48074Observed": true,
+        "noDuplicateCandyRequestOrReceiptAfterRestart": true
       }
     }
   },
   "next": [
-    "Continue 210-scenario iPhone gameplay ledger: 46 partial, 164 pending. Full game and final same-IPA regression remain unaccepted.",
+    "Continue 210-scenario iPhone gameplay ledger: 49 partial, 161 pending. Full game and final same-IPA regression remain unaccepted.",
     "Verify a genuinely new measured sound-volume graph and separate microphone playback; do not treat synthetic backend graphs as real recordings.",
     "Continue original gift claim, remaining items/evolution/team/skills, legacy photo reference, local premium toward notes; keep later maxima, official-save-copy and editor interfaces."
   ],

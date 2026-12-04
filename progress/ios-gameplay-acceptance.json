@@ -9,8 +9,8 @@
   "candidateUnderVerification": 38,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 164,
-    "partial": 46
+    "pending": 161,
+    "partial": 49
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -144,11 +144,11 @@
       "expected": "完成「切換五名新隊員」，結果符合當前Master及對應原生規則。",
       "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "partial-observed-C21",
+        "原版介面完成": "partial-camp-candy-and-team-roundtrip-C38",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-candy70-no-repeated-receipt-C38",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -157,9 +157,10 @@
         "note": "重現過原失敗存檔，修正後五人換隊可提交並返回營地。"
       },
       "evidence": [
-        "ios-team-cooking-C21-20261204.json"
+        "ios-team-cooking-C21-20261204.json",
+        "ios-sound-graph-C38-20261205.json"
       ],
-      "note": "C21五人隊伍2→1，SP48074→31687；原版確認、提交、返回營地及隊伍狀態保存通過。"
+      "note": "C38原版隊伍2/SP48074→隊伍1/SP31687，舊伊布待領糖果仍在，領2顆庫存68→70；冷重啟原版伊布Lv70/SP7316面板顯示70。完整離開編隊頁回營地後恢復隊伍2，權威隊伍保持原樣；僅一筆新增糖果請求/收據，重啟不重發。相關成員活力/計時逐筆匹配原生規則，查看伊布面板正常清除其新資料提示，其他個體面板欄位/歷史/食譜/限購/身分保持。其他家族、日上限及全部換隊分支待驗。"
     },
     {
       "id": "I007",
@@ -282,13 +283,13 @@
       "title": "隊員有待領糖果時換隊",
       "operation": "營地→寶可夢→編組隊伍→操作→返回營地",
       "expected": "完成「隊員有待領糖果時換隊」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-camp-candy-and-team-roundtrip-C38",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-candy70-no-repeated-receipt-C38",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -296,8 +297,10 @@
         "status": "partial",
         "note": "糖果待領狀態與換隊的交互待驗；普通換隊及單獨領糖果已有實測。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-sound-graph-C38-20261205.json"
+      ],
+      "note": "C38原版隊伍2/SP48074→隊伍1/SP31687，舊伊布待領糖果仍在，領2顆庫存68→70；冷重啟原版伊布Lv70/SP7316面板顯示70。完整離開編隊頁回營地後恢復隊伍2，權威隊伍保持原樣；僅一筆新增糖果請求/收據，重啟不重發。相關成員活力/計時逐筆匹配原生規則，查看伊布面板正常清除其新資料提示，其他個體面板欄位/歷史/食譜/限購/身分保持。其他家族、日上限及全部換隊分支待驗。"
     },
     {
       "id": "I013",
@@ -466,13 +469,13 @@
       "title": "營地糖果領取與保存",
       "operation": "營地→點擊隊員／物品／卡比獸→確認結算",
       "expected": "完成「營地糖果領取與保存」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-camp-candy-and-team-roundtrip-C38",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-candy70-no-repeated-receipt-C38",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -480,8 +483,10 @@
         "status": "verified",
         "note": "營地領取糖果及冷啟動保存已實測；未來產生機率另列待核。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-sound-graph-C38-20261205.json"
+      ],
+      "note": "C38原版隊伍2/SP48074→隊伍1/SP31687，舊伊布待領糖果仍在，領2顆庫存68→70；冷重啟原版伊布Lv70/SP7316面板顯示70。完整離開編隊頁回營地後恢復隊伍2，權威隊伍保持原樣；僅一筆新增糖果請求/收據，重啟不重發。相關成員活力/計時逐筆匹配原生規則，查看伊布面板正常清除其新資料提示，其他個體面板欄位/歷史/食譜/限購/身分保持。其他家族、日上限及全部換隊分支待驗。"
     },
     {
       "id": "I021",
@@ -3078,17 +3083,20 @@
       "title": "糖果氣泡領取",
       "operation": "點出現糖果氣泡的隊員→領取→重開",
       "expected": "增加對應家族糖果一次，不走幫忙／技能錯誤分支",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
-        "原版介面完成": "pending",
+        "原版介面完成": "partial-camp-candy-and-team-roundtrip-C38",
         "數值與存檔正確": "pending",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-candy70-no-repeated-receipt-C38",
         "素材與排版": "pending"
       },
-      "evidence": [],
-      "phase": "normal-gameplay"
+      "evidence": [
+        "ios-sound-graph-C38-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": "C38原版隊伍2/SP48074→隊伍1/SP31687，舊伊布待領糖果仍在，領2顆庫存68→70；冷重啟原版伊布Lv70/SP7316面板顯示70。完整離開編隊頁回營地後恢復隊伍2，權威隊伍保持原樣；僅一筆新增糖果請求/收據，重啟不重發。相關成員活力/計時逐筆匹配原生規則，查看伊布面板正常清除其新資料提示，其他個體面板欄位/歷史/食譜/限購/身分保持。其他家族、日上限及全部換隊分支待驗。"
     },
     {
       "id": "D022",

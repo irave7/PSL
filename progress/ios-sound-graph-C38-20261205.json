@@ -150,5 +150,31 @@
     "No reconstruction of unpreserved old sound data; no seed/cache reset.",
     "Full game remains unaccepted."
   ],
-  "privateDataPublished": false
+  "privateDataPublished": false,
+  "nativeCampCandyAndRoundTripTeams": {
+    "candidate": 38,
+    "nativeTeam2To1Observed": true,
+    "teamSp48074To31687Observed": true,
+    "nativeEeveeCandyBubbleClickedAndChangedToHelpBubble": true,
+    "oneAdditionalNativeReceiveCandyRequestAndReceipt": true,
+    "inheritedCandyReceiptsPreserved": true,
+    "nativeMasterAmount": 2,
+    "familyCandyBefore": 68,
+    "familyCandyAfter": 70,
+    "onlyOneCandyInventoryRowChanged": true,
+    "recipientAndReadyMarkerMatchAuthoritativeFieldItem": true,
+    "nextCandyMarkerScheduledInFuture": true,
+    "all520IndividualIdentitiesSpeciesLevelSpNatureSkillsIngredientsRetained": true,
+    "only10TeamMemberEnergyClocksChangedExactlyByNativePowerRule": true,
+    "all21HistoriesRecipesStockAndIdentityPreserved": true,
+    "originalAppAccessed": false,
+    "coldRestartPending": false,
+    "originalTeam2RestorationPending": false,
+    "noNewHttp400Or503": true,
+    "originalEeveePanelCandyCountObservedAfterColdRestart": true,
+    "originalPanelViewClearedOnlyItsNewInfoNoticeThroughNativeRequest": true,
+    "originalTeam2RestoredThroughNativeUi": true,
+    "teamSpBackTo48074Observed": true,
+    "noDuplicateCandyRequestOrReceiptAfterRestart": true
+  }
 }
