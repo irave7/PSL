@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "candidate": 48,
+  "fullGameAccepted": false,
+  "installed": false,
+  "phoneInstalledCandidate": 47,
+  "tests": {
+    "sharedService": {
+      "passed": 1152,
+      "seconds": 120.249
+    },
+    "ios": {
+      "passed": 56,
+      "seconds": 7.874
+    },
+    "newDisguiseTests": 23
+  },
+  "signedAudit": {
+    "ipaBytes": 137171737,
+    "ipaSha256": "5d031a248ba26b7507c6db33dc9973e704c22e061afc33a76299d4c237460284",
+    "serviceModulesVerified": 124,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "signedAndStrictlyVerified": true,
+    "zipMatchesSignedTree": true
+  },
+  "packagedRuntime": {
+    "first": {
+      "candidate": 48,
+      "phase": "first",
+      "exactSignedRuntimeStart": true,
+      "sourcePairedBackupUnchanged": true,
+      "existingFullMimikyuPanelAndUnequalLevelTeamSelectedThroughOriginalHttp": true,
+      "naturalLocalOrdinaryAndTripleCriticalBerriesVerified": true,
+      "noForcedRollOrPanelEdit": true,
+      "all520PanelsComparedEachSkillOnlyBustedTimeChangedOnCritical": true,
+      "noImmediateStrengthOrFoodBagCreditFromBerrySkill": true,
+      "perIndividualSourceLevelsAndQuantitiesPreserved": true,
+      "realOneMinuteManualResearchAndReportResetEligibility": true,
+      "previous21HistoriesPreservedAndOneAdded": true,
+      "secondNaturalCriticalOnlyAfterResearchReward": true,
+      "unexecutedNaturalDisguiseAndOtherBanksRetained": true,
+      "separateProcessRestartAndAllOldSkillResearchRetriesExactlyOnce": false,
+      "explicitLocalTenPercentCriticalNotOfficialRecoveredOdds": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    },
+    "restart": {
+      "candidate": 48,
+      "phase": "restart",
+      "exactSignedRuntimeStart": true,
+      "sourcePairedBackupUnchanged": true,
+      "existingFullMimikyuPanelAndUnequalLevelTeamSelectedThroughOriginalHttp": true,
+      "naturalLocalOrdinaryAndTripleCriticalBerriesVerified": true,
+      "noForcedRollOrPanelEdit": true,
+      "all520PanelsComparedEachSkillOnlyBustedTimeChangedOnCritical": true,
+      "noImmediateStrengthOrFoodBagCreditFromBerrySkill": true,
+      "perIndividualSourceLevelsAndQuantitiesPreserved": true,
+      "realOneMinuteManualResearchAndReportResetEligibility": true,
+      "previous21HistoriesPreservedAndOneAdded": true,
+      "secondNaturalCriticalOnlyAfterResearchReward": true,
+      "unexecutedNaturalDisguiseAndOtherBanksRetained": true,
+      "separateProcessRestartAndAllOldSkillResearchRetriesExactlyOnce": true,
+      "explicitLocalTenPercentCriticalNotOfficialRecoveredOdds": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    }
+  },
+  "probability": {
+    "criticalPolicy": "independent-local-disguise-tenth-critical-v1",
+    "localQ10000": 1000,
+    "officialHiddenOddsRecovered": false
+  },
+  "nativeUiVerified": false,
+  "pending": [
+    "Native ordinary/critical animation and displayed quantities",
+    "Same-second critical activation/research-reward boundary remains explicitly guarded",
+    "Remaining complete gameplay and final same-IPA regression"
+  ]
+}

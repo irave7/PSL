@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "candidate": 49,
+  "fullGameAccepted": false,
+  "installed": false,
+  "phoneInstalledCandidate": 47,
+  "tests": {
+    "sharedService": {
+      "passed": 1154,
+      "seconds": 115.817
+    },
+    "ios": {
+      "passed": 57,
+      "seconds": 9.845
+    },
+    "newManualTests": 2
+  },
+  "signedAudit": {
+    "ipaBytes": 137172000,
+    "ipaSha256": "ceb091e6e1ed68f2012a156452b7199ba92467cd2bdd62f0144fdebeee26de05",
+    "serviceModulesVerified": 124,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "signedAndStrictlyVerified": true,
+    "zipMatchesSignedTree": true
+  },
+  "packagedRuntime": {
+    "record-first": {
+      "candidate": 49,
+      "phase": "record-first",
+      "exactSignedRuntime": true,
+      "sourcePairedBackupUnchanged": true,
+      "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+      "virtualGppSource": true,
+      "noPhysicalDevicePairingClaim": true,
+      "noInventoryGrantOrPanelEdit": true,
+      "firstAndSecondRecordsColdProof": false,
+      "completedResearches": 0,
+      "scores": [
+        100
+      ],
+      "noFeedingOrRecruitmentClaim": true,
+      "separateFinalProcessAndOldRetriesExactlyOnce": false,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "officialAppAccessed": false
+    },
+    "resume-first": {
+      "candidate": 49,
+      "phase": "resume-first",
+      "exactSignedRuntime": true,
+      "sourcePairedBackupUnchanged": true,
+      "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+      "virtualGppSource": true,
+      "noPhysicalDevicePairingClaim": true,
+      "noInventoryGrantOrPanelEdit": true,
+      "firstAndSecondRecordsColdProof": false,
+      "completedResearches": 1,
+      "scores": [
+        100,
+        0
+      ],
+      "noFeedingOrRecruitmentClaim": true,
+      "separateFinalProcessAndOldRetriesExactlyOnce": false,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "officialAppAccessed": false
+    },
+    "recover-second": {
+      "candidate": 49,
+      "phase": "recover-second",
+      "exactSignedRuntime": true,
+      "sourcePairedBackupUnchanged": true,
+      "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+      "virtualGppSource": true,
+      "noPhysicalDevicePairingClaim": true,
+      "noInventoryGrantOrPanelEdit": true,
+      "firstAndSecondRecordsColdProof": true,
+      "completedResearches": 2,
+      "scores": [
+        100,
+        0
+      ],
+      "noFeedingOrRecruitmentClaim": true,
+      "separateFinalProcessAndOldRetriesExactlyOnce": false,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "officialAppAccessed": false
+    },
+    "cold-complete": {
+      "candidate": 49,
+      "phase": "cold-complete",
+      "exactSignedRuntime": true,
+      "sourcePairedBackupUnchanged": true,
+      "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+      "virtualGppSource": true,
+      "noPhysicalDevicePairingClaim": true,
+      "noInventoryGrantOrPanelEdit": true,
+      "firstAndSecondRecordsColdProof": true,
+      "completedResearches": 2,
+      "scores": [
+        100,
+        0
+      ],
+      "noFeedingOrRecruitmentClaim": true,
+      "separateFinalProcessAndOldRetriesExactlyOnce": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "officialAppAccessed": false
+    }
+  },
+  "nativeStatic": {
+    "recordSuccessReturnsBeforeEndSleep": true,
+    "originalErrorHandlingPreserved": true,
+    "originalPopupCloseAndStackEpiloguePreserved": true,
+    "finishTarget": "original camp scene",
+    "originalPendingReportButtonUnmodified": true,
+    "manualBonusNotificationOnlyOmitted": true
+  },
+  "manualProvenance": {
+    "nativeDeviceType": 2,
+    "displaySource": "GO Plus +",
+    "source": "independent manually entered simulated record",
+    "physicalBluetoothPairingClaim": false,
+    "ordinaryMicrophoneDeviceTypeUnchanged": true
+  },
+  "harnessCorrections": [
+    "Initial source-copy biscuit-count assumption failed before any sleep request; retained without inventory grant",
+    "Third daily registration correctly returned HTTP503; harness expected400. Continued same exact paired save using durable receipt hashes, without reset or repeated reward"
+  ],
+  "phoneValidationPaused": true,
+  "phoneDataWritten": false,
+  "nativeUiVerified": false,
+  "pending": [
+    "Native camp return, pending bottom-right entry and complete process restart",
+    "Native GO Plus + history/source display and no repeated obsolete notice",
+    "First Settings blank notification: cause not established, no indiscriminate popup suppression",
+    "Weekly events: official and Master schedules checked, effects/encounters/missions not enabled yet",
+    "Complete gameplay acceptance remains unfinished"
+  ]
+}

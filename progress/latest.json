@@ -40,7 +40,7 @@
     "helperVerifiedOnPhone": true,
     "macPreparationComplete": true,
     "embeddedRuntimeProbeCompiled": true,
-    "phoneConnectionDeferred": false,
+    "phoneConnectionDeferred": true,
     "selectedStaticDeclarationClassesMatched": 11,
     "iosNativeIntegrationVerified": false,
     "iosSaveCompatibilityVerified": false,
@@ -54,10 +54,10 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-bad-dreams-C47-20261205.md",
+    "progressDocument": "progress/ios-pending-manual-C49-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
-    "phoneCurrentlyRequired": true,
+    "phoneCurrentlyRequired": false,
     "privateOriginalUiIntegrationIpaBuilt": true,
     "originalUiIntegrationExecuted": true,
     "playableGame": false,
@@ -553,39 +553,8 @@
         "Resolve remaining shared gameplay and official-save-copy import"
       ]
     },
-    "phoneOperationsRequireFreshCoordination": false,
+    "phoneOperationsRequireFreshCoordination": true,
     "installedOriginalUiCandidate": {
-      "candidate": 46,
-      "schemaVersion": 1,
-      "scope": "mac-static-independent-original-ui-audit",
-      "bundleIdentifier": "io.pokesleepsgp.psl",
-      "signedAndStrictlyVerified": true,
-      "machOBinaries": 73,
-      "resolvedDependencies": 228,
-      "allNativeBinariesArm64AndClear": true,
-      "zipMatchesSignedTree": true,
-      "independentKeychainEntitlements": true,
-      "sharedOfficialCapabilities": false,
-      "originalLicenseFilesIncluded": false,
-      "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137159819,
-      "ipaSha256": "4bf8da8be77d132129806f4c3b862d219b854532ea3f18cecdd92eb8445f4432",
-      "originalUiExecutionVerified": false,
-      "playableGameVerified": false,
-      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
-      "fullWorldIntegration": true,
-      "serviceModulesVerified": 119,
-      "commonDataFilesVerified": 8,
-      "synchronousPreMainGatePrepared": true,
-      "nativeUnkeyedCachePrepared": true,
-      "approvedAppIconApplied": true,
-      "staticAssetMetadataFilesVerified": 16,
-      "originalDocumentFilesVerified": 10,
-      "privateInitialSaveMediaFilesVerified": 15,
-      "nativeResourceTransportLinked": true,
-      "downloadableResourceIndexConfigured": true
-    },
-    "latestSignedOriginalUiCandidate": {
       "candidate": 47,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
@@ -616,9 +585,40 @@
       "nativeResourceTransportLinked": true,
       "downloadableResourceIndexConfigured": true
     },
-    "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 47,
-    "installedCandidate": 46,
+    "latestSignedOriginalUiCandidate": {
+      "candidate": 49,
+      "schemaVersion": 1,
+      "scope": "mac-static-independent-original-ui-audit",
+      "bundleIdentifier": "io.pokesleepsgp.psl",
+      "signedAndStrictlyVerified": true,
+      "machOBinaries": 73,
+      "resolvedDependencies": 228,
+      "allNativeBinariesArm64AndClear": true,
+      "zipMatchesSignedTree": true,
+      "independentKeychainEntitlements": true,
+      "sharedOfficialCapabilities": false,
+      "originalLicenseFilesIncluded": false,
+      "originalFilesCheckedBeforeSigning": 904,
+      "ipaBytes": 137172000,
+      "ipaSha256": "ceb091e6e1ed68f2012a156452b7199ba92467cd2bdd62f0144fdebeee26de05",
+      "originalUiExecutionVerified": false,
+      "playableGameVerified": false,
+      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+      "fullWorldIntegration": true,
+      "serviceModulesVerified": 124,
+      "commonDataFilesVerified": 8,
+      "synchronousPreMainGatePrepared": true,
+      "nativeUnkeyedCachePrepared": true,
+      "approvedAppIconApplied": true,
+      "staticAssetMetadataFilesVerified": 16,
+      "originalDocumentFilesVerified": 10,
+      "privateInitialSaveMediaFilesVerified": 15,
+      "nativeResourceTransportLinked": true,
+      "downloadableResourceIndexConfigured": true
+    },
+    "latestSignedCandidateInstalled": false,
+    "latestSignedCandidate": 49,
+    "installedCandidate": 47,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -1060,10 +1060,10 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 217,
+      "scenarios": 221,
       "apkReferenceTopics": 114,
-      "additionalBranches": 103,
-      "pending": 160,
+      "additionalBranches": 107,
+      "pending": 164,
       "partial": 57,
       "fullGameAccepted": false
     },
@@ -1311,6 +1311,130 @@
           "successfulBoots": 36,
           "nativeUiVerified": false
         }
+      },
+      "pendingCampEntry": {
+        "candidate": 49,
+        "installed": false,
+        "document": "progress/ios-pending-manual-C49-20261205.md",
+        "tests": {
+          "sharedService": {
+            "passed": 1154,
+            "seconds": 115.817
+          },
+          "ios": {
+            "passed": 57,
+            "seconds": 9.845
+          },
+          "newManualTests": 2
+        },
+        "packagedRuntime": {
+          "record-first": {
+            "candidate": 49,
+            "phase": "record-first",
+            "exactSignedRuntime": true,
+            "sourcePairedBackupUnchanged": true,
+            "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+            "virtualGppSource": true,
+            "noPhysicalDevicePairingClaim": true,
+            "noInventoryGrantOrPanelEdit": true,
+            "firstAndSecondRecordsColdProof": false,
+            "completedResearches": 0,
+            "scores": [
+              100
+            ],
+            "noFeedingOrRecruitmentClaim": true,
+            "separateFinalProcessAndOldRetriesExactlyOnce": false,
+            "nativeUiVerified": false,
+            "phoneDataWritten": false,
+            "officialAppAccessed": false
+          },
+          "resume-first": {
+            "candidate": 49,
+            "phase": "resume-first",
+            "exactSignedRuntime": true,
+            "sourcePairedBackupUnchanged": true,
+            "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+            "virtualGppSource": true,
+            "noPhysicalDevicePairingClaim": true,
+            "noInventoryGrantOrPanelEdit": true,
+            "firstAndSecondRecordsColdProof": false,
+            "completedResearches": 1,
+            "scores": [
+              100,
+              0
+            ],
+            "noFeedingOrRecruitmentClaim": true,
+            "separateFinalProcessAndOldRetriesExactlyOnce": false,
+            "nativeUiVerified": false,
+            "phoneDataWritten": false,
+            "officialAppAccessed": false
+          },
+          "recover-second": {
+            "candidate": 49,
+            "phase": "recover-second",
+            "exactSignedRuntime": true,
+            "sourcePairedBackupUnchanged": true,
+            "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+            "virtualGppSource": true,
+            "noPhysicalDevicePairingClaim": true,
+            "noInventoryGrantOrPanelEdit": true,
+            "firstAndSecondRecordsColdProof": true,
+            "completedResearches": 2,
+            "scores": [
+              100,
+              0
+            ],
+            "noFeedingOrRecruitmentClaim": true,
+            "separateFinalProcessAndOldRetriesExactlyOnce": false,
+            "nativeUiVerified": false,
+            "phoneDataWritten": false,
+            "officialAppAccessed": false
+          },
+          "cold-complete": {
+            "candidate": 49,
+            "phase": "cold-complete",
+            "exactSignedRuntime": true,
+            "sourcePairedBackupUnchanged": true,
+            "manuallyRegisteredResearchRetainedUntilExplicitEnd": true,
+            "virtualGppSource": true,
+            "noPhysicalDevicePairingClaim": true,
+            "noInventoryGrantOrPanelEdit": true,
+            "firstAndSecondRecordsColdProof": true,
+            "completedResearches": 2,
+            "scores": [
+              100,
+              0
+            ],
+            "noFeedingOrRecruitmentClaim": true,
+            "separateFinalProcessAndOldRetriesExactlyOnce": true,
+            "nativeUiVerified": false,
+            "phoneDataWritten": false,
+            "officialAppAccessed": false
+          }
+        },
+        "nativeStatic": {
+          "recordSuccessReturnsBeforeEndSleep": true,
+          "originalErrorHandlingPreserved": true,
+          "originalPopupCloseAndStackEpiloguePreserved": true,
+          "finishTarget": "original camp scene",
+          "originalPendingReportButtonUnmodified": true,
+          "manualBonusNotificationOnlyOmitted": true
+        },
+        "manualProvenance": {
+          "nativeDeviceType": 2,
+          "displaySource": "GO Plus +",
+          "source": "independent manually entered simulated record",
+          "physicalBluetoothPairingClaim": false,
+          "ordinaryMicrophoneDeviceTypeUnchanged": true
+        },
+        "nativeUiVerified": false,
+        "pending": [
+          "Native camp return, pending bottom-right entry and complete process restart",
+          "Native GO Plus + history/source display and no repeated obsolete notice",
+          "First Settings blank notification: cause not established, no indiscriminate popup suppression",
+          "Weekly events: official and Master schedules checked, effects/encounters/missions not enabled yet",
+          "Complete gameplay acceptance remains unfinished"
+        ]
       }
     },
     "updated": "2026-12-05",
@@ -2944,12 +3068,100 @@
         "allTenPreUpgradeFutureSequencesTimesItemsAndRawHitsPreserved": true
       },
       "nativeAnimationVerified": false
+    },
+    "nativeValidationPaused": true,
+    "nativeValidationResumeCondition": "User reconnects iPhone and resumes independent PSLocal testing.",
+    "disguise": {
+      "candidate": 48,
+      "installed": false,
+      "document": "progress/ios-disguise-C48-20261205.md",
+      "tests": {
+        "sharedService": {
+          "passed": 1152,
+          "seconds": 120.249
+        },
+        "ios": {
+          "passed": 56,
+          "seconds": 7.874
+        },
+        "newDisguiseTests": 23
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 48,
+          "phase": "first",
+          "exactSignedRuntimeStart": true,
+          "sourcePairedBackupUnchanged": true,
+          "existingFullMimikyuPanelAndUnequalLevelTeamSelectedThroughOriginalHttp": true,
+          "naturalLocalOrdinaryAndTripleCriticalBerriesVerified": true,
+          "noForcedRollOrPanelEdit": true,
+          "all520PanelsComparedEachSkillOnlyBustedTimeChangedOnCritical": true,
+          "noImmediateStrengthOrFoodBagCreditFromBerrySkill": true,
+          "perIndividualSourceLevelsAndQuantitiesPreserved": true,
+          "realOneMinuteManualResearchAndReportResetEligibility": true,
+          "previous21HistoriesPreservedAndOneAdded": true,
+          "secondNaturalCriticalOnlyAfterResearchReward": true,
+          "unexecutedNaturalDisguiseAndOtherBanksRetained": true,
+          "separateProcessRestartAndAllOldSkillResearchRetriesExactlyOnce": false,
+          "explicitLocalTenPercentCriticalNotOfficialRecoveredOdds": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        },
+        "restart": {
+          "candidate": 48,
+          "phase": "restart",
+          "exactSignedRuntimeStart": true,
+          "sourcePairedBackupUnchanged": true,
+          "existingFullMimikyuPanelAndUnequalLevelTeamSelectedThroughOriginalHttp": true,
+          "naturalLocalOrdinaryAndTripleCriticalBerriesVerified": true,
+          "noForcedRollOrPanelEdit": true,
+          "all520PanelsComparedEachSkillOnlyBustedTimeChangedOnCritical": true,
+          "noImmediateStrengthOrFoodBagCreditFromBerrySkill": true,
+          "perIndividualSourceLevelsAndQuantitiesPreserved": true,
+          "realOneMinuteManualResearchAndReportResetEligibility": true,
+          "previous21HistoriesPreservedAndOneAdded": true,
+          "secondNaturalCriticalOnlyAfterResearchReward": true,
+          "unexecutedNaturalDisguiseAndOtherBanksRetained": true,
+          "separateProcessRestartAndAllOldSkillResearchRetriesExactlyOnce": true,
+          "explicitLocalTenPercentCriticalNotOfficialRecoveredOdds": true,
+          "nativeUiVerified": false,
+          "phoneDataWritten": false,
+          "nativeResourceBridgeExplicitDenyingFixture": true,
+          "officialAppAccessed": false
+        }
+      },
+      "probability": {
+        "criticalPolicy": "independent-local-disguise-tenth-critical-v1",
+        "localQ10000": 1000,
+        "officialHiddenOddsRecovered": false
+      },
+      "nativeUiVerified": false,
+      "pending": [
+        "Native ordinary/critical animation and displayed quantities",
+        "Same-second critical activation/research-reward boundary remains explicitly guarded",
+        "Remaining complete gameplay and final same-IPA regression"
+      ]
+    },
+    "settingsBlankNotice": {
+      "status": "reported-pending-cause-identification",
+      "indiscriminatePopupSuppression": false
+    },
+    "weeklyActivities": {
+      "status": "official-and-master-contracts-reviewed-not-enabled",
+      "skillWeekStartLocal": "2026-12-07T04:00:00",
+      "skillWeekEndLocalInclusive": "2026-12-14T03:59:59",
+      "officialSource": "https://www.pokemonsleep.net/zh/news/343537393639393336363036363931333333/",
+      "overlapAndSleepStartSnapshotRequired": true,
+      "unknownOfficialEncounterOddsInvented": false
     }
   },
   "next": [
-    "Continue217-scenario iPhone ledger:57partial/160pending; full game not accepted.",
-    "Verify natural native Stockpile/SpitUp and unexecuted-bank cold branch on prepared Team3, then restore original Team2. Continue Bad Dreams and other complex skill animations; local hidden odds remain explicit rather than official verified.",
-    "Verify measured audio, daily gift, teams/growth/items and remaining ordinary gameplay. Final regression uses same delivered IPA; preserve maxima/permanent-effects, official-save-copy and editor interfaces."
+    "Mac-only while iPhone disconnected. C49 signed/1154 service/57 iOS/exact paired-copy pending first and second research plus independent cold/retries passed; native camp-return/bottom-right/Plus+ display and obsolete-notice removal still unverified.",
+    "Identify first Settings blank notice and fully integrate versioned weekly events including Skills Week and overlapping New Moon; preserve sleep-start event snapshots and explicit unknown odds.",
+    "Resume native only after user reconnection. Phone remains C47; verify pending-research flow and missing skill animations, natural Stockpile bank/release/cold, audio, daily gift and all221 ledger scenarios (57 partial/164 pending). Final full regression must use same delivered IPA.",
+    "Keep original-save-copy and future numerical/item editing interfaces; complete normal gameplay before later requested maxima/permanent local options."
   ],
   "onlineResources": {
     "platform": "android",

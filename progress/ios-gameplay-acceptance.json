@@ -6,10 +6,10 @@
   "fullGameAccepted": false,
   "installedCandidate": 47,
   "lastNativeVerifiedCandidate": 47,
-  "candidateUnderVerification": 47,
+  "candidateUnderVerification": 49,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 160,
+    "pending": 164,
     "partial": 57
   },
   "acceptanceGates": [
@@ -4698,6 +4698,86 @@
         "ios-bad-dreams-C47-20261205.json"
       ],
       "note": "C47第一份候選包被簽名程式獨立重啟攔截，未安裝到手機；修正從保底／銀行權威表核對結果。保留原失敗資料，修正版原地重啟，兩次未發蓄力和全部世界資料保持，只正常啟動計數／單調時鐘前進；另一全新副本也通過。iPhone實際帶待領銀行的重啟仍待自然命中，不將副本證據移作原版動畫。"
+    },
+    {
+      "id": "D103",
+      "group": "skills",
+      "title": "畫皮普通／大成功與研究後恢復",
+      "operation": "原版營地→謎擬Ｑ自然命中→樹果結果→完成研究→再次命中→未領技能重啟",
+      "expected": "原版自身／隊友數量，大成功僅乘3一次；依研究報酬時間恢復，面板不因預測提前破皮。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C48-exact-signed-natural-normal-critical-and-research-reset-native-ui-pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C48-concurrency-rollback-clock-and-independent-pending-bank-restart",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-disguise-C48-20261205.json"
+      ],
+      "note": "C48已簽名但未安裝；1152服務／56iOS及精確簽名副本驗證通過。10%大成功是本機策略，官方隱藏機率未恢復；同秒研究／發動邊界仍明確守衛，原版動畫待驗。"
+    },
+    {
+      "id": "D104",
+      "group": "custom_research",
+      "title": "登錄後回營地保存待研究，由右下角開始",
+      "operation": "原版手動時間表單→登錄→回營地→先重啟→右下角研究→第二次重複",
+      "expected": "成功登錄不立即開研究；未研究資料與Plus +模擬來源保存，兩次可各自進研究，不重複發獎。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C49-first-second-pending-records-virtual-gpp-mobile-source-unchanged",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C49-exact-signed-four-processes-retries-without-reset-or-inventory-grant",
+        "冷重啟保存": "pass-C49-paired-copy-native-camp-return-and-bottom-right-entry-pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-pending-manual-C49-20261205.json"
+      ],
+      "note": "C49簽名137172000bytes，1154服務／57iOS通過，未安裝手機。保留原生Close、堆疊清理及待研究按鈕，只改完成轉場和登錄時自動開始研究路徑；不冒稱藍牙配對。額外沙布蕾純提示去除，實際免費數量保留；顯示需真機驗。"
+    },
+    {
+      "id": "D105",
+      "group": "profile",
+      "title": "第一次開啟設定不彈空白通知",
+      "operation": "獨立版全進程重啟→第一次開啟原版設定→返回→再次開啟",
+      "expected": "無空白通知，正常通知與真正錯誤仍可顯示，不以整體關閉對話框掩蓋問題。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-pending-manual-C49-20261205.json"
+      ],
+      "note": "使用者已報告，來源尚未由真機呼叫鏈確定。手機已斷開，未粗略抑制全部通知，也未宣稱修復完成。"
+    },
+    {
+      "id": "D106",
+      "group": "local_progression",
+      "title": "每週原版活動排程、重疊效果與洗翠UP",
+      "operation": "活動前後04:00邊界→技能／研究／糖果增強／任務→活動後處理先前睡眠",
+      "expected": "版本化Master排程，研究效果按睡眠開始時間凍結，同效果重疊取最大，技能加級受實際上限限制。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-pending-manual-C49-20261205.json"
+      ],
+      "note": "已核對12月7日技能週及重疊新月原版資料與公告；完整技能、遭遇權重、任務、入口尚未接入，不因查得排程而冒稱活動正常。未知官方UP數值不捏造。"
     }
   ],
   "routeInventory": {
