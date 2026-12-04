@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 21,
+  "fullGameAccepted": false,
+  "ipaBytes": 137097881,
+  "ipaSha256": "2ea4c53f3806679398c967a1d307dbda4653118735b8981b347dfcdd87c5f3a4",
+  "strictAudit": {
+    "signed": true,
+    "zipMatchesSignedTree": true,
+    "arm64Binaries": 73,
+    "resolvedDependencies": 225,
+    "serviceModules": 101,
+    "originalFilesPreserved": 904,
+    "initialMediaFilesVerified": 15
+  },
+  "tests": {
+    "serviceRegressionBeforeFinalSameValueReceiptHardening": 941,
+    "finalRelatedRegression": 37,
+    "ios": 43,
+    "priorFullSuiteFailure": "Test selected first map entry instead of recruited individual; corrected to exact pid and preserved preexisting individual assertion."
+  },
+  "installed": true,
+  "existingWorldAndHelpingPreserved": true,
+  "officialAppOperated": false,
+  "androidOperated": false,
+  "resources": {
+    "githubPacksVerifiedOnPhone": 256,
+    "compressedBytes": 1358029430,
+    "partialPacks": 0,
+    "provider": "GitHub"
+  },
+  "camp": {
+    "originalUiObserved": true,
+    "autoHelpEnergy": 20608,
+    "energyBefore": 644,
+    "energyAfter": 21252
+  },
+  "box": {
+    "originalUiObserved": true,
+    "count": 518,
+    "capacity": 1400,
+    "samplePanel": {
+      "species": "Bulbasaur",
+      "level": 70,
+      "sp": 6598,
+      "energyPercent": 150,
+      "ingredientCounts": [
+        2,
+        5,
+        7
+      ]
+    }
+  },
+  "avatar": {
+    "failurePath": "/api/user/update",
+    "rootCause": "Only the name DTO was implemented; original icon field was rejected.",
+    "fix": "Validate pinned original image identifier and durably commit prf.icon with an idempotent journal receipt.",
+    "nativeOrdinaryAvatarChangeCompleted": true,
+    "requestedCaptainRibbonImage": "p_9007_r",
+    "masterIconId": 29007,
+    "ribbonHours": 2000,
+    "requestedAvatarAppliedViaOwnedStoppedWorldProfileProtocol": true,
+    "nativeUiScrollingLimitation": true,
+    "nativeDisplayAfterColdRestartVerified": true,
+    "otherGameplayPartitionsAndHelpingUnchanged": true,
+    "allAvatarUnlocksApplied": false
+  },
+  "remaining": [
+    "196-scenario iOS gameplay ledger still mostly pending",
+    "Original research, feeding, recruitment and cold-restart chain not yet verified on iPhone",
+    "Dynamic media persistence for new research, complete skill families and all local normal-gameplay branches remain pending",
+    "Legal maxima, permanent local pass/camp effects, all recipes, shiny camp Snorlax and accessory-free maximum-level nightcap Pikachu are later-phase requests"
+  ]
+}

@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/2026-12-04-ios-phone-startup.md",
+    "progressDocument": "progress/ios-camp-avatar-C21-20261204.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -549,34 +549,23 @@
     },
     "phoneOperationsRequireFreshCoordination": true,
     "installedOriginalUiCandidate": {
-      "schemaVersion": 1,
-      "scope": "mac-static-independent-original-ui-audit",
-      "bundleIdentifier": "io.pokesleepsgp.psl",
+      "candidate": 21,
+      "ipaBytes": 137097881,
+      "ipaSha256": "2ea4c53f3806679398c967a1d307dbda4653118735b8981b347dfcdd87c5f3a4",
       "signedAndStrictlyVerified": true,
       "machOBinaries": 73,
       "resolvedDependencies": 225,
-      "allNativeBinariesArm64AndClear": true,
-      "zipMatchesSignedTree": true,
+      "serviceModulesVerified": 101,
+      "originalFilesCheckedBeforeSigning": 904,
       "independentKeychainEntitlements": true,
       "sharedOfficialCapabilities": false,
-      "originalLicenseFilesIncluded": false,
-      "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 122047323,
-      "ipaSha256": "cb7035244f73807b51c623cd068b147bfc4e75de4cf414f5504d46460811797f",
-      "originalUiExecutionVerified": false,
-      "playableGameVerified": false,
-      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
-      "fullWorldIntegration": true,
-      "serviceModulesVerified": 99,
-      "commonDataFilesVerified": 8,
-      "synchronousPreMainGatePrepared": true,
-      "nativeUnkeyedCachePrepared": true,
-      "approvedAppIconApplied": true
+      "originalUiExecutionVerified": true,
+      "playableGameVerified": false
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 15,
-      "ipaBytes": 136644078,
-      "ipaSha256": "3ac713d7cd701933a100c8d678dd5ae7dfc31c989edc6b834a45a3127f0ebee3",
+      "candidate": 21,
+      "ipaBytes": 137097881,
+      "ipaSha256": "2ea4c53f3806679398c967a1d307dbda4653118735b8981b347dfcdd87c5f3a4",
       "signedAndStrictlyVerified": true,
       "machOBinaries": 73,
       "resolvedDependencies": 225,
@@ -588,8 +577,8 @@
       "playableGameVerified": false
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 15,
-    "installedCandidate": 15,
+    "latestSignedCandidate": 21,
+    "installedCandidate": 21,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -964,7 +953,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 15,
+      "candidate": 21,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 518,
@@ -972,30 +961,58 @@
       "priorDatabaseNullReferenceResolved": true,
       "firstDownloadPromptMb": 1177.6,
       "remainingDownloadAfterUpdateMb": 1123.8,
-      "firstDownloadCompleted": false,
-      "campReached": false,
+      "firstDownloadCompleted": true,
+      "campReached": true,
       "ownWorldAndHelpPreserved": true,
       "nativeCacheMigrationTablesPreserved": 11,
       "officialAppOperated": false,
       "androidOperated": false,
-      "sharedBackendTestsPreviouslyPassed": 937,
-      "iosUnitTestsPassed": 39
+      "sharedBackendTestsPreviouslyPassed": 941,
+      "iosUnitTestsPassed": 43,
+      "boxReached": true,
+      "boxCount": 518,
+      "requestedCaptainRibbonAvatarShownAfterColdRestart": true,
+      "nativeOrdinaryAvatarSubmissionCompleted": true,
+      "finalRelatedTestsPassed": 37,
+      "fullGameAccepted": false,
+      "requestedAvatarApplicationScope": "Pinned original captain 2000-hour ribbon, saved via profile protocol on stopped owned-world copy; original UI display confirmed after cold restart. Native picker scrolling remains a tool limitation.",
+      "remainingScope": "196-scenario detailed iOS ledger; most ordinary gameplay branches still pending"
     },
     "staticDownloadOptimization": {
-      "signedCandidate": 15,
+      "signedCandidate": 21,
       "smallPacksDownloadedOnce": true,
       "packAndMemberSha256Checked": true,
       "legacyRangeCacheReused": true,
       "interruptedTransferResumable": true,
       "macRealGithubTwoBlobsOneNetworkRequest": true,
       "macNewProcessNetworkRequests": 0,
-      "phoneFullDownloadVerified": false
+      "phoneFullDownloadVerified": true,
+      "phoneVerifiedPacks": 256,
+      "phoneCompressedBytes": 1358029430,
+      "fastVerifiedCachedMemberReads": true
+    },
+    "inheritedMedia": {
+      "privateMediaBundled": true,
+      "requiredInitialReferences": 14,
+      "verifiedFiles": 15,
+      "publiclyUploaded": false,
+      "originalUiInheritedDownloadCompleted": true,
+      "dynamicNewResearchMediaStillPending": true
+    },
+    "detailedAcceptance": {
+      "document": "progress/ios-gameplay-acceptance.md",
+      "scenarios": 196,
+      "apkReferenceTopics": 114,
+      "additionalBranches": 82,
+      "partial": 5,
+      "pending": 191,
+      "fullGameAccepted": false
     }
   },
   "next": [
-    "Complete iPhone original resource download",
-    "Verify original camp/help/team/skills/cooking/research/capture and cold restart",
-    "Resolve remaining shared gameplay and official-save-copy import"
+    "Continue the 196-scenario iPhone original-UI gameplay ledger, fixing every observed failure with accounting and restart checks",
+    "Verify iPhone team/help/skills/cooking/research/feeding/recruitment, dynamic media and durable cold-restart recovery",
+    "After normal gameplay acceptance apply requested safe legal maxima, local pass/camp effects, shiny camp Snorlax and maximum-level nightcap Pikachu; editor UI later"
   ],
   "onlineResources": {
     "platform": "android",
