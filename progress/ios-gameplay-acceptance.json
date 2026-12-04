@@ -4,12 +4,12 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 40,
-  "lastNativeVerifiedCandidate": 40,
-  "candidateUnderVerification": 40,
+  "installedCandidate": 42,
+  "lastNativeVerifiedCandidate": 42,
+  "candidateUnderVerification": 42,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 161,
+    "pending": 162,
     "partial": 50
   },
   "acceptanceGates": [
@@ -4559,6 +4559,26 @@
         "ios-compound-clock-C40-20261205.json"
       ],
       "note": "C39補上原版6級用量、最多兩名精確Int64目標及指定同伴加成。1038服務/56iOS通過，簽名包私有副本以自然本地抽選得到技能並完成HTTP/獨立重啟/重試。真機僅驗安裝、營地、拉帝亞斯幫忙與完整存檔保存；未自然發動此技能，不提升原版介面驗收狀態。目標抽選是明列本地策略，非已還原官方伺服器機率。 C40修正活力恢復後的未到期技能時間同步，保留最初draw_time/目標/數量；舊資料僅在除時間外的wire完全相同時修復，先恢復舊收據。1044服務/56iOS及簽名包枕頭HTTP跨速度檔位、重啟、自然技能結算通過；原版複合技能仍待驗。"
+    },
+    {
+      "id": "D097",
+      "group": "skills",
+      "title": "同屬性樹果遽增及拉帝歐斯牽絆加成",
+      "operation": "營地→自然待發動的對應隊員→原版技能動畫→樹果拾取→完整重啟",
+      "expected": "按原版六級與一至五種同屬性種類計算；重複個體不疊種類；牽絆額外樹果只加給施術者一次。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pass-C42-backend-and-exact-signed-runtime-native-activation-pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C42-native-wire-http-and-separate-process-restart-native-UI-pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-typed-berry-C42-20261205.json"
+      ],
+      "note": "C42支援原版effect19/30。1057服務/56iOS與簽名包原版wire HTTP/獨立重啟通過；基本bery與add_berry_num分開，結算合併一次。舊版新增隊伍依賴時保留未到期序號/時間/物品/命中結果，只在完整保存隊伍可供證明時補資料；無來源歷史不補發。C41已驗營地連續拾取與全存檔冷重啟，不能推定拉帝歐斯技能動畫已驗。"
     }
   ],
   "routeInventory": {

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "candidate": 42,
+  "fullGameAccepted": false,
+  "skillAdapters": {
+    "effects": [
+      19,
+      30
+    ],
+    "nativeSkills": [
+      21,
+      37
+    ],
+    "levels": 6,
+    "typedQuantityRows": 60,
+    "uniqueCounts": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "sameNativeSpeciesDuplicatesDoNotIncreaseCount": true,
+    "frozenIdentitySpeciesBerryAndSourceLevel": true,
+    "dracoBaseBerryListExcludesSeparateBondQuantity": true,
+    "nativeAnimationAddsBondOnceToCaster": true,
+    "settlementCombinesBaseAndBondExactlyOnce": true,
+    "immediateStrengthGrant": false
+  },
+  "upgrade": {
+    "onlyUnearnedUnsupportedTypedForecastsEnriched": true,
+    "rememberedCompleteCohortRequired": true,
+    "savedHelperModelsUsedInsteadOfTodaysWorld": true,
+    "sequenceTimeItemsRawHitsAndCarryPreserved": true,
+    "earnedOrMissingSourceHistoryNotFabricated": true,
+    "committedReceiptsRecoveredFirst": true,
+    "observation": "C41 first enabling team-dependent adapter regenerated unearned forecasts; C42 preserves them when complete saved cohort is available. No earned stock or save was restored."
+  },
+  "tests": {
+    "focused": 43,
+    "sharedService": 1057,
+    "sharedServiceSeconds": 114.765,
+    "ios": 56,
+    "iosSeconds": 8.568,
+    "assertionFailures": 0,
+    "existingResourceWarnings": true
+  },
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137146249,
+    "ipaSha256": "b62224b22c0f04dfae57c79132109f75fd4dfbad56fe3962c00d35a8a6cfbe32",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 114,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "packagedRuntime": {
+    "first": {
+      "candidate": 42,
+      "phase": "first",
+      "exactSignedRuntimeStart": true,
+      "nativeWireHttpDracoMeteor": true,
+      "legacyUnsupportedFutureSequencesTimesItemsAndHitsUnchanged": true,
+      "baseBerriesAndSeparateBondMetadataVerified": true,
+      "combinedSourceLevelBerrySettlementVerified": true,
+      "naturalLocalSkillDrawsOnly": true,
+      "onlyPrivateCopyTimeAdvanced": true,
+      "all520PanelsAnd21HistoriesAndOtherGameplayPartitionsPreserved": true,
+      "separateProcessRestartAndRetryExactlyOnce": false,
+      "sourcePairedBackupUnchanged": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    },
+    "restart": {
+      "candidate": 42,
+      "phase": "restart",
+      "exactSignedRuntimeStart": true,
+      "nativeWireHttpDracoMeteor": true,
+      "legacyUnsupportedFutureSequencesTimesItemsAndHitsUnchanged": true,
+      "baseBerriesAndSeparateBondMetadataVerified": true,
+      "combinedSourceLevelBerrySettlementVerified": true,
+      "naturalLocalSkillDrawsOnly": true,
+      "onlyPrivateCopyTimeAdvanced": true,
+      "all520PanelsAnd21HistoriesAndOtherGameplayPartitionsPreserved": true,
+      "separateProcessRestartAndRetryExactlyOnce": true,
+      "sourcePairedBackupUnchanged": true,
+      "nativeUiVerified": false,
+      "phoneDataWritten": false,
+      "nativeResourceBridgeExplicitDenyingFixture": true,
+      "officialAppAccessed": false
+    }
+  },
+  "nativeUpdate": {
+    "candidate": 42,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeColdRestart": {
+    "candidate": 42,
+    "ownBundleOnly": true,
+    "originalCampObserved": true,
+    "nativeOriginalCampObserved": true,
+    "trueFullProcessColdRestart": true,
+    "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+    "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+    "noNewHttp400Or503": true,
+    "newDracoNativeActivationObserved": false,
+    "actualNativePowerPillowClockCompoundScenarioObserved": false,
+    "originalAppAccessed": false
+  },
+  "previousC41NativeColdRestart": {
+    "candidate": 41,
+    "ownBundleOnly": true,
+    "originalCampObserved": true,
+    "nativeOriginalCampObserved": true,
+    "trueFullProcessColdRestart": true,
+    "all520CompletePanelsAnd21HistoriesAndInventoriesTeamsRecipesReceiptsAndIdentityPreserved": true,
+    "onlyNativeLoginTimestampAndItsExactUdJournalChanged": true,
+    "noNewHttp400Or503": true,
+    "newDracoNativeActivationObserved": false,
+    "actualNativePowerPillowClockCompoundScenarioObserved": false,
+    "originalAppAccessed": false
+  },
+  "pending": [
+    "Native typed Berry Burst and Draco Meteor activation and original animation",
+    "Native Healing Wave activation and power-recovery compound UI scenario",
+    "Other unsupported compound skills and remaining full gameplay ledger",
+    "Final regression on the same delivered IPA"
+  ]
+}
