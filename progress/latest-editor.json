@@ -68,16 +68,15 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C106r2-Mew-execution-skill-and-legacy-clock-fix",
+  "sourceWorkStage": "C107r1-EX-help-Mac-qualified-not-installed",
   "latestMacRegression": {
-    "backend": 1586,
-    "backendSeconds": 178.865,
+    "sourceBackend": 1600,
+    "sourceBackendSeconds": 179.178,
     "ios": 241,
-    "iosSeconds": 72.834,
-    "focusedExRules": 7,
-    "focusedOriginalIosExContract": 5,
-    "exFieldBerryAndWeeklyEffectCombinations": 108,
-    "originalExScalingCases": 91
+    "iosSeconds": 71.515,
+    "exactSignedPackagedFocused": 70,
+    "exactSignedPackagedFocusedSeconds": 5.148,
+    "newExHelping": 7
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -127,5 +126,94 @@
     "remoteResourcesDenied": true,
     "qaRestoredToPhone": false
   },
-  "revision": 2
+  "revision": 2,
+  "installedCandidate": "C106r2",
+  "preparedCandidate": "C107r1",
+  "c107ExHelping": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "installedCandidate": "C106r2",
+    "preparedCandidate": "C107r1",
+    "newCandidateInstalled": false,
+    "fullGameAccepted": false,
+    "tests": {
+      "sourceBackend": 1600,
+      "sourceBackendSeconds": 179.178,
+      "ios": 241,
+      "iosSeconds": 71.515,
+      "exactSignedPackagedFocused": 70,
+      "exactSignedPackagedFocusedSeconds": 5.148,
+      "newExHelping": 7
+    },
+    "signedPackage": {
+      "candidate": "C107r1",
+      "bytes": 137400374,
+      "sha256": "97d195d08918ad7c0caec6d92deb819ee5119aa58e15956f88f541571f65316f",
+      "engineModules": 158,
+      "strictAuditPassed": true,
+      "installed": false
+    },
+    "helping": {
+      "frozenCurrentFieldAndIndividualEffects": true,
+      "nativeMewExecutionSkillOwnerReused": true,
+      "mainSubAndMismatchedFrequency": true,
+      "cyanFlatCarryAdditionBeforeFiniteCamp": true,
+      "exAndEventSkillLevelAndProbabilityComposition": true,
+      "skillCapsAppliedOnce": true,
+      "bonusSkillRecipientsUseOwnFrozenContexts": true,
+      "nativeIngredientAmountsPlusOneOrPlusTwoNotPlusThree": true,
+      "ingredientSpecialtyAndAllUseExplicitCommunityHalfBranch": true,
+      "independentDeterministicIngredientDrawDoesNotRerollOtherRandomChoices": true,
+      "immutableEarnedItemsAndSkillEventsKept": true,
+      "rawPanelsNotEdited": true,
+      "worldClockSchema4FrozenAndCrashAfterHelpCommitRetriesOnce": true,
+      "legacyWorldClockSchemas1To3AndMewRepairRetained": true,
+      "unknownOrChangedOwnersRejected": true,
+      "exTravelBerrySettlementCookingResearchAndMissionsStillGuarded": true
+    },
+    "nativeEvidence": {
+      "originalTeamRestoredAndRetainedAfterFullRestart": true,
+      "allEightTeamRowsRestored": true,
+      "all515CorePanelsInventoryWalletHistoryAndEditorPreserved": true,
+      "normalMewHelpMatured": true,
+      "mewSkillActivationAndPickupStillPending": true,
+      "noNewRecordedLocalOperationFailure": true
+    },
+    "ordinarySignedParity": {
+      "candidate": "C107r1",
+      "installed": false,
+      "exactSignedRuntime": true,
+      "candidateAndQualifiedC106OrdinaryWorldAndHelpAllTablesIdentical": true,
+      "firstAndIndependentColdPassed": true,
+      "actualOwnedMewTeamRequestOnly": true,
+      "sourceStoppedCopyUnchanged": true,
+      "remoteResourcesDenied": true,
+      "qaRestoredToPhone": false,
+      "fullExGameplayAccepted": false,
+      "fullGameAccepted": false
+    },
+    "packageBoundary": {
+      "qualifiedPredecessor": "C106r2",
+      "changedModules": 7,
+      "addedModules": 2,
+      "sourceOnlyRibbonResolverExcluded": true,
+      "otherUnqualifiedSourceChangesNotCopied": true
+    },
+    "remaining": [
+      "EX入場、樹果投餵、料理、研究及每週任務／結算尚未完成，未宣稱完整EX可玩。",
+      "未觀測到夢幻技能實際發動；幫忙拾取仍受鏡像營地滑動無回應限制。",
+      "50/50額外食材分支及EX／活動機率乘積為明示本機模型，不能稱為取得官方隱藏RNG。",
+      "完整遊玩246情境尚未驗收；正式交付前必須關閉內部畫面定位旗標。"
+    ],
+    "acceptanceCases": {
+      "total": 246,
+      "pending": 133,
+      "partial": 113
+    },
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "privacy": {
+      "officialAppTouched": false,
+      "assetsSourceSavesCredentialsIdentitiesAndBinariesPublished": false
+    }
+  }
 }
