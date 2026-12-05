@@ -1,31 +1,41 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C97r1",
+  "candidate": "C98r1",
   "installed": true,
   "fullGameAccepted": false,
-  "tests": {
-    "ios": 220,
-    "nativeEditor": 31,
-    "retainedQualifiedBackend": 1557,
-    "backendChanged": false
+  "iosTests": 221,
+  "nativeEditorTests": 31,
+  "viewportFocusedTests": 11,
+  "backendChanged": false,
+  "backendQualifiedRetained": 1557,
+  "exactSignedFirstAndColdPassed": true,
+  "latestPhoneEvidence": {
+    "candidate": "C98r1",
+    "originalPartnerCount": 514,
+    "freshStoppedPairedBackup": true,
+    "inventoryUnchanged": true,
+    "localDiamondDebit": 0,
+    "noAdditionalPurchaseReceipts": true,
+    "originalPanelsTeamHistoryMedalsProfilePreserved": true,
+    "nativeColdBoxAndOriginalDetailCorrect": true,
+    "nativeDetailLowerNatureAndMintMarkVerified": true,
+    "nativeSubskillAndFoodColdRetained": true,
+    "internalExactCurrentPartnerViewportWorked": true,
+    "fullGameAccepted": false,
+    "officialAppTouched": false,
+    "readonlyNavigationDidNotCharge": true,
+    "editorChoicesReceiptsAndNatureMarkersUnchanged": true
   },
-  "nativeVerified": [
-    "original-shop-detail-confirm-cancel-and-repeat-purchase",
-    "detail-food-immediate-refresh",
-    "subskill-original-effect-result-and-first-level-reentry",
-    "repeat-mint-and-effective-selected-nature"
-  ],
-  "pending": [
-    "lower-detail-mint-marker-visual-and-cold-reopen",
-    "full-normal-gameplay-and-all-branches",
-    "unverified-original-hidden-probabilities"
-  ],
-  "checklist": {
-    "total": 246,
-    "pending": 151,
-    "partial": 95
+  "signedPackage": {
+    "bytes": 137389245,
+    "sha256": "36941428439e337c7abe59fb43abf87a65de61983cd574936b24f0832fc27d96"
   },
-  "internalViewportToolEnabledInDeliverable": false,
-  "publication": "sanitized-progress-only"
+  "internalViewportToolEnabledInCurrentTestBuild": true,
+  "mustDisableBeforeDelivery": true,
+  "remaining": [
+    "完整246案例統一回歸尚未完成",
+    "部分原版隱藏機率及活動倍率仍未確定",
+    "全解鎖通用繼承碼待完整驗收後製作"
+  ]
 }
