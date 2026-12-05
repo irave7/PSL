@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C100r1",
+  "candidate": "C101r1",
   "installed": true,
   "fullGameAccepted": false,
   "iosTests": 229,
   "nativeEditorTests": 37,
-  "backendChanged": false,
+  "backendChanged": true,
   "backendQualifiedRetained": 1557,
   "exactSignedFirstAndColdPassed": true,
   "latestPhoneEvidence": {
@@ -32,15 +32,16 @@
     "nativeColdOriginalMainSkillAndCorePanelRetained": true
   },
   "signedPackage": {
-    "bytes": 137389641,
-    "sha256": "ea17db70dbdbc0dc4923e31fbfedd7f91e94b8b09920caa1bd9445764d226d75"
+    "bytes": 137390502,
+    "sha256": "5f277750e9d142a46eeaa1e64f771acd3b623ed6039a2b43e43b57850df65e2f"
   },
   "internalViewportToolEnabledInCurrentTestBuild": true,
   "mustDisableBeforeDelivery": true,
   "acceptanceCases": {
     "total": 246,
-    "pending": 147,
-    "partial": 99
+    "pending": 137,
+    "partial": 108,
+    "failed-native-awaiting-fix": 1
   },
   "remaining": [
     "幻獸薄荷實際套用及所有邊界的統一回歸尚未完整驗收",
@@ -70,5 +71,8 @@
     "natureMarkerTableUnchanged": true,
     "fullGameAccepted": false,
     "officialAppTouched": false
-  }
+  },
+  "editorHostNativeQualifiedAt": "C100r1",
+  "backendTests": 1566,
+  "latestGameplayReport": "progress/latest-gameplay.json"
 }
