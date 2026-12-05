@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 56,
+  "installedCandidate": 59,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 56,
+  "candidateUnderVerification": 59,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 166,
-    "partial": 62
+    "pending": 165,
+    "partial": 63
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4902,22 +4902,22 @@
     {
       "id": "D113",
       "group": "local_progression",
-      "title": "合法滿額資源與最大基礎鍋子",
+      "title": "指定資源數量與最大基礎鍋子",
       "operation": "單次套用→原版一般/點數商店購買→使用→重啟",
-      "expected": "夢碎/鑽石/點數/各家族糖果不溢位，鍋子87；不常駐露營券，消耗不因重啟補回。",
-      "iosStatus": "pending",
+      "expected": "夢碎499999999、鑽石49999、點數25000、各家族糖果4999、鍋子87；單次套用，消耗不因重啟補回。",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "數值與存檔正確": "partial-C59-own-world-resource-preset-and-signed-copy-purchase-use",
         "取消與條件不足": "pending",
         "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "冷重啟保存": "pass-C59-own-app-resource-preset-cold-persistence",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-manual-selection-background-C56-20261205.json"
+        "ios-resource-preset-C59-20261205.json"
       ],
-      "note": "原版上限已核對，單次補滿6項Mac測試通過；尚未接入或套用手機，滿額獎勵與商店使用邊界待驗。"
+      "note": "C59真機單次資源設定與配對存檔保留已核對；Mac簽名包購買/使用/獨立重啟通過。原版商店新餘額顯示與全部道具真機使用仍待。鑽石9999及點數50000上限判讀已撤回。"
     }
   ],
   "routeInventory": {

@@ -2,6 +2,8 @@
 
 PSLocal standalone project progress. Full gameplay has not been accepted.
 
+- [C59 requested resources, 49,999 diamonds and native cold storage proof](progress/ios-resource-preset-C59-20261205.md)
+- [Resource-limit interpretation correction](progress/ios-resource-limits-correction-C59-20261205.md)
 - [C56 selector revision, background diagnosis and resource ceilings (native revision pending)](progress/ios-manual-selection-background-C56-20261205.md)
 - [Current platform status](progress/latest.json)
 - [iOS detailed gameplay ledger](progress/ios-gameplay-acceptance.md)

@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 59,
+  "installed": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137197714,
+    "ipaSha256": "ee619096fc480295a27bd466d2eae6a5269860dd276bd69198a75c38c028ac2a",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 130,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1219,
+      "seconds": 121.517
+    },
+    "ios": {
+      "passed": 60,
+      "seconds": 11.241
+    },
+    "resourceBoundaries": 15,
+    "resourcePreset": 6,
+    "originalArm64LimitHarness": 1
+  },
+  "sourcePins": {
+    "count": 320,
+    "unchangedAfterTestsAndBuild": true
+  },
+  "targets": {
+    "dreamShards": 499999999,
+    "totalDiamonds": 49999,
+    "configuredSleepPoints": 25000,
+    "familyCandy": 4999,
+    "familyCount": 109,
+    "basePotCapacity": 87,
+    "potExpansionLevel": 25
+  },
+  "limitCorrection": {
+    "previousCombinedDiamond9999CeilingRetracted": true,
+    "previousSleepPoint50000GameplayCeilingRetracted": true,
+    "verifiedOriginalNativeChecks": {
+      "dreamShards": 999999999,
+      "freeDiamondField": 2147483647,
+      "paidDiamondField": 50000,
+      "familyCandy": 9999
+    },
+    "combinedDiamondGetterUsesInt64": true,
+    "sleepPointGameplayCeilingVerified": false,
+    "sleepPointTargetIsConfiguredNumber": true
+  },
+  "policy": {
+    "oneTimeDurableReceipt": true,
+    "paidComponentPreserved": true,
+    "noRestartRefill": true,
+    "noPermanentGoodCampTicket": true,
+    "originalFiniteTicketExpiryPreserved": true,
+    "noNewRouteOrCheatUi": true,
+    "legacyExistingExcessNotErasedByRewardOwners": true
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 59,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "totalDiamondTarget": 49999,
+      "paidComponentPreserved": true,
+      "all109CandyFamiliesTarget4999": true,
+      "dreamShardTarget499999999": true,
+      "sleepPointConfiguredTarget25000": true,
+      "basePot87": true,
+      "originalDiamondPackPurchaseExact600": true,
+      "pointShopPurchaseAndCandyUse": true,
+      "purchasedClusterUse": true,
+      "all520PanelsAnd21HistoriesPreserved": true,
+      "pairedSourceUnchanged": true,
+      "independentColdRestart": false,
+      "noRefillAfterSpendingOrEarnedExcess": false,
+      "coldOldRetryExactlyOnce": false,
+      "nativeUiVerified": false
+    },
+    "cold": {
+      "candidate": 59,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "totalDiamondTarget": 49999,
+      "paidComponentPreserved": true,
+      "all109CandyFamiliesTarget4999": true,
+      "dreamShardTarget499999999": true,
+      "sleepPointConfiguredTarget25000": true,
+      "basePot87": true,
+      "originalDiamondPackPurchaseExact600": true,
+      "pointShopPurchaseAndCandyUse": true,
+      "purchasedClusterUse": true,
+      "all520PanelsAnd21HistoriesPreserved": true,
+      "pairedSourceUnchanged": true,
+      "independentColdRestart": true,
+      "noRefillAfterSpendingOrEarnedExcess": true,
+      "coldOldRetryExactlyOnce": true,
+      "nativeUiVerified": false
+    }
+  },
+  "ownUpdate": {
+    "candidate": 59,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeStorage": {
+    "first": {
+      "candidate": 59,
+      "phase": "first",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "requestedTotalDiamonds49999": true,
+      "paidComponentPreserved": true,
+      "all109FamilyCandy4999": true,
+      "requestedShards499999999": true,
+      "configuredSleepPoints25000": true,
+      "baseCookingCapacity87": true,
+      "all520CompletePanelsAnd21HistoriesPreserved": true,
+      "teamsRecipesOtherInventoryAndReceiptsPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNewHttp400Or503": true,
+      "oneTimePresetApplied": true,
+      "independentFullProcessRestart": false,
+      "noPresetRepeat": false,
+      "nativeWalletUiVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 59,
+      "phase": "cold",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "requestedTotalDiamonds49999": true,
+      "paidComponentPreserved": true,
+      "all109FamilyCandy4999": true,
+      "requestedShards499999999": true,
+      "configuredSleepPoints25000": true,
+      "baseCookingCapacity87": true,
+      "all520CompletePanelsAnd21HistoriesPreserved": true,
+      "teamsRecipesOtherInventoryAndReceiptsPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNewHttp400Or503": true,
+      "oneTimePresetApplied": false,
+      "independentFullProcessRestart": true,
+      "noPresetRepeat": true,
+      "nativeWalletUiVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "helpingProjectionProof": {
+    "first": {
+      "candidate": 59,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "pairedPreUpdateCopy": true,
+      "referenceTimeFromActualPhoneBoot": true,
+      "everyHelpingTableExactlyMatchesNormalElapsedTimeProjection": true,
+      "oldEventsPreservedWithNormalMaturationAndNextForecast": true,
+      "phoneClockOrDrawsEdited": false,
+      "nativeUiVerified": false
+    },
+    "cold": {
+      "candidate": 59,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "pairedPreUpdateCopy": true,
+      "referenceTimeFromActualPhoneBoot": true,
+      "everyHelpingTableExactlyMatchesNormalElapsedTimeProjection": true,
+      "oldEventsPreservedWithNormalMaturationAndNextForecast": true,
+      "phoneClockOrDrawsEdited": false,
+      "nativeUiVerified": false
+    }
+  },
+  "auditNotes": [
+    "Initial overstrict helper-table identity check rejected one normal elapsed-time helping maturation; failed evidence retained.",
+    "A startup-only reference did not advance helping by design; a separate exact signed-engine normal time projection matched every actual helper table.",
+    "No phone clock, draws, panels or prior save restored to resolve the audit."
+  ],
+  "pending": [
+    "Native wallet display at49999 and new-balance purchase/use UI; Mac HTTP proof is separate.",
+    "C56 native selector appearance and all3 type/date-control actions.",
+    "Long-background network error root cause and actual fix.",
+    "Pending manual research camp/right-bottom first/second native flow; first Settings blank notice; weekly effects; full normal gameplay ledger."
+  ],
+  "originalAppAccessed": false,
+  "saveOrOriginalBinariesPublished": false
+}
