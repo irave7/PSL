@@ -1,35 +1,31 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C94r1",
+  "candidate": "C97r1",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
-    "backend": 1557,
-    "ios": 206,
-    "shopFocused": 56,
-    "originalShopContract": 3,
-    "nativeEditorControls": 29
+    "ios": 220,
+    "nativeEditor": 31,
+    "retainedQualifiedBackend": 1557,
+    "backendChanged": false
   },
-  "editorShop": {
-    "enabled": true,
-    "localPriceEach": 100,
-    "quantityEach": 1,
-    "purchaseQuota": null,
-    "originalUiAndSprites": true,
-    "backendAndNativeCatalogueMatch": true,
-    "nativeProductObjectsAndNamesBound": 2,
-    "nativeNewProductVisualAndPurchasePending": true,
-    "signedPurchaseUseAndColdPassed": true,
-    "noColdStockRefill": true
-  },
-  "nativeOriginalPackCancelAndColdShopPassed": true,
-  "originalCorePartnersPreserved": 514,
+  "nativeVerified": [
+    "original-shop-detail-confirm-cancel-and-repeat-purchase",
+    "detail-food-immediate-refresh",
+    "subskill-original-effect-result-and-first-level-reentry",
+    "repeat-mint-and-effective-selected-nature"
+  ],
+  "pending": [
+    "lower-detail-mint-marker-visual-and-cold-reopen",
+    "full-normal-gameplay-and-all-branches",
+    "unverified-original-hidden-probabilities"
+  ],
   "checklist": {
-    "scenarios": 246,
-    "partial": 95,
-    "pending": 151
+    "total": 246,
+    "pending": 151,
+    "partial": 95
   },
-  "universalTransferCode": "deferred-until-full-acceptance",
+  "internalViewportToolEnabledInDeliverable": false,
   "publication": "sanitized-progress-only"
 }
