@@ -5066,9 +5066,24 @@
       "localCreditInsteadOfApplePayment": true,
       "nativeUiIntegrated": false,
       "status": "diagnosis-in-progress"
+    },
+    "localDiamondsC78": {
+      "document": "progress/ios-local-diamonds-C78-20261205.json",
+      "sourceStage": "Mac-only; not built or installed",
+      "backendPassed": 1420,
+      "iosPassed": 119,
+      "creditFocusedPassed": 8,
+      "nativeFocusedPassed": 4,
+      "localCreditOwnerImplemented": true,
+      "originalNativeProductOs": 1,
+      "sixPackageSourceHttpAndColdVerified": true,
+      "phoneNativeMasterReadOnlyVerified": true,
+      "phoneGameStoppedOrModified": false,
+      "originalUiPurchaseBridgeIntegrated": false,
+      "defaultHostEnabled": false
     }
   },
-  "next": "Finish original native editor item labels, partner/attribute picker and mint mark; restore original diamond product list and local package credit, retaining Restore; review NID Mac WIP and then same-IPA full normal gameplay regression. Installed and latest signed remain C75.",
+  "next": "Implement original native diamond product cells, confirmation/result and local purchase/UD-sync bridge, preserving Restore; complete original seed/mint selectors and labels. Do not treat backend-only features as UI completion. Review NID WIP, then same-IPA full gameplay regression and save-copy interface.",
   "onlineResources": {
     "platform": "android",
     "resourceRelease": "android-resources-3.10.0-c44-v1",

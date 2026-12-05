@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "sourceStage": "C78-Mac-only",
+  "installedCandidate": 75,
+  "latestSignedCandidate": 75,
+  "newIpaBuilt": false,
+  "newIpaInstalled": false,
+  "fullGameAccepted": false,
+  "tests": {
+    "backend": {
+      "passed": 1420,
+      "seconds": 149.792
+    },
+    "ios": {
+      "passed": 119,
+      "seconds": 41.366
+    },
+    "creditFocused": {
+      "passed": 8,
+      "seconds": 1.014
+    },
+    "nativeFocused": {
+      "passed": 4,
+      "seconds": 1.355
+    }
+  },
+  "localDiamondCredit": {
+    "implemented": true,
+    "explicitOptIn": true,
+    "defaultHostEnabled": false,
+    "originalNativeDefaultProductOs": 1,
+    "allSixCurrentProductsSupported": true,
+    "paidAndFreeSplitPreserved": true,
+    "explicitIntentRetriesExactlyOnce": true,
+    "coldReplayReturnsCurrentWallet": true,
+    "nativeStorageCeilingsPreventOverflow": true,
+    "existingExcessNotErased": true,
+    "refundWalletComponentsSupported": true,
+    "atomicWalletJournalReceipt": true,
+    "sourceRuntimeFirst": {
+      "phase": "first",
+      "currentSourceRuntime": true,
+      "signedC75DataFixture": true,
+      "exactSignedRuntime": false,
+      "originalUiVerified": false,
+      "partners": 513,
+      "allSixOriginalIosDiamondPackagesCredited": true,
+      "paidAdded": 9350,
+      "freeAdded": 3190,
+      "shopPurchaseAndActualSeedMintUse": true,
+      "nativeCatalogueOverlayPresent": true,
+      "coldVerified": false,
+      "oldTransactionsReplayOnce": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "remoteFetchForbidden": true
+    },
+    "sourceRuntimeCold": {
+      "phase": "cold",
+      "currentSourceRuntime": true,
+      "signedC75DataFixture": true,
+      "exactSignedRuntime": false,
+      "originalUiVerified": false,
+      "partners": 513,
+      "allSixOriginalIosDiamondPackagesCredited": true,
+      "paidAdded": 9350,
+      "freeAdded": 3190,
+      "shopPurchaseAndActualSeedMintUse": true,
+      "nativeCatalogueOverlayPresent": true,
+      "coldVerified": true,
+      "oldTransactionsReplayOnce": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "remoteFetchForbidden": true
+    },
+    "realAppleBilling": false,
+    "appleReceiptFabricated": false,
+    "nativeProductButtonsWired": false,
+    "nativeConfirmationAndResultUiIntegrated": false,
+    "restorePurchasesEntryRetainedInPlan": true
+  },
+  "phoneReadOnly": {
+    "independentOwnedAppOnly": true,
+    "nativeMasterMatchesReviewedBase": true,
+    "originalIosProductCount": 6,
+    "appStopped": false,
+    "gameplaySaveWritten": false,
+    "originalAppAccessed": false,
+    "historicalShopNullReferenceRecordsPresent": true,
+    "latestReportedFailureNewlyReproduced": false
+  },
+  "next": [
+    "Implement original native product cells and local purchase button/confirmation/UD-sync bridge",
+    "Preserve Restore Purchases and qualify original native wallet refresh",
+    "Finish inspiration-seed/nature-mint original native picker, labels and cosmetic nature mark",
+    "Review NID work in progress before packaging; same-IPA all-gameplay regression"
+  ],
+  "publication": {
+    "sanitizedProgressOnly": true,
+    "privateSavesAssetsMediaBinariesAndDisassemblyIncluded": false
+  }
+}
