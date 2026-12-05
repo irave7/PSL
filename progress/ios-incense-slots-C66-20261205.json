@@ -134,5 +134,12 @@
     "Incense equip/unset and atomic sleep consumption with every effect owner.",
     "C63 Box energy fix native UI, remaining ordinary gameplay, weekly events and full same-IPA regression.",
     "Original-save-copy import and later original-style editor."
-  ]
+  ],
+  "inventoryInterpretationSupersededBy": {
+    "candidate": 67,
+    "document": "ios-incense-C67-20261205.json",
+    "previousEquippedInputWasFixtureOnly": true,
+    "correctedCountsRemainInInventoryUntilResearch": true,
+    "travelReturnDoesNotAddAnotherCopy": true
+  }
 }

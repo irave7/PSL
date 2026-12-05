@@ -6,11 +6,11 @@
   "fullGameAccepted": false,
   "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 66,
+  "candidateUnderVerification": 67,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 157,
-    "partial": 76,
+    "pending": 155,
+    "partial": 79,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -1435,13 +1435,13 @@
       "title": "薰香效果",
       "operation": "營地→睡眠→結束→研究→點心時間→收服→盒子",
       "expected": "完成「薰香效果」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C67-native-equipment-inventory-inclusive-consumption-and-effects",
+        "取消與條件不足": "partial-C67-slot-ownership-disposal-date-field-and-no-target-tests",
+        "重試與中斷恢復": "partial-C67-atomic-research-failure-and-historical-request-replay",
+        "冷重啟保存": "partial-C67-three-independent-signed-copy-processes",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1449,8 +1449,10 @@
         "status": "pending",
         "note": "物種、回復等薰香、數量限制、營地相容與研究後消耗待完整驗證。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-incense-C67-20261205.json"
+      ],
+      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。 C67接入實際裝配與研究效果。C66僅假設裝配輸入；數量語義已更正為仍在背包，換島不再加回一份。原版UI、活動覆寫與隱藏機率仍待。"
     },
     {
       "id": "I061",
@@ -3620,17 +3622,20 @@
       "title": "薰香和特殊訪客",
       "operation": "選不同薰香／露營券／活動獨立規則→研究",
       "expected": "多訪客名額、消耗與重試遵循同份session",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C67-native-equipment-inventory-inclusive-consumption-and-effects",
+        "取消與條件不足": "partial-C67-slot-ownership-disposal-date-field-and-no-target-tests",
+        "重試與中斷恢復": "partial-C67-atomic-research-failure-and-historical-request-replay",
+        "冷重啟保存": "partial-C67-three-independent-signed-copy-processes",
         "素材與排版": "pending"
       },
-      "evidence": [],
-      "phase": "normal-gameplay"
+      "evidence": [
+        "ios-incense-C67-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": " C67接入實際裝配與研究效果。C66僅假設裝配輸入；數量語義已更正為仍在背包，換島不再加回一份。原版UI、活動覆寫與隱藏機率仍待。"
     },
     {
       "id": "D049",
@@ -5048,16 +5053,37 @@
       "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "partial-C66-signed-three-equipped-input-fixture-and-native-slot-contract",
-        "取消與條件不足": "partial-C66-zero-fourth-and-duplicate-rejection",
-        "重試與中斷恢復": "partial-C66-native-http-duplicate-does-not-refund-again",
-        "冷重啟保存": "partial-C66-independent-process-signed-copy",
+        "數值與存檔正確": "partial-C67-native-equipment-inventory-inclusive-consumption-and-effects",
+        "取消與條件不足": "partial-C67-slot-ownership-disposal-date-field-and-no-target-tests",
+        "重試與中斷恢復": "partial-C67-atomic-research-failure-and-historical-request-replay",
+        "冷重啟保存": "partial-C67-three-independent-signed-copy-processes",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-incense-slots-C66-20261205.json"
+        "ios-incense-slots-C66-20261205.json",
+        "ios-incense-C67-20261205.json"
       ],
-      "note": "1300後端／87iOS及精確簽名副本換島、返還與獨立冷重啟通過。三槽裝配只是假設輸入，未宣稱裝配／卸下API或消耗與實際效果已完成；原版槽位UI及完整遊戲仍待。"
+      "note": "1300後端／87iOS及精確簽名副本換島、返還與獨立冷重啟通過。三槽裝配只是假設輸入，未宣稱裝配／卸下API或消耗與實際效果已完成；原版槽位UI及完整遊戲仍待。 C67接入實際裝配與研究效果。C66僅假設裝配輸入；數量語義已更正為仍在背包，換島不再加回一份。原版UI、活動覆寫與隱藏機率仍待。"
+    },
+    {
+      "id": "D120",
+      "group": "sleep_research",
+      "title": "三槽薰香實際裝配、研究消耗與跨進程續接",
+      "operation": "設定／卸下→待研究登錄→研究→重啟續接→第二段研究→收服→冷重啟",
+      "expected": "裝配不扣量、研究只扣一次；五種普通效果及保證訪客生效，全部結果獨立保存。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C67-signed-native-routes-two-sessions-six-effect-families",
+        "取消與條件不足": "partial-C67-owned-three-slots-field-release-and-no-target-tests",
+        "重試與中斷恢復": "partial-C67-rollback-overflow-candy-and-once-only-consumption",
+        "冷重啟保存": "partial-C67-three-independent-processes",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-incense-C67-20261205.json"
+      ],
+      "note": "1315後端／90iOS、528寶可夢薰香組合及精確簽名包副本兩段研究／收服／重啟通過。缺少道具僅在副本補入，無面板或活力造值。原版UI、官方隱藏抽選／取整、盒內恢復交互及每周活動仍待。"
     }
   ],
   "routeInventory": {

@@ -2,6 +2,7 @@
 
 PSLocal standalone project progress. Full gameplay has not been accepted.
 
+- [C67 incense equipment, research consumption/effects and three-process save proof; C66 count correction](progress/ios-incense-C67-20261205.md)
 - [C66 three incense slots and travel/refund compatibility (Mac only)](progress/ios-incense-slots-C66-20261205.md)
 - [C65 finite Good Camp: shop, helping clock, enlarged pot, extra research visitor and cold proof (Mac only)](progress/ios-good-camp-C65-20261205.md)
 - [C64 premium point shop, local permission option and purchase-to-seed-use cold proof (Mac only)](progress/ios-premium-shop-C64-20261205.md)

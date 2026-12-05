@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-incense-slots-C66-20261205.md",
+    "progressDocument": "progress/ios-incense-C67-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": false,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 66,
+      "candidate": 67,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137225853,
-      "ipaSha256": "26d30694d0df0eff880bdcb67b49ecaad2cea681298e539154b270e109cbbe48",
+      "ipaBytes": 137235013,
+      "ipaSha256": "79a0aba496bea913653ea8092007c84d6bf4a20c61769960365c03503040d679",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 136,
+      "serviceModulesVerified": 139,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -174,7 +174,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C66 corrects three incense slots and one-based IDs during travel. Full 1300 backend/87 iOS and signed-copy travel/refund/cold checks pass. Equipped inputs are fixtures; incense set/unset/consumption/effects and native UI remain pending. Phone unchanged C62/disconnected.",
+      "currentBlock": "C67 actual native incense set/unset, inventory-inclusive consumption and six effect families pass 1315 backend/90 iOS and three signed-copy processes. C66 return-count assumption corrected; phone unchanged C62. Native UI, weekly event owners and full-game acceptance pending.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -4126,7 +4126,7 @@
         "preview-original-style-ui-before-implementation"
       ]
     },
-    "candidateUnderVerification": 66,
+    "candidateUnderVerification": 67,
     "iphoneNativeValidationPaused": true,
     "sourceChangesNotYetOnPhone": true,
     "energyCapacityC63": {
@@ -4238,10 +4238,10 @@
     },
     "currentDetailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 234,
+      "scenarios": 235,
       "counts": {
-        "pending": 157,
-        "partial": 76,
+        "pending": 155,
+        "partial": 79,
         "failed-native-awaiting-fix-verification": 1
       },
       "fullGameAccepted": false
@@ -4557,17 +4557,173 @@
         }
       },
       "equippedInputFixtureOnly": true,
-      "incenseSetUnsetConsumptionAndEffectsAccepted": false
+      "incenseSetUnsetConsumptionAndEffectsAccepted": false,
+      "inventoryInterpretationSupersededBy": {
+        "candidate": 67,
+        "document": "ios-incense-C67-20261205.json",
+        "previousEquippedInputWasFixtureOnly": true,
+        "correctedCountsRemainInInventoryUntilResearch": true,
+        "travelReturnDoesNotAddAnotherCopy": true
+      }
+    },
+    "incenseC67": {
+      "document": "progress/ios-incense-C67-20261205.json",
+      "installed": false,
+      "tests": {
+        "sharedBackend": {
+          "passed": 1315,
+          "seconds": 129.457
+        },
+        "ios": {
+          "passed": 90,
+          "seconds": 25.868
+        },
+        "newBackendCases": 15,
+        "newNativeContractCases": 3,
+        "ordinaryFieldPokemonIncenseCombinations": 528
+      },
+      "equipment": {
+        "paths": [
+          "/api/sleep/set-incense",
+          "/api/sleep/unset-incense"
+        ],
+        "nativeSlots": [
+          1,
+          2,
+          3
+        ],
+        "noDuplicateTypeOrTwoPokemonIncenses": true,
+        "inventoryCountsAndBagCapacityRetainEquippedItems": true,
+        "setDebitsInventory": false,
+        "unsetAddsInventory": false,
+        "disposalReservesEquippedQuantity": true,
+        "staleUnrelatedWalletChangesAllowed": true,
+        "staleChangedIncenseOrInventoryRejected": true,
+        "atomicJournalAndReceipt": true,
+        "busyResearchCannotChangeFrozenItems": true
+      },
+      "research": {
+        "definitionsFrozenAtSleepStart": true,
+        "manualAndMeasuredPathsUseSameFrame": true,
+        "recordDoesNotConsume": true,
+        "explicitResearchStartConsumesOnce": true,
+        "growthPokemonExpPer1000": 2000,
+        "luckDreamShardsPer1000": 2000,
+        "recoveryPowerPer1000": 2000,
+        "focusResearchExpPer1000": 2000,
+        "friendHungryGuarantee": 1,
+        "researchExpAndShardsIncludeCaptureRewardsBeforeScaling": true,
+        "originalCapsRetained": true,
+        "overflowCandyAndIncenseDebitShareTransaction": true,
+        "failedCommitKeepsCountsAndPendingPhase": true,
+        "unusedFriendRemainsInBag": true,
+        "unusedFriendNativeReturnReason": 2,
+        "travelUnavailableNativeReturnReason": 1,
+        "pokemonIncenseAddsGuaranteedSpeciesAndNativeForm": true,
+        "pokemonIncenseUsesExtraSlotWithoutOrdinaryBudget": true,
+        "maximum8PlusCamp1PlusIncense1Tested": true,
+        "costumeSpeciesUseNativeStyleFallback": true,
+        "releaseAndFieldAvailabilityChecked": true,
+        "pokemonStyleSelectionPolicy": "local-incense-extra-published-drowsy-cost-with-minimum-fallback-v1",
+        "friendSelectionPolicy": "local-unhungry-ordinary-visitor-v1",
+        "officialHiddenLotteryAndRoundingVerified": false,
+        "restingBoxRecoveryMultiplierVerified": false
+      },
+      "c66Correction": {
+        "previousTestUsedHypotheticalEquippedInputs": true,
+        "previousInventoryRefundAssumptionWasIncorrect": true,
+        "corrected": "Equipped incense is already included in inventory. Travel detaches it and reports the return without increasing the count.",
+        "currentFieldTravelRejectsUnownedEquippedRows": true,
+        "priorPhoneVersionNotUpdated": true,
+        "officialSource": "https://www.pokemonsleep.net/en/news/343239383235333132393938353535363534/"
+      },
+      "signedMacQa": {
+        "first": {
+          "candidate": 67,
+          "phase": "first",
+          "exactSignedRuntime": true,
+          "initialPartners": 512,
+          "finalPartners": 512,
+          "explicitMissingIncenseInventoryFixture": true,
+          "noPanelOrEnergyFixtureEdits": true,
+          "nativeSetUnsetPreserveBagCounts": true,
+          "firstResearchGrowthLuckFocusConsumedOnce": true,
+          "firstResearchSecondProcessResume": false,
+          "recoveryAndFriendAndPokemonIncenseVerified": false,
+          "guaranteedPokemonRecruitedAndSaved": false,
+          "twoResearchHistoriesRetained": false,
+          "finalIndependentColdVerified": false,
+          "allHistoricalRequestsIdempotent": true,
+          "original512CorePanelsTeamsAndHistoriesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "originalUiVerified": false,
+          "officialHiddenLotteryOrRoundingVerified": false,
+          "fullGameAccepted": false
+        },
+        "second": {
+          "candidate": 67,
+          "phase": "second",
+          "exactSignedRuntime": true,
+          "initialPartners": 512,
+          "finalPartners": 513,
+          "explicitMissingIncenseInventoryFixture": true,
+          "noPanelOrEnergyFixtureEdits": true,
+          "nativeSetUnsetPreserveBagCounts": true,
+          "firstResearchGrowthLuckFocusConsumedOnce": true,
+          "firstResearchSecondProcessResume": true,
+          "recoveryAndFriendAndPokemonIncenseVerified": true,
+          "guaranteedPokemonRecruitedAndSaved": true,
+          "twoResearchHistoriesRetained": true,
+          "finalIndependentColdVerified": false,
+          "allHistoricalRequestsIdempotent": true,
+          "original512CorePanelsTeamsAndHistoriesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "originalUiVerified": false,
+          "officialHiddenLotteryOrRoundingVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 67,
+          "phase": "cold",
+          "exactSignedRuntime": true,
+          "initialPartners": 512,
+          "finalPartners": 513,
+          "explicitMissingIncenseInventoryFixture": true,
+          "noPanelOrEnergyFixtureEdits": true,
+          "nativeSetUnsetPreserveBagCounts": true,
+          "firstResearchGrowthLuckFocusConsumedOnce": true,
+          "firstResearchSecondProcessResume": true,
+          "recoveryAndFriendAndPokemonIncenseVerified": true,
+          "guaranteedPokemonRecruitedAndSaved": true,
+          "twoResearchHistoriesRetained": true,
+          "finalIndependentColdVerified": true,
+          "allHistoricalRequestsIdempotent": true,
+          "original512CorePanelsTeamsAndHistoriesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "originalUiVerified": false,
+          "officialHiddenLotteryOrRoundingVerified": false,
+          "fullGameAccepted": false
+        }
+      }
     }
   },
   "next": [
+    "Original equipment, result, unused-item return and all incense effect UI on iPhone.",
+    "Official hidden style/hunger lottery and rounding; resting Box recovery interaction.",
+    "Weekly-event effect owners and field-travel event-availability alignment.",
+    "C63 energy-list correction native UI and full same-IPA regression.",
+    "Remaining ordinary gameplay, original-save-copy import and later original-style editor.",
     "Actual native three-slot selection and travel UI.",
-    "Incense equip/unset and atomic sleep consumption with every effect owner.",
     "C63 Box energy fix native UI, remaining ordinary gameplay, weekly events and full same-IPA regression.",
     "Original-save-copy import and later original-style editor.",
     "Original Good Camp confirmation/result, active display and actual expiry UI on iPhone.",
     "C63 Box energy-list correction and capacity expansion original UI.",
-    "Incense equip/unset, research effects and exact-once consumption.",
     "Remaining ordinary gameplay, weekly-event effect owners, same-IPA full regression.",
     "Original-save-copy import and later original-style Pokemon/item editor.",
     "Original premium catalog/purchase/result UI, insufficient balance, full bag and actual monthly transition.",
