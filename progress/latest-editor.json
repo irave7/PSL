@@ -1,41 +1,82 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C98r1",
+  "candidate": "C99r1",
   "installed": true,
   "fullGameAccepted": false,
-  "iosTests": 221,
-  "nativeEditorTests": 31,
-  "viewportFocusedTests": 11,
+  "iosTests": 224,
+  "nativeEditorTests": 33,
+  "focusedEditorAndOriginalContractTests": 52,
   "backendChanged": false,
   "backendQualifiedRetained": 1557,
   "exactSignedFirstAndColdPassed": true,
   "latestPhoneEvidence": {
-    "candidate": "C98r1",
+    "candidate": "C99r1",
+    "freshStoppedPairedAndNativeBackup": true,
     "originalPartnerCount": 514,
-    "freshStoppedPairedBackup": true,
-    "inventoryUnchanged": true,
-    "localDiamondDebit": 0,
-    "noAdditionalPurchaseReceipts": true,
-    "originalPanelsTeamHistoryMedalsProfilePreserved": true,
-    "nativeColdBoxAndOriginalDetailCorrect": true,
-    "nativeDetailLowerNatureAndMintMarkVerified": true,
-    "nativeSubskillAndFoodColdRetained": true,
-    "internalExactCurrentPartnerViewportWorked": true,
+    "nativeFirstSubskillStartsUnselected": true,
+    "nativeFirstChoiceSelectionAndExclusiveSwitchWorked": true,
+    "nativeFirstChoiceCommitAndRepeatWorked": true,
+    "nativeOriginalEffectAndNoExtraConfirmation": true,
+    "nativeLatestFormShowsNewSubskillWithoutExit": true,
+    "nativeNatureStartsUnselected": true,
+    "nativeNatureCurrentExcludedAndOriginalFontCentered": true,
+    "nativeNatureSelectionCancelDidNotCharge": true,
+    "nativeBoxPsychicFilter29AndReset514Worked": true,
+    "nativeChineseNameFilterInputStillUnverified": true,
+    "exactlyTwoCommitsForSameIndividual": true,
+    "subskillRestoredToOriginal": true,
+    "allCorePanelsTeamAndHistoryPreserved": true,
+    "seedConsumed": 2,
+    "remainingSeed": 88,
+    "remainingMint": 94,
+    "walletUnchanged": true,
+    "natureMarkerTableUnchanged": true,
     "fullGameAccepted": false,
     "officialAppTouched": false,
-    "readonlyNavigationDidNotCharge": true,
-    "editorChoicesReceiptsAndNatureMarkersUnchanged": true
+    "nativeColdBox514AndSameSPFoodsRetained": true,
+    "nativeColdOriginalSubskillsNatureAndMintMarkRetained": true
+  },
+  "gameplayEvidence": {
+    "candidate": "C98r1",
+    "nativeTeam2To4To2": true,
+    "nativeSingleTeamColdRetained": true,
+    "originalTeamReturnedToCampAndPersisted": true,
+    "exactlyTwoTeamTransactions": true,
+    "nativeCancelNameDidNotCommit": true,
+    "originalPartnerCount": 514,
+    "allCorePanelsAndResearchHistoryPreserved": true,
+    "ingredientCollected": {
+      "tomato": 19
+    },
+    "campCandy": {
+      "collected": 2,
+      "receipts": 1
+    },
+    "nativeBerryAndIngredientCollectionObserved": true,
+    "actualSkillCommits": 1,
+    "nativeSkillAnimationObserved": true,
+    "walletAndEditorHistoryUnchanged": true,
+    "nativeTeamSPSum": 48074,
+    "originalTeamCommitsOnLeavingFormation": true,
+    "fullGameAccepted": false,
+    "officialAppTouched": false
   },
   "signedPackage": {
-    "bytes": 137389245,
-    "sha256": "36941428439e337c7abe59fb43abf87a65de61983cd574936b24f0832fc27d96"
+    "bytes": 137389356,
+    "sha256": "de5fd097f7491bb343b08a5ac0b3b22f0a2a17f5f037b4d1ddfebf0d7d374dec"
   },
   "internalViewportToolEnabledInCurrentTestBuild": true,
   "mustDisableBeforeDelivery": true,
+  "acceptanceCases": {
+    "total": 246,
+    "pending": 148,
+    "partial": 98
+  },
   "remaining": [
-    "完整246案例統一回歸尚未完成",
-    "部分原版隱藏機率及活動倍率仍未確定",
-    "全解鎖通用繼承碼待完整驗收後製作"
+    "完整遊玩與所有邊界、中斷及特殊個體統一回歸尚未完成",
+    "中文名稱篩選的鏡像輸入尚未驗收",
+    "原版隱藏機率及部分活動倍率仍未確定",
+    "全解鎖通用繼承碼依要求留待完整驗收後製作"
   ]
 }
