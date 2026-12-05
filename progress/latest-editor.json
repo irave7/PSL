@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C105r1",
+  "candidate": "C106r2",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
-    "backend": 1579,
-    "ios": 236,
-    "focusedResearch": 26
+    "backend": 1593,
+    "backendSeconds": 179.939,
+    "ios": 241,
+    "iosSeconds": 72.499,
+    "mewEventProfiles": 7
   },
   "nativeEvidence": {
     "twoManualResearchLoopsCompleted": true,
@@ -17,7 +19,13 @@
     "feedingCancelAndColdResume": true,
     "twoDistinctHistoryPhotosAndTypes": true,
     "thirdDailyRegistrationBlocked": true,
-    "postUpdateAll515CorePanelsAndResearchHistoryPreserved": true
+    "postUpdateAll515CorePanelsAndResearchHistoryPreserved": true,
+    "updatedTitleCampAndBox515Visible": true,
+    "all515CorePanelsTeamHistoryPhotosAndInventoryPreserved": true,
+    "fullColdMaster1AndEnergyRetained": true,
+    "rankRewardMatchedNativeMasterAndNotClaimedTwice": true,
+    "noNewRecordedLocalOperationFailure": true,
+    "mewSpecificNativeUiStillPending": true
   },
   "fixes": [
     "Original ReportLater mode 2 and camp Report mode 3 now preserve and resume the same research.",
@@ -32,7 +40,8 @@
     "sourceUnchanged": true,
     "isolatedServiceClockNextSavedDay": true,
     "phoneOrGlobalClockChanged": false,
-    "remoteResourcesDenied": true
+    "remoteResourcesDenied": true,
+    "candidate": "C105r1"
   },
   "acceptanceCases": {
     "total": 246,
@@ -40,11 +49,11 @@
     "partial": 113
   },
   "remaining": [
-    "Native new premium-biscuit points need the next natural eligible research day.",
-    "Original iOS photo selector is a fixed two-row horizontal scroller; the initial clipping-defect classification was withdrawn. Native horizontal gesture verification remains pending; no UI change was made.",
-    "Automatic empty-news fix still needs the next natural cross-day native check.",
-    "EX field gameplay adapters, generic tween null exceptions and the full gameplay matrix remain incomplete.",
-    "Official hidden RNG is not fully recovered; local fallback odds are not claimed as official."
+    "夢幻實際真機換隊及技能發動的專項介面驗證仍待補。",
+    "EX入場、幫忙、研究及每週結算尚未接通。",
+    "C105月卡獎勵莎布蕾新點數需下一個自然可研究日補真機驗證。",
+    "跨日通知、五張照片水平手勢及原版泛型例外仍待分類。",
+    "完整246情境及官方未公開機率仍未整體驗收。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -59,7 +68,7 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C106-Mac-EX-rule-preparation",
+  "sourceWorkStage": "C106r2-Mew-execution-skill-and-legacy-clock-fix",
   "latestMacRegression": {
     "backend": 1586,
     "backendSeconds": 178.865,
@@ -87,7 +96,36 @@
     "ordinaryFieldGuardsRetained": true,
     "newExModuleNotInInstalledRuntime": true
   },
-  "newCandidateBuilt": false,
-  "newCandidateInstalled": false,
-  "exGameplayAccepted": false
+  "newCandidateBuilt": true,
+  "newCandidateInstalled": true,
+  "exGameplayAccepted": false,
+  "signedPackage": {
+    "bytes": 137392579,
+    "sha256": "f7b773ee85fc9410077c9d66d759368be87b216a5e76dc43be1198a43dd10d68",
+    "engineModules": 156,
+    "strictAuditPassed": true
+  },
+  "fix": {
+    "nativeMewExecutionSkillOwnsEventProfile": true,
+    "actualSelectedSkillCapUsed": true,
+    "invalidSelectionNotSilentlyReplaced": true,
+    "otherSpeciesCannotRedirectSkill": true,
+    "allLegalMewChoicesWithRealEditorAndDurableClockTested": true,
+    "legacyFailedEventOutboxRecoversWithoutRewritingSource": true,
+    "recoveryKeepsOriginalFrozenEventWindows": true,
+    "unknownMasterAndOwnerRejected": true,
+    "interruptionAfterHelpCommitBeforeAcknowledgementReplaysOnce": true
+  },
+  "exactSignedMewCopy": {
+    "candidate": "C106r2",
+    "twoIndependentProcessesPassed": true,
+    "originalSavedMewJoinedThroughNativeTeamRequest": true,
+    "selectedSkillAndEventProfileMatch": true,
+    "coldTeamRetained": true,
+    "sourceUnchanged": true,
+    "noPanelOrInventoryFixture": true,
+    "remoteResourcesDenied": true,
+    "qaRestoredToPhone": false
+  },
+  "revision": 2
 }
