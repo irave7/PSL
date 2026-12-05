@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "clientVersion": "3.10.0",
+  "candidate": 79,
+  "revision": 2,
+  "installedCandidate": 75,
+  "installed": false,
+  "fullGameAccepted": false,
+  "status": "signed-candidate-native-ui-acceptance-pending",
+  "tests": {
+    "ios": {
+      "passed": 128,
+      "seconds": 42.482
+    },
+    "nativeBridgeAndOriginalContracts": 13,
+    "backendFocused": 17,
+    "backendFullRerun": false,
+    "previousWorkingSourceFullBackend": 1420
+  },
+  "signedCandidate": {
+    "bytes": 137282465,
+    "sha256": "897e97d4a9c32ae4740431b5d4ee255f9550f17da2f99d77c6aa14c5cdb309b3",
+    "strictAuditPassed": true,
+    "arm64Binaries": 73,
+    "dependencies": 228,
+    "engineModules": 149,
+    "baseGameplayOwner": "installed-C75",
+    "nidReturnWipExcluded": true,
+    "manualEditorUiEnabled": false
+  },
+  "nativeShop": {
+    "originalSixProductCards": true,
+    "originalConfirmationPresenter": true,
+    "originalSuccessPresenter": true,
+    "originalCancelCloseAnimations": true,
+    "originalRestoreControlRetained": true,
+    "originalWalletParserAndRefresh": true,
+    "directLocalCredit": true,
+    "realBilling": false,
+    "appleReceiptFabricated": false,
+    "signedCandidateExplicitlyEnabled": true,
+    "defaultFeatureFlag": false,
+    "inactiveIapPurchasePackGroupRetainedHidden": true,
+    "nativeUiExecuted": false
+  },
+  "recovery": {
+    "confirmedIntentPersistedBeforeTransport": true,
+    "cancelBeforeConfirmationCreatesNoTransaction": true,
+    "retryKeepsExactIntent": true,
+    "nativeSyncFailureRetainsIntent": true,
+    "retryReturnsCurrentWallet": true,
+    "originalButtonTapGuardResetOnRetry": true,
+    "managedReferencesRootedDuringAsync": true,
+    "backgroundResultsDeferredUntilForeground": true,
+    "externalRedirectsDenied": true,
+    "originalWestTimezoneAndSeparateDstFunctionsUsed": true
+  },
+  "signedMacQa": {
+    "first": {
+      "phase": "first",
+      "exactSignedEngine": true,
+      "originalUnityUiVerified": false,
+      "allSixOriginalPackagesCredited": true,
+      "paidAdded": 9350,
+      "freeAdded": 3190,
+      "creditedCurrencySpentInOriginalShop": true,
+      "allOldRequestsReplayOnce": true,
+      "retriesReturnCurrentWallet": true,
+      "partners": 513,
+      "allPartnersAndTeamAndNidRetained": true,
+      "sourcePairUnchanged": true,
+      "manualPanelEditorEnabled": false,
+      "phoneAccessed": false,
+      "localResourcesDenyFixture": true,
+      "coldVerified": false
+    },
+    "cold": {
+      "phase": "cold",
+      "exactSignedEngine": true,
+      "originalUnityUiVerified": false,
+      "allSixOriginalPackagesCredited": true,
+      "paidAdded": 9350,
+      "freeAdded": 3190,
+      "creditedCurrencySpentInOriginalShop": true,
+      "allOldRequestsReplayOnce": true,
+      "retriesReturnCurrentWallet": true,
+      "partners": 513,
+      "allPartnersAndTeamAndNidRetained": true,
+      "sourcePairUnchanged": true,
+      "manualPanelEditorEnabled": false,
+      "phoneAccessed": false,
+      "localResourcesDenyFixture": true,
+      "coldVerified": true
+    }
+  },
+  "limitations": [
+    "Original Unity shop rendering and taps have not been accepted on iPhone.",
+    "Mac native state tests use explicit fake managed APIs; signed HTTP uses a deny-resource transport fixture.",
+    "Confirmed interrupted purchases retry when the same original product is selected again; no silent automatic purchase loop.",
+    "Seed/mint selector UI, labels and mint marker remain unfinished; those goods are disabled in this candidate.",
+    "NID return/restriction WIP and full same-IPA gameplay acceptance remain separate pending work."
+  ],
+  "publication": {
+    "sanitizedProgressOnly": true,
+    "privateSavesOrAssetsIncluded": false
+  }
+}

@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-research-events-C69-20261205.md",
+    "progressDocument": "progress/ios-native-diamonds-C79-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": false,
@@ -594,7 +594,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 75,
+      "candidate": 79,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -607,13 +607,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137256079,
-      "ipaSha256": "a1b3b5fa69d17412118bee1939bf33ef2bb197d032b9bc974c17dc0cd1d618bb",
+      "ipaBytes": 137282465,
+      "ipaSha256": "897e97d4a9c32ae4740431b5d4ee255f9550f17da2f99d77c6aa14c5cdb309b3",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 145,
+      "serviceModulesVerified": 149,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -622,10 +622,12 @@
       "originalDocumentFilesVerified": 10,
       "privateInitialSaveMediaFilesVerified": 15,
       "nativeResourceTransportLinked": true,
-      "downloadableResourceIndexConfigured": true
+      "downloadableResourceIndexConfigured": true,
+      "revision": 2,
+      "installed": false
     },
-    "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 75,
+    "latestSignedCandidateInstalled": false,
+    "latestSignedCandidate": 79,
     "installedCandidate": 75,
     "packagedChain": {
       "schemaVersion": 1,
@@ -1313,8 +1315,8 @@
       "scenarios": 246,
       "apkReferenceTopics": 114,
       "additionalBranches": 132,
-      "pending": 157,
-      "partial": 88,
+      "pending": 155,
+      "partial": 90,
       "fullGameAccepted": false,
       "failedNativeAwaitingFixVerification": 1
     },
@@ -4106,7 +4108,7 @@
         "preview-original-style-ui-before-implementation"
       ]
     },
-    "candidateUnderVerification": 75,
+    "candidateUnderVerification": 79,
     "iphoneNativeValidationPaused": false,
     "sourceChangesNotYetOnPhone": true,
     "energyCapacityC63": {
@@ -4220,8 +4222,8 @@
       "document": "progress/ios-gameplay-acceptance.json",
       "scenarios": 246,
       "counts": {
-        "pending": 156,
-        "partial": 89,
+        "pending": 155,
+        "partial": 90,
         "failed-native-awaiting-fix-verification": 1
       },
       "fullGameAccepted": false
@@ -5065,7 +5067,9 @@
       "restorePurchasesEntryRetained": true,
       "localCreditInsteadOfApplePayment": true,
       "nativeUiIntegrated": false,
-      "status": "diagnosis-in-progress"
+      "status": "signed-C79-r2-candidate-awaiting-native-ui-acceptance",
+      "nativeUiCodeIntegrated": true,
+      "nativeUiVerified": false
     },
     "localDiamondsC78": {
       "document": "progress/ios-local-diamonds-C78-20261205.json",
@@ -5081,9 +5085,27 @@
       "phoneGameStoppedOrModified": false,
       "originalUiPurchaseBridgeIntegrated": false,
       "defaultHostEnabled": false
+    },
+    "localDiamondsC79": {
+      "document": "progress/ios-native-diamonds-C79-20261205.json",
+      "candidate": 79,
+      "revision": 2,
+      "signed": true,
+      "installed": false,
+      "iosPassed": 128,
+      "nativeStateAndContractPassed": 13,
+      "focusedBackendPassed": 17,
+      "baseGameplayOwner": "installed-C75",
+      "nidReturnWipExcluded": true,
+      "originalUiCodeIntegrated": true,
+      "originalUiVerified": false,
+      "exactSignedHttpAndColdVerified": true,
+      "confirmedIntentPersists": true,
+      "originalRestoreControlRetained": true,
+      "manualEditorUiEnabled": false
     }
   },
-  "next": "Implement original native diamond product cells, confirmation/result and local purchase/UD-sync bridge, preserving Restore; complete original seed/mint selectors and labels. Do not treat backend-only features as UI completion. Review NID WIP, then same-IPA full gameplay regression and save-copy interface.",
+  "next": "Verify signed C79r2 original six-card diamond purchase/cancel/result/wallet and cold UI after a fresh current paired backup. Complete original seed/mint selectors, labels and mint mark; editor goods remain disabled. Review unshipped NID WIP and perform same-IPA gameplay regression; official-save-copy interface pending.",
   "onlineResources": {
     "platform": "android",
     "resourceRelease": "android-resources-3.10.0-c44-v1",

@@ -6,11 +6,11 @@
   "fullGameAccepted": false,
   "installedCandidate": 75,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 75,
+  "candidateUnderVerification": 79,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 156,
-    "partial": 89,
+    "pending": 155,
+    "partial": 90,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -5216,19 +5216,21 @@
       "title": "鑽石方案本地領取",
       "operation": "商店→任一鑽石方案→本地入帳→重試／重啟",
       "expected": "原版方案UI；無真實扣款；正確數量及上限；同一操作只入帳一次",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C79-exact-signed-six-packages-and-spend",
+        "取消與條件不足": "partial-C79-native-state-fixture-and-backend-validation",
+        "重試與中斷恢復": "partial-C79-confirmed-intent-and-current-wallet-replay",
+        "冷重啟保存": "partial-C79-independent-process-signed-copy",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-nid-premium-C74-20261205.json"
+        "ios-nid-premium-C74-20261205.json",
+        "ios-local-diamonds-C78-20261205.json",
+        "ios-native-diamonds-C79-20261205.json"
       ],
-      "note": "使用者已明確指定為購買鑽石方案後直接本地入帳；尚未實作。"
+      "note": "C79修訂2已簽名：接入原版六商品卡、確認／結果、取消與餘額刷新，保留復原購買；128項iOS與17項後端針對檢查通過。實際簽名程序完成六方案入帳、150鑽消費及獨立冷重啟／重送，513伙伴／隊伍／午睡島保留。尚未安裝；原版iPhone顯示及點擊未驗收，不以管理層替身或HTTP代替真機。"
     },
     {
       "id": "D128",
@@ -5334,5 +5336,5 @@
   ],
   "userOptionsFile": "work/pslocal-next-local-options.json",
   "latestNativePreservationCandidate": 74,
-  "sourceWorkStage": "C76-not-built-or-installed"
+  "sourceWorkStage": "C79-r2-signed-native-ui-pending"
 }
