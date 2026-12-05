@@ -1,32 +1,30 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "platform": "ios",
-  "installedCandidate": "C92r1",
+  "candidate": "C93r1",
+  "installed": true,
   "fullGameAccepted": false,
   "tests": {
-    "backend": 1550,
+    "backend": 1556,
     "ios": 202,
-    "friendshipFocused": 14,
-    "friendshipOriginalContracts": 3
+    "researchFocused": 49
   },
-  "nativeVerified": {
-    "eligibleSpeciesAtFriendship100": 247,
-    "threeMedals": true,
-    "singleSettingsAndCancel": true,
-    "singleAndBatchColdRetention": true,
-    "batchOffOnAll247": true,
-    "rewardsRestoredOn": true,
-    "existingPanelsAndProfilePreserved": true
+  "ordinaryShiny": {
+    "localProvisionalQ10000": 30,
+    "officialProbabilityVerified": false,
+    "medalAndEventMultipliersVerified": false
   },
-  "knownDefects": [
-    "normal-shiny-chance-incorrectly-zero-after-disabling-all-shiny"
-  ],
-  "pending": [
-    "shiny-rate-and-medal-bonus",
-    "new-research-capture-native-check",
-    "medal-avatar-category-visual-check",
-    "remaining-full-game-checklist"
-  ],
+  "frozenResearchPanelsRetained": true,
+  "signedThreeProcessResearchCaptureAndColdPassed": true,
+  "nativeColdCampPassed": true,
+  "observedBoxDetailTeamEnergyAgree": true,
+  "nativeCurrentResearchCapturePendingDailyReset": true,
+  "originalCorePartnersPreserved": 514,
+  "checklist": {
+    "scenarios": 246,
+    "partial": 95,
+    "pending": 151
+  },
+  "universalTransferCode": "deferred-until-full-acceptance",
   "publication": "sanitized-progress-only"
 }
