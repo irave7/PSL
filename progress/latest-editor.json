@@ -1,13 +1,18 @@
 {
   "date": "2026-12-05",
-  "preparedCandidate": "C85r1",
-  "installedCandidate": "C84r4",
+  "preparedCandidate": "C85r2",
+  "installedCandidate": "C85r2",
   "fullGameAccepted": false,
   "nativeUiAccepted": false,
   "backendTests": 1508,
-  "iosTests": 179,
+  "iosTests": 183,
+  "nativeEditorTestsIncluded": 25,
   "signedEngineFirstAndColdPassed": true,
+  "unchangedEngineAndEntryVerified": true,
   "isolatedFixturesExplicit": true,
+  "saveAndSettingsPreservedOnUpdate": true,
+  "mirrorScreenshotsAvailable": true,
+  "mirrorInputAvailable": false,
   "shopPending": true,
   "phoneVerificationPending": true
 }
