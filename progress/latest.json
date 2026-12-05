@@ -40,7 +40,7 @@
     "helperVerifiedOnPhone": true,
     "macPreparationComplete": true,
     "embeddedRuntimeProbeCompiled": true,
-    "phoneConnectionDeferred": false,
+    "phoneConnectionDeferred": true,
     "selectedStaticDeclarationClassesMatched": 11,
     "iosNativeIntegrationVerified": false,
     "iosSaveCompatibilityVerified": false,
@@ -54,10 +54,10 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-whistle-C62-20261205.md",
+    "progressDocument": "progress/ios-energy-capacity-C63-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
-    "phoneCurrentlyRequired": true,
+    "phoneCurrentlyRequired": false,
     "privateOriginalUiIntegrationIpaBuilt": true,
     "originalUiIntegrationExecuted": true,
     "playableGame": false,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 62,
+      "candidate": 63,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137211275,
-      "ipaSha256": "68e4455795bc11049c353b8dc4590f21fd78e4d459178f25cc045c7cef268179",
+      "ipaBytes": 137215267,
+      "ipaSha256": "5b868520d52fb6f124ad1a91d7cb2c60168c498e0d8f39198f7e1d7658801d7f",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 132,
+      "serviceModulesVerified": 133,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -112,7 +112,8 @@
       "originalDocumentFilesVerified": 10,
       "privateInitialSaveMediaFilesVerified": 15,
       "nativeResourceTransportLinked": true,
-      "downloadableResourceIndexConfigured": true
+      "downloadableResourceIndexConfigured": true,
+      "installed": false
     },
     "simulator": {
       "originalDeviceBinaryCanRunDirectly": false,
@@ -173,7 +174,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C62 installed with existing paired save and completed cold-boot freshness proof. Whistle use/partial collection/mixed skill transaction and exact signed HTTP/cold copy verified. Native original title observed; whistle UI and remaining full-gameplay ledger pending; mirror clicking intermittent noWindowsAvailable.",
+      "currentBlock": "C63 Mac-only signed build: Box list active-membership energy projection and four capacity expansions. HTTP and separate-process cold-copy checks pass; installed C62 remains unchanged. User disconnected iPhone; fixed native UI and full-gameplay acceptance pending.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -4124,9 +4125,132 @@
         "atomic-validation-and-backup",
         "preview-original-style-ui-before-implementation"
       ]
+    },
+    "candidateUnderVerification": 63,
+    "iphoneNativeValidationPaused": true,
+    "sourceChangesNotYetOnPhone": true,
+    "energyCapacityC63": {
+      "document": "progress/ios-energy-capacity-C63-20261205.json",
+      "installed": false,
+      "tests": {
+        "sharedBackend": {
+          "passed": 1256,
+          "seconds": 124.217
+        },
+        "ios": {
+          "passed": 77,
+          "seconds": 22.111
+        },
+        "newBackendCapacityCases": 9,
+        "newIosEnergyAndCapacityCases": 7
+      },
+      "energyDisplay": {
+        "oldC62NativeMismatchReproduced": true,
+        "activeTeamDetailsRead": true,
+        "boxDetailSameIndividualSpotCheckAgreed": true,
+        "boxListGaugeWasStale": true,
+        "privateTeamValuesNotPublished": true,
+        "reason": "Box list supplied a cached inactive flag to its original energy getters.",
+        "fix": "Resolve native current-team membership for the two Box-list energy calls, then use the original getters.",
+        "changesEnergyOrTimestamp": false,
+        "changesHelpingSkillOrPanelState": false,
+        "originalEnergyGettersAndSorterUnchanged": true,
+        "signedArm64AdapterExecutions": 8,
+        "syntheticMembershipAndExternalHelpersStubbed": true,
+        "bothStaleFlagDirectionsCovered": true,
+        "registerStackAndReturnTypesVerified": true,
+        "adapterWritesOnlyItsStack": true,
+        "unchangedOriginalNativeCalculationsNotReimplemented": true,
+        "installedFixNativeUiVerified": false
+      },
+      "capacityExpansion": {
+        "paths": [
+          "/api/bag/expansion",
+          "/api/support/box-expansion",
+          "/api/field/dish-expansion"
+        ],
+        "nativeSingleStepCount": 1,
+        "bagTypes": {
+          "ingredients": 1,
+          "consumables": 2
+        },
+        "nativeLevelFields": [
+          "iun",
+          "cun",
+          "pum",
+          "dun"
+        ],
+        "pricesAndLimitsFromOriginalMaster": true,
+        "potUsesLastClaimedMissionAndNativeBase": true,
+        "largeUnclaimedDexTotalDoesNotUnlock": true,
+        "freeDiamondsDebitedBeforePaid": true,
+        "potDebitsShards": true,
+        "walletLevelJournalAndCheckpointAtomic": true,
+        "staleCrossRouteRequestsRejected": true,
+        "concurrentRetryAndRollbackUnitTests": true,
+        "fourFinalMasterExpansionsVerifiedBySignedHttp": true,
+        "originalUiVerified": false
+      },
+      "signedMacQa": {
+        "first": {
+          "candidate": 63,
+          "phase": "first",
+          "exactSignedBuild": true,
+          "nativeEnergyBytesGuardPassed": true,
+          "originalWireShapedHttpExpansions": 4,
+          "fourFinalMasterLevelsAndDebitsVerified": true,
+          "lastClaimedGoalFixtureExplicit": true,
+          "testCapacityReductionOnlyOnCopy": true,
+          "sourcePairedBackupUnchanged": true,
+          "requestedResourcePresetNotReplayed": true,
+          "energyPokemonTeamsHistoryInventoryRecipesAndHelpingUnchanged": true,
+          "durableMutationCount": 4,
+          "oldRetriesCannotBuyAgain": true,
+          "separateProcessColdRetry": false,
+          "remoteFetchForbidden": true,
+          "nativeResourceBridgeIsExplicitMacFixture": true,
+          "phoneAccessed": false,
+          "nativeUiVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 63,
+          "phase": "cold",
+          "exactSignedBuild": true,
+          "nativeEnergyBytesGuardPassed": true,
+          "originalWireShapedHttpExpansions": 4,
+          "fourFinalMasterLevelsAndDebitsVerified": true,
+          "lastClaimedGoalFixtureExplicit": true,
+          "testCapacityReductionOnlyOnCopy": true,
+          "sourcePairedBackupUnchanged": true,
+          "requestedResourcePresetNotReplayed": true,
+          "energyPokemonTeamsHistoryInventoryRecipesAndHelpingUnchanged": true,
+          "durableMutationCount": 4,
+          "oldRetriesCannotBuyAgain": true,
+          "separateProcessColdRetry": true,
+          "remoteFetchForbidden": true,
+          "nativeResourceBridgeIsExplicitMacFixture": true,
+          "phoneAccessed": false,
+          "nativeUiVerified": false,
+          "fullGameAccepted": false
+        }
+      }
+    },
+    "currentDetailedAcceptance": {
+      "document": "progress/ios-gameplay-acceptance.json",
+      "scenarios": 231,
+      "counts": {
+        "pending": 161,
+        "partial": 69,
+        "failed-native-awaiting-fix-verification": 1
+      },
+      "fullGameAccepted": false
     }
   },
   "next": [
+    "Mac: remaining premium point shop, items, weekly activities and ordinary gameplay coverage.",
+    "C63 native Box list energy versus team/detail after switch, recovery and cold restart; phone currently disconnected.",
+    "C63 original bag, Box and pot expansion confirmation, cancellation and result UI.",
     "Original native whistle use/box/pickup animation and cross-skill UI operation.",
     "Whistle cross-week/field/EX interactions and exact original server fractional rounding.",
     "Remaining ordinary skills/items/shops/manual research/weekly activities and same-IPA full regression.",

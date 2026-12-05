@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 63,
+  "installed": false,
+  "installedCandidate": 62,
+  "phoneValidationPaused": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137215267,
+    "ipaSha256": "5b868520d52fb6f124ad1a91d7cb2c60168c498e0d8f39198f7e1d7658801d7f",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 133,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1256,
+      "seconds": 124.217
+    },
+    "ios": {
+      "passed": 77,
+      "seconds": 22.111
+    },
+    "newBackendCapacityCases": 9,
+    "newIosEnergyAndCapacityCases": 7
+  },
+  "sourcePins": {
+    "count": 333,
+    "unchangedAfterTestsBuildAndMacQa": true
+  },
+  "energyDisplay": {
+    "oldC62NativeMismatchReproduced": true,
+    "activeTeamDetailsRead": true,
+    "boxDetailSameIndividualSpotCheckAgreed": true,
+    "boxListGaugeWasStale": true,
+    "privateTeamValuesNotPublished": true,
+    "reason": "Box list supplied a cached inactive flag to its original energy getters.",
+    "fix": "Resolve native current-team membership for the two Box-list energy calls, then use the original getters.",
+    "changesEnergyOrTimestamp": false,
+    "changesHelpingSkillOrPanelState": false,
+    "originalEnergyGettersAndSorterUnchanged": true,
+    "signedArm64AdapterExecutions": 8,
+    "syntheticMembershipAndExternalHelpersStubbed": true,
+    "bothStaleFlagDirectionsCovered": true,
+    "registerStackAndReturnTypesVerified": true,
+    "adapterWritesOnlyItsStack": true,
+    "unchangedOriginalNativeCalculationsNotReimplemented": true,
+    "installedFixNativeUiVerified": false
+  },
+  "capacityExpansion": {
+    "paths": [
+      "/api/bag/expansion",
+      "/api/support/box-expansion",
+      "/api/field/dish-expansion"
+    ],
+    "nativeSingleStepCount": 1,
+    "bagTypes": {
+      "ingredients": 1,
+      "consumables": 2
+    },
+    "nativeLevelFields": [
+      "iun",
+      "cun",
+      "pum",
+      "dun"
+    ],
+    "pricesAndLimitsFromOriginalMaster": true,
+    "potUsesLastClaimedMissionAndNativeBase": true,
+    "largeUnclaimedDexTotalDoesNotUnlock": true,
+    "freeDiamondsDebitedBeforePaid": true,
+    "potDebitsShards": true,
+    "walletLevelJournalAndCheckpointAtomic": true,
+    "staleCrossRouteRequestsRejected": true,
+    "concurrentRetryAndRollbackUnitTests": true,
+    "fourFinalMasterExpansionsVerifiedBySignedHttp": true,
+    "originalUiVerified": false
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 63,
+      "phase": "first",
+      "exactSignedBuild": true,
+      "nativeEnergyBytesGuardPassed": true,
+      "originalWireShapedHttpExpansions": 4,
+      "fourFinalMasterLevelsAndDebitsVerified": true,
+      "lastClaimedGoalFixtureExplicit": true,
+      "testCapacityReductionOnlyOnCopy": true,
+      "sourcePairedBackupUnchanged": true,
+      "requestedResourcePresetNotReplayed": true,
+      "energyPokemonTeamsHistoryInventoryRecipesAndHelpingUnchanged": true,
+      "durableMutationCount": 4,
+      "oldRetriesCannotBuyAgain": true,
+      "separateProcessColdRetry": false,
+      "remoteFetchForbidden": true,
+      "nativeResourceBridgeIsExplicitMacFixture": true,
+      "phoneAccessed": false,
+      "nativeUiVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 63,
+      "phase": "cold",
+      "exactSignedBuild": true,
+      "nativeEnergyBytesGuardPassed": true,
+      "originalWireShapedHttpExpansions": 4,
+      "fourFinalMasterLevelsAndDebitsVerified": true,
+      "lastClaimedGoalFixtureExplicit": true,
+      "testCapacityReductionOnlyOnCopy": true,
+      "sourcePairedBackupUnchanged": true,
+      "requestedResourcePresetNotReplayed": true,
+      "energyPokemonTeamsHistoryInventoryRecipesAndHelpingUnchanged": true,
+      "durableMutationCount": 4,
+      "oldRetriesCannotBuyAgain": true,
+      "separateProcessColdRetry": true,
+      "remoteFetchForbidden": true,
+      "nativeResourceBridgeIsExplicitMacFixture": true,
+      "phoneAccessed": false,
+      "nativeUiVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "devicePolicy": {
+    "noIphoneAccessAfterUserDisconnected": true,
+    "noPhoneUpdate": true,
+    "originalAppAccessed": false,
+    "existingPhoneSaveNotWritten": true
+  },
+  "pending": [
+    "Recheck the fixed Box list against active/resting details on iPhone, including switches, recovery and restart.",
+    "Original bag/Box/pot expansion confirmation, cancellation and result UI.",
+    "Remaining premium shop, items, full ordinary gameplay and same-IPA native regression.",
+    "Official-save-copy import and later Pokemon/item editor interfaces."
+  ],
+  "saveOrOriginalBinariesPublished": false
+}

@@ -6,11 +6,12 @@
   "fullGameAccepted": false,
   "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 62,
+  "candidateUnderVerification": 63,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 164,
-    "partial": 66
+    "pending": 161,
+    "partial": 69,
+    "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -1087,13 +1088,13 @@
       "title": "永久擴充料理鍋",
       "operation": "營地→料理入口→選擇食譜及食材→烹飪→結果",
       "expected": "完成「永久擴充料理鍋」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C63-signed-copy-Master-final-levels-and-debits",
+        "取消與條件不足": "partial-C63-insufficient-maximum-invalid-wire-unit-tests",
+        "重試與中斷恢復": "partial-C63-atomic-rollback-concurrency-and-signed-http-retry",
+        "冷重啟保存": "partial-C63-independent-process-signed-copy",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1101,8 +1102,10 @@
         "status": "pending",
         "note": "永久擴鍋操作、碎片消耗及研究條件待當版原版介面核驗。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-energy-capacity-C63-20261205.json"
+      ],
+      "note": "C63按原版Master接入單次擴充，料理鍋使用已領取圖鑑目標；不足、上限、舊請求、並發及中斷回滾通過。精確簽名包副本四種最末階HTTP與獨立冷重試通過；原版確認／取消／結果UI尚待，手機仍C62。"
     },
     {
       "id": "I047",
@@ -1772,13 +1775,13 @@
       "title": "擴充盒子",
       "operation": "寶可夢→盒子→指定個體→目標操作→返回",
       "expected": "完成「擴充盒子」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C63-signed-copy-Master-final-levels-and-debits",
+        "取消與條件不足": "partial-C63-insufficient-maximum-invalid-wire-unit-tests",
+        "重試與中斷恢復": "partial-C63-atomic-rollback-concurrency-and-signed-http-retry",
+        "冷重啟保存": "partial-C63-independent-process-signed-copy",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -1786,8 +1789,10 @@
         "status": "pending",
         "note": "盒子容量、擴充成本、已滿時收服與取消待完整當版核驗。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-energy-capacity-C63-20261205.json"
+      ],
+      "note": "C63按原版Master接入單次擴充，料理鍋使用已領取圖鑑目標；不足、上限、舊請求、並發及中斷回滾通過。精確簽名包副本四種最末階HTTP與獨立冷重試通過；原版確認／取消／結果UI尚待，手機仍C62。"
     },
     {
       "id": "I075",
@@ -2240,13 +2245,13 @@
       "title": "擴充背包",
       "operation": "主選單／營地→對應功能→確認→返回營地",
       "expected": "完成「擴充背包」，結果符合當前Master及對應原生規則。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C63-signed-copy-Master-final-levels-and-debits",
+        "取消與條件不足": "partial-C63-insufficient-maximum-invalid-wire-unit-tests",
+        "重試與中斷恢復": "partial-C63-atomic-rollback-concurrency-and-signed-http-retry",
+        "冷重啟保存": "partial-C63-independent-process-signed-copy",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -2254,8 +2259,10 @@
         "status": "pending",
         "note": "一般道具與食材背包擴充、上限、成本及取消待當版驗證。"
       },
-      "evidence": [],
-      "note": "APK證據只供定位與規則對照，當版iPhone仍須重驗。"
+      "evidence": [
+        "ios-energy-capacity-C63-20261205.json"
+      ],
+      "note": "C63按原版Master接入單次擴充，料理鍋使用已領取圖鑑目標；不足、上限、舊請求、並發及中斷回滾通過。精確簽名包副本四種最末階HTTP與獨立冷重試通過；原版確認／取消／結果UI尚待，手機仍C62。"
     },
     {
       "id": "I095",
@@ -4959,6 +4966,26 @@
         "ios-whistle-C62-20261205.json"
       ],
       "note": "1247服務／70iOS及簽名包實際HTTP使用/分批領取/獨立冷重啟通過，真機更新與冷存檔核對。原版哨子動畫及領取UI尚待；三小時最大活力速度及完整次數向下取整為明示本機模型，官方隱藏抽選／小數處理、跨週及EX仍待核實。"
+    },
+    {
+      "id": "D116",
+      "group": "box_and_growth",
+      "title": "盒子活力條與上場隊員及詳情同步",
+      "operation": "上場隊伍→讀取個體詳情→盒子活力排序及圖示→同一個體詳情→換隊／恢復／重啟",
+      "expected": "上場按當前活力、休息按原版盒內恢復；列表、顏色、百分比一致，不改實際能量或幫忙。",
+      "iosStatus": "failed-native-awaiting-fix-verification",
+      "checks": {
+        "原版介面完成": "failed-C62-box-list-gauge-stale-detail-spot-check-agrees",
+        "數值與存檔正確": "partial-C63-Arm64-wrapper-current-membership-original-getters-unchanged",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-energy-capacity-C63-20261205.json"
+      ],
+      "note": "C62真機已重現，C63修正列表快取上場標記；八組ARM64適配器執行及77項iOS檢查通過。手機斷線後只做Mac驗證，修正版UI仍待，不標示已修復完成。"
     }
   ],
   "routeInventory": {
