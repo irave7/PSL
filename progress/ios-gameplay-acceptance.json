@@ -6,11 +6,11 @@
   "fullGameAccepted": false,
   "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 67,
+  "candidateUnderVerification": 68,
   "apkBaselineCases": 114,
   "counts": {
     "pending": 155,
-    "partial": 79,
+    "partial": 80,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -5061,9 +5061,10 @@
       },
       "evidence": [
         "ios-incense-slots-C66-20261205.json",
-        "ios-incense-C67-20261205.json"
+        "ios-incense-C67-20261205.json",
+        "ios-event-incense-C68-20261205.json"
       ],
-      "note": "1300後端／87iOS及精確簽名副本換島、返還與獨立冷重啟通過。三槽裝配只是假設輸入，未宣稱裝配／卸下API或消耗與實際效果已完成；原版槽位UI及完整遊戲仍待。 C67接入實際裝配與研究效果。C66僅假設裝配輸入；數量語義已更正為仍在背包，換島不再加回一份。原版UI、活動覆寫與隱藏機率仍待。"
+      "note": "1300後端／87iOS及精確簽名副本換島、返還與獨立冷重啟通過。三槽裝配只是假設輸入，未宣稱裝配／卸下API或消耗與實際效果已完成；原版槽位UI及完整遊戲仍待。 C67接入實際裝配與研究效果。C66僅假設裝配輸入；數量語義已更正為仍在背包，換島不再加回一份。原版UI、活動覆寫與隱藏機率仍待。 C68已統一活動期間裝配／研究／換島的薰香島嶼判定；每周技能及研究結算仍待。"
     },
     {
       "id": "D120",
@@ -5081,9 +5082,30 @@
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-incense-C67-20261205.json"
+        "ios-incense-C67-20261205.json",
+        "ios-event-incense-C68-20261205.json"
       ],
-      "note": "1315後端／90iOS、528寶可夢薰香組合及精確簽名包副本兩段研究／收服／重啟通過。缺少道具僅在副本補入，無面板或活力造值。原版UI、官方隱藏抽選／取整、盒內恢復交互及每周活動仍待。"
+      "note": "1315後端／90iOS、528寶可夢薰香組合及精確簽名包副本兩段研究／收服／重啟通過。缺少道具僅在副本補入，無面板或活力造值。原版UI、官方隱藏抽選／取整、盒內恢復交互及每周活動仍待。 C68已統一活動期間裝配／研究／換島的薰香島嶼判定；每周技能及研究結算仍待。"
+    },
+    {
+      "id": "D121",
+      "group": "local_progression",
+      "title": "活動薰香的臨時可用島嶼及換島",
+      "operation": "活動開始前／期間／結束後→裝配→目的地換島→卸下→獨立重啟重試",
+      "expected": "目的地與薰香同列匹配；常駐或活動可用則保留，失效僅卸下不增加背包，舊收據不重判。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C68-shared-availability-owner-and-unchanged-native-arm64-execution",
+        "取消與條件不足": "partial-C68-local-boundaries-event-field-and-same-row-filter",
+        "重試與中斷恢復": "partial-C68-old-receipts-replay-after-event-expiry",
+        "冷重啟保存": "partial-C68-independent-signed-copy-process",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-event-incense-C68-20261205.json"
+      ],
+      "note": "1320後端／92iOS及精確簽名包副本HTTP通過；過去活動起訖僅在隔離記憶體測試中移動，缺少薰香僅補入副本。非今日官方活動；原版UI與完整每周活動仍待。"
     }
   ],
   "routeInventory": {

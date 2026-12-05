@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 68,
+  "installed": false,
+  "installedCandidate": 62,
+  "phoneValidationPaused": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137235345,
+    "ipaSha256": "e3457c85755d0a3c00ca89734b9846966ee0584bac56ccda66210604a47f84d8",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 139,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1320,
+      "seconds": 128.12
+    },
+    "ios": {
+      "passed": 92,
+      "seconds": 26.46
+    },
+    "newBackendCases": 5,
+    "newNativeCases": 2,
+    "unchangedNativeFunctionExecutions": 12,
+    "originalCampaignBoundaryCombinations": 128
+  },
+  "sourcePins": {
+    "count": 348,
+    "unchangedAfterTestsBuildAndMacQa": true
+  },
+  "nativeFindings": {
+    "permanentIslandOrCurrentEventIsland": true,
+    "eventLookupUsesRequestedDestinationField": true,
+    "sameSettingsRowMustContainBothIslandAndIncense": true,
+    "currentEventMustTargetDestinationField": true,
+    "originalArm64FunctionExecutedWithoutPatching": true,
+    "externalManagerHelpersStubbedExplicitly": true
+  },
+  "productChanges": {
+    "equipmentResearchAndTravelShareIncenseAvailabilityOwner": true,
+    "travelUsesDestinationNotSource": true,
+    "localAndSummertimeOffsetsRetained": true,
+    "eventStartInclusiveAndEndInclusive": true,
+    "existingPermanentAvailabilitySurvivesEventExpiry": true,
+    "expiredExtraIslandDetachesWithNativeReason1WithoutIncreasingCount": true,
+    "oldTravelReceiptsReplayWithoutRevalidatingTodaysEvent": true,
+    "inventoryOwnershipAndThreeSlotsRetained": true,
+    "noGameplayPanelEnergyOrClockRuleChanges": true
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 68,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "partners": 512,
+      "explicitMissingStockFixtureKeys": [
+        "29_9007"
+      ],
+      "explicitHistoricalCampaignBoundsShiftedInMemoryOnly": true,
+      "packagedMasterUnchanged": true,
+      "originalCurrentEventClaimed": false,
+      "nativeSetAndTwoTravelHttpRequestsPassed": true,
+      "threeSlotsPreservedDuringEvent": true,
+      "expiryDetachesWithoutAddingInventory": true,
+      "twoTicketsPurchasedWith300Diamonds": true,
+      "oldRequestsAreIdempotent": true,
+      "independentColdRestartVerified": false,
+      "allOriginalPartnersTeamHistoryRecipesAndCollectionRetained": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "originalUiVerified": false,
+      "nativeResourceBridgeExplicitDenyFixture": true,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 68,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "partners": 512,
+      "explicitMissingStockFixtureKeys": [
+        "29_9007"
+      ],
+      "explicitHistoricalCampaignBoundsShiftedInMemoryOnly": true,
+      "packagedMasterUnchanged": true,
+      "originalCurrentEventClaimed": false,
+      "nativeSetAndTwoTravelHttpRequestsPassed": true,
+      "threeSlotsPreservedDuringEvent": true,
+      "expiryDetachesWithoutAddingInventory": true,
+      "twoTicketsPurchasedWith300Diamonds": true,
+      "oldRequestsAreIdempotent": true,
+      "independentColdRestartVerified": true,
+      "allOriginalPartnersTeamHistoryRecipesAndCollectionRetained": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "originalUiVerified": false,
+      "nativeResourceBridgeExplicitDenyFixture": true,
+      "fullGameAccepted": false
+    }
+  },
+  "qaLimitations": [
+    "Historical event90080 bounds explicitly shifted only in two isolated in-memory QA rule instances.",
+    "One missing Captain Pikachu incense was added only to the copied inventory; no panel or energy fixture.",
+    "The original packaged Master and all source/player save files remained unchanged.",
+    "A simulated QA process clock was used; neither host clock nor iPhone was changed.",
+    "Original device UI has not been checked."
+  ],
+  "sourceSaveOrOriginalBinariesPublished": false,
+  "phoneAccessed": false,
+  "pending": [
+    "Weekly skill probability/activation-level and research effect owners remain unimplemented.",
+    "Unchanged official hidden activity appearance weights and lottery timing remain unverified.",
+    "Native C63 energy list and C64-C68 shop/camp/incense UI; full same-IPA gameplay regression.",
+    "Remaining ordinary gameplay, official-save-copy import and later original-style editor."
+  ]
+}
