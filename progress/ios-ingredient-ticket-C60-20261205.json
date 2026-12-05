@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 60,
+  "installed": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137201941,
+    "ipaSha256": "2b36291926c2cf60af39d0b57be058a91c2788e43f65237071f981f8f66d75e1",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 131,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1234,
+      "seconds": 125.825
+    },
+    "ios": {
+      "passed": 60,
+      "seconds": 11.709
+    },
+    "newIngredientTicketTests": 15
+  },
+  "sourcePins": {
+    "count": 322,
+    "unchangedAfterTestsAndBuild": true
+  },
+  "nativeContract": {
+    "originalRequestFields": [
+      "udVer",
+      "id",
+      "cnt",
+      "tzof",
+      "stzof"
+    ],
+    "ingredientTicketItemType": 17,
+    "originalClientRewardPopupUsesBeforeAfterInventory": true,
+    "responseFullUdRetained": true,
+    "nativeSmallQuantity10Types2": true,
+    "nativeMediumQuantity30Types3": true,
+    "nativeLargeQuantity100Types4": true,
+    "eligibilityUsesNativeInventoryRecordPresenceIncludingZeroCount": true,
+    "cookedRecipesAndFutureFoodsExcluded": true
+  },
+  "localDrawPolicy": {
+    "name": "local-native-ingredient-ticket-uniform-balanced-v1",
+    "uniformWithoutReplacementWithinEachTicket": true,
+    "balancedIntegerAllocation": true,
+    "exactNativeMasterTotalAndTypeLimit": true,
+    "persistentWorldSeed": true,
+    "atomicDebitCreditHistoryAndJournalReceipt": true,
+    "checkpointBoundRetryDoesNotReroll": true,
+    "officialServerRandomWeightsVerified": false
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 60,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "nativePointShopPurchaseAndIngredientTicketUse": true,
+      "originalMasterTotal": 10,
+      "originalMasterTypeLimitObserved": 2,
+      "onlyKnownOpenIngredients": true,
+      "originalBeforeAfterInventoryResponseShape": true,
+      "all520PanelsAnd21HistoriesPreserved": true,
+      "pairedSourceUnchanged": true,
+      "independentColdRestart": false,
+      "oldRequestsNeverRerollOrDoubleGrant": false,
+      "resourcePresetNotRefilled": true,
+      "nativeUiVerified": false,
+      "officialRandomProbabilitiesVerified": false,
+      "qaSerializationFailureRecoveredWithoutRepeatingGameplay": true
+    },
+    "cold": {
+      "candidate": 60,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "nativePointShopPurchaseAndIngredientTicketUse": true,
+      "originalMasterTotal": 10,
+      "originalMasterTypeLimitObserved": 2,
+      "onlyKnownOpenIngredients": true,
+      "originalBeforeAfterInventoryResponseShape": true,
+      "all520PanelsAnd21HistoriesPreserved": true,
+      "pairedSourceUnchanged": true,
+      "independentColdRestart": true,
+      "oldRequestsNeverRerollOrDoubleGrant": true,
+      "resourcePresetNotRefilled": true,
+      "nativeUiVerified": false,
+      "officialRandomProbabilitiesVerified": false
+    }
+  },
+  "qaNote": "A sqlite3.Row serialization error occurred only after first-phase gameplay assertions; exact expectations were recovered from its durable receipts without redoing purchase/use or restoring the pair, then cold retry passed.",
+  "ownUpdate": {
+    "candidate": 60,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeStorage": {
+    "first": {
+      "candidate": 60,
+      "phase": "first",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "all520Panels21HistoriesAndEveryExistingWorldTablePreserved": true,
+      "onlyEmptyNewIngredientReceiptTableAdded": true,
+      "resourcePresetNotRepeated": true,
+      "diamonds49999AndPriorOtherResourceTargetsPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNew400Or503": true,
+      "freshRuntimeReportMatchesIncrementedBoot": true,
+      "fullProcessColdRestart": false,
+      "nativeIngredientTicketUseUiVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 60,
+      "phase": "cold",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "all520Panels21HistoriesAndEveryExistingWorldTablePreserved": true,
+      "onlyEmptyNewIngredientReceiptTableAdded": false,
+      "resourcePresetNotRepeated": true,
+      "diamonds49999AndPriorOtherResourceTargetsPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNew400Or503": true,
+      "freshRuntimeReportMatchesIncrementedBoot": true,
+      "fullProcessColdRestart": true,
+      "nativeIngredientTicketUseUiVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "nativeOriginalTitleObservedAfterCold": true,
+  "nativeIngredientTicketResultPopupVerified": false,
+  "earlierC59ResourcesAndEveryExistingPanelAndHistoryPreserved": true,
+  "backgroundObservation": {
+    "candidate": 59,
+    "scope": "native-title-background-resume-only",
+    "observedBackgroundSeconds": 285.49,
+    "titleResumeObserved": true,
+    "localHttpStatus": 200,
+    "healthElapsedSeconds": 0.018562083365395665,
+    "sameProcessLifecycleObserved": true,
+    "gameplayRequestCountBefore": 2183,
+    "gameplayRequestCountAfter": 2183,
+    "noNew400Or503": true,
+    "nativeCampResumeVerified": false,
+    "reportedBackgroundErrorRootCauseConfirmed": false,
+    "reportedBackgroundErrorFixed": false,
+    "coordinateControlStillUnavailable": true,
+    "savedDataOrClockEdited": false,
+    "gameplayRequestsRetried": false
+  },
+  "pending": [
+    "Actual native point-shop to ingredient-ticket reward-popup operation; Mac HTTP proof is separate.",
+    "Reproduce reported long-background network failure from camp and identify its native request failure; title-only health is insufficient.",
+    "Native manual first/second pending-camp research and all3 sleep-type/date controls.",
+    "First Settings blank notice, weekly event effects, remaining full-gameplay ledger, official-save-copy interface and later editing interface."
+  ],
+  "originalAppAccessed": false,
+  "saveOrOriginalBinariesPublished": false
+}

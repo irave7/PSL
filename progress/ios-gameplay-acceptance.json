@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 59,
+  "installedCandidate": 60,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 59,
+  "candidateUnderVerification": 60,
   "apkBaselineCases": 114,
   "counts": {
     "pending": 165,
-    "partial": 63
+    "partial": 64
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4099,9 +4099,9 @@
     {
       "id": "D075",
       "group": "requested_options",
-      "title": "合法安全滿值",
+      "title": "指定資源與原版整數邊界",
       "operation": "逐項讀Master與原生規則後提升等級／錢包／鍋量",
-      "expected": "達目前合法上限，不用IntMax、不超原生顯示範圍",
+      "expected": "依C59指定數量，不溢位、不隨重啟補回；原版付費與免費鑽石欄位各自處理。",
       "iosStatus": "pending",
       "checks": {
         "原版介面完成": "pending",
@@ -4153,9 +4153,9 @@
     {
       "id": "D078",
       "group": "requested_options",
-      "title": "永久露營券實際效果",
+      "title": "露營券有限期限使用與到期",
       "operation": "啟用→幫忙／容量／料理／研究→重開",
-      "expected": "實際效果生效，非只顯示標籤，不疊乘重複",
+      "expected": "依正常露營券期限、容量和幫忙效果處理；永久常駐要求已由使用者取消。",
       "iosStatus": "pending",
       "checks": {
         "原版介面完成": "pending",
@@ -4166,7 +4166,8 @@
         "素材與排版": "pending"
       },
       "evidence": [],
-      "phase": "after-normal-gameplay"
+      "phase": "after-normal-gameplay",
+      "note": "保留普通遊玩露營券驗收；不再以永久常駐為交付條件。"
     },
     {
       "id": "D079",
@@ -4717,7 +4718,7 @@
       "evidence": [
         "ios-disguise-C48-20261205.json"
       ],
-      "note": "C48已簽名但未安裝；1152服務／56iOS及精確簽名副本驗證通過。10%大成功是本機策略，官方隱藏機率未恢復；同秒研究／發動邊界仍明確守衛，原版動畫待驗。"
+      "note": "C48已隨後續C60安裝，原版對應操作仍待驗；1152服務／56iOS及精確簽名副本驗證通過。10%大成功是本機策略，官方隱藏機率未恢復；同秒研究／發動邊界仍明確守衛，原版動畫待驗。"
     },
     {
       "id": "D104",
@@ -4737,7 +4738,7 @@
       "evidence": [
         "ios-pending-manual-C49-20261205.json"
       ],
-      "note": "C49簽名137172000bytes，1154服務／57iOS通過，未安裝手機。保留原生Close、堆疊清理及待研究按鈕，只改完成轉場和登錄時自動開始研究路徑；不冒稱藍牙配對。額外沙布蕾純提示去除，實際免費數量保留；顯示需真機驗。"
+      "note": "C49簽名137172000bytes，1154服務／57iOS通過，已隨後續C60安裝，真機完整操作仍待驗。保留原生Close、堆疊清理及待研究按鈕，只改完成轉場和登錄時自動開始研究路徑；不冒稱藍牙配對。額外沙布蕾純提示去除，實際免費數量保留；顯示需真機驗。"
     },
     {
       "id": "D105",
@@ -4757,7 +4758,7 @@
       "evidence": [
         "ios-pending-manual-C49-20261205.json"
       ],
-      "note": "使用者已報告，來源尚未由真機呼叫鏈確定。手機已斷開，未粗略抑制全部通知，也未宣稱修復完成。"
+      "note": "使用者已報告；當前iPhone已連線，鏡像自動點擊不可用。來源尚未由實際呼叫鏈確定，未全面抑制通知或宣稱修復。"
     },
     {
       "id": "D106",
@@ -4897,7 +4898,7 @@
       "evidence": [
         "ios-manual-selection-background-C56-20261205.json"
       ],
-      "note": "使用者回報；短輪未重現。長輪遇Mac鏡像控制故障。C56只讀前景健康診斷已見啟動HTTP200；根因與修復未確認。"
+      "note": "C59真實UIKit背景285.49秒後回到標題，本機健康HTTP200約19ms，遊戲請求數未變；未覆蓋營地返回及後續操作，根因和修復仍未確認。"
     },
     {
       "id": "D113",
@@ -4918,6 +4919,26 @@
         "ios-resource-preset-C59-20261205.json"
       ],
       "note": "C59真機單次資源設定與配對存檔保留已核對；Mac簽名包購買/使用/獨立重啟通過。原版商店新餘額顯示與全部道具真機使用仍待。鑽石9999及點數50000上限判讀已撤回。"
+    },
+    {
+      "id": "D114",
+      "group": "local_progression",
+      "title": "食材券購買、使用與冷重試",
+      "operation": "普通點數商店購食材券→原版背包使用→獎勵→完整重啟→舊請求重送",
+      "expected": "依原版Master總量及種類數，限已取得且開放的食材；不超包、不扣空券，交易與抽選永久保存。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C60-exact-signed-copy-purchase-use",
+        "取消與條件不足": "partial-C60-capacity-and-insufficient-unit-tests",
+        "重試與中斷恢復": "partial-C60-exact-signed-copy-cold-retry",
+        "冷重啟保存": "partial-C60-exact-signed-copy-cold-and-phone-preservation",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-ingredient-ticket-C60-20261205.json"
+      ],
+      "note": "1234服務/60iOS及精確簽名包購買/使用/獨立重啟通過；真機覆蓋及舊資料保存核對。原版食材券結果彈窗仍待實際點擊；抽選概率明列本機策略，非官方已核實值。"
     }
   ],
   "routeInventory": {
