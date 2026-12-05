@@ -1,38 +1,31 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
-  "candidate": "C89r1",
-  "installed": true,
+  "date": "2026-12-06",
+  "platform": "ios",
+  "installedCandidate": "C91r1",
   "fullGameAccepted": false,
-  "macTests": {
-    "backend": 1527,
-    "ios": 197
+  "tests": {
+    "backend": 1536,
+    "ios": 199,
+    "socialAndProfileFocused": 32
   },
-  "nativeObserved": [
-    "research-notes-100-percent",
-    "notes-cold-reopen",
-    "dish-and-tip-detail-return",
-    "notes-read-flags-cold-persist",
-    "camp-and-background-help-after-update"
-  ],
-  "actualSaveAudited": {
-    "all81RecipesNativeLevel70": true,
-    "nativeLevelInCookingSelectionVisualVerified": false,
-    "historyWalletInventoryTeamAndPanelsPreserved": true,
-    "oneTimePresetReceipt": true
+  "nativeVerified": {
+    "sixSharingSwitches": true,
+    "settingsSaveAndReopen": true,
+    "mixedSettingsColdRetention": true,
+    "originalPreferencesRestored": true,
+    "unacquiredFriendshipMedalDetailsAndReturn": true
   },
-  "medalRead": {
-    "nativeWireContractVerified": true,
-    "explicitQaFirstAndColdPassed": true,
-    "fullNativeGameplayVerified": false
+  "scope": {
+    "socialRealm": "independent-empty",
+    "officialAppTouched": false
   },
   "pending": [
-    "detail-entry-all-field-live-refresh",
-    "recipe-level-in-cooking-ui-visual-check",
-    "friendship-medals-and-toggles",
+    "all-friendship-medals-and-related-features",
+    "detail-editor-live-refresh-completion",
     "tool-shop",
-    "whole-game-regression",
-    "universal-unlocked-save-code"
+    "recipe-level-native-visual-check",
+    "remaining-gameplay-checklist"
   ],
-  "publishedContent": "sanitized-progress-only"
+  "publication": "sanitized-progress-only"
 }
