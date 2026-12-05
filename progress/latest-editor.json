@@ -1,18 +1,28 @@
 {
+  "schemaVersion": 1,
   "date": "2026-12-05",
-  "preparedCandidate": "C85r2",
-  "installedCandidate": "C85r2",
+  "candidate": "C87r2",
+  "installed": true,
   "fullGameAccepted": false,
-  "nativeUiAccepted": false,
-  "backendTests": 1508,
-  "iosTests": 183,
-  "nativeEditorTestsIncluded": 25,
-  "signedEngineFirstAndColdPassed": true,
-  "unchangedEngineAndEntryVerified": true,
-  "isolatedFixturesExplicit": true,
-  "saveAndSettingsPreservedOnUpdate": true,
-  "mirrorScreenshotsAvailable": true,
-  "mirrorInputAvailable": false,
-  "shopPending": true,
-  "phoneVerificationPending": true
+  "macTests": {
+    "backend": 1513,
+    "ios": 196
+  },
+  "nativeObserved": [
+    "seed-food-and-subskill-effects-and-repeat-use",
+    "no-second-subskill-confirmation",
+    "original-nature-font-and-first-row-layout",
+    "mint-result-real-selected-nature-and-original-mark",
+    "inventory-count-refresh",
+    "notes-food-berry-dish-details-and-return"
+  ],
+  "pending": [
+    "detail-entry-all-field-live-refresh",
+    "native-final-read-marker-cold-reopen",
+    "notes-full-unlock-and-recipe-levels",
+    "medal-followup",
+    "tool-shop",
+    "whole-game-regression"
+  ],
+  "publishedContent": "sanitized-progress-only"
 }
