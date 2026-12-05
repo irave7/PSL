@@ -158,5 +158,23 @@
   "publication": {
     "sanitizedProgressOnly": true,
     "savesAssetsBinariesMediaIdentifiersDisassemblyIncluded": false
+  },
+  "followupCorrectionC77": {
+    "seedItemType": 34,
+    "incorrectPrototypeType": 36,
+    "nativeFoodSlots": [
+      2,
+      3,
+      4
+    ],
+    "incorrectPrototypeFoodSlots": [
+      1,
+      2,
+      3
+    ],
+    "source": "unchanged original GetItemTypes and whole food-helper ARM64 execution",
+    "phoneAffected": false,
+    "prototypeWasDisabled": true,
+    "report": "ios-editor-shop-C77-20261205.json"
   }
 }

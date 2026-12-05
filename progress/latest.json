@@ -5037,9 +5037,38 @@
       "signedCampIndependentColdVerified": true,
       "phoneChanged": false,
       "fullGameAccepted": false
+    },
+    "editorShopC77": {
+      "document": "progress/ios-editor-shop-C77-20261205.json",
+      "sourceStage": "Mac-only; not built or installed",
+      "backendPassed": 1412,
+      "iosPassed": 115,
+      "shopFocusedPassed": 9,
+      "priceEachDiamonds": 100,
+      "dailyLimit": null,
+      "monthlyLimit": null,
+      "lifetimePurchaseLimit": null,
+      "rawSeedItemType": 34,
+      "rawMintItemType": 35,
+      "nativeFoodRequestSlots": [
+        2,
+        3,
+        4
+      ],
+      "sourceRuntimePurchaseUseAndColdVerified": true,
+      "exactSignedRuntimeVerified": false,
+      "originalPickerAndLabelsIntegrated": false,
+      "enabledOnPhone": false
+    },
+    "diamondPackagePurchaseUi": {
+      "originalPackageListRequested": true,
+      "restorePurchasesEntryRetained": true,
+      "localCreditInsteadOfApplePayment": true,
+      "nativeUiIntegrated": false,
+      "status": "diagnosis-in-progress"
     }
   },
-  "next": "Finish original native nature/subskill/ingredient selector, mint modification marker and shop entries; premium shop/trial visual checks; review NID Mac WIP; then same-IPA normal gameplay regression and official-save-copy interface. Main skills remain unchanged.",
+  "next": "Finish original native editor item labels, partner/attribute picker and mint mark; restore original diamond product list and local package credit, retaining Restore; review NID Mac WIP and then same-IPA full normal gameplay regression. Installed and latest signed remain C75.",
   "onlineResources": {
     "platform": "android",
     "resourceRelease": "android-resources-3.10.0-c44-v1",

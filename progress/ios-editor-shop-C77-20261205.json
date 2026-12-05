@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "sourceStage": "C77-Mac-only",
+  "installedCandidate": 75,
+  "latestSignedCandidate": 75,
+  "newIpaBuilt": false,
+  "newIpaInstalled": false,
+  "fullGameAccepted": false,
+  "tests": {
+    "backend": {
+      "passed": 1412,
+      "seconds": 149.959
+    },
+    "ios": {
+      "passed": 115,
+      "seconds": 40.319
+    },
+    "shopFocused": {
+      "passed": 9,
+      "seconds": 0.964
+    }
+  },
+  "shop": {
+    "products": [
+      "inspiration-seed",
+      "nature-mint"
+    ],
+    "currency": "diamonds",
+    "priceEach": 100,
+    "dailyLimit": null,
+    "monthlyLimit": null,
+    "lifetimePurchaseLimit": null,
+    "originalBagWalletAndNumericCeilingsRetained": true,
+    "rawSeedItemType": 34,
+    "rawMintItemType": 35,
+    "exTicketType36Unchanged": true,
+    "originalNativeCatalogueOverlay": true,
+    "overlayAtomicAndColdIdempotent": true,
+    "reservedIdConflictsAndChangedOverlayRejected": true,
+    "originalMasterUntouched": true,
+    "nativeMasterOtherOriginalTablesUnchanged": true,
+    "nativeUiMintOwnershipLimitAdapted": true,
+    "purchaseDisplayCounterSaturatesWithoutImposingLifetimeQuota": true,
+    "realBilling": false,
+    "purchaseUseAndColdSourceHttp": {
+      "phase": "first",
+      "currentSourceRuntime": true,
+      "signedC75DataFixture": true,
+      "exactSignedRuntime": false,
+      "originalUiVerified": false,
+      "partners": 513,
+      "shopPurchaseAndActualSeedMintUse": true,
+      "nativeCatalogueOverlayPresent": true,
+      "coldVerified": false,
+      "oldTransactionsReplayOnce": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "remoteFetchForbidden": true
+    },
+    "independentColdSourceHttp": {
+      "phase": "cold",
+      "currentSourceRuntime": true,
+      "signedC75DataFixture": true,
+      "exactSignedRuntime": false,
+      "originalUiVerified": false,
+      "partners": 513,
+      "shopPurchaseAndActualSeedMintUse": true,
+      "nativeCatalogueOverlayPresent": true,
+      "coldVerified": true,
+      "oldTransactionsReplayOnce": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "remoteFetchForbidden": true
+    },
+    "originalNamesAndPickerUiIntegrated": false,
+    "enabledOnPhone": false
+  },
+  "corrections": {
+    "priorStage": "C76-disabled-prototype",
+    "seedTypeWasWrong": true,
+    "correctSeedType": 34,
+    "type36IsExTicket": true,
+    "foodSlotInferenceWasIncomplete": true,
+    "correctFoodRequestSlots": [
+      2,
+      3,
+      4
+    ],
+    "subskillRequestSlots": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "unchangedNativeFoodHelperExecuted": true,
+    "unchangedNativeItemTypeGettersExecuted": true,
+    "phoneSaveAndInventoryAffected": false,
+    "customEditorRoutesExplicitlyRegistered": true,
+    "arbitraryCustomRoutesStillRejected": true
+  },
+  "diamondPackageUi": {
+    "userReportedOnlyRestoreVisible": true,
+    "keepOriginalProductList": true,
+    "keepRestorePurchasesEntry": true,
+    "localCreditInsteadOfApplePayment": true,
+    "implemented": false
+  },
+  "limitations": [
+    "Source-runtime integration uses explicit existing-C75-package-data and deny-fetch fixtures; not exact-signed runtime or native UI",
+    "Original editor selection UI and item labels are still being integrated",
+    "Normal host keeps manual editor disabled; no new phone installation",
+    "Full same-IPA gameplay acceptance remains incomplete"
+  ],
+  "publication": {
+    "sanitizedProgressOnly": true
+  }
+}
