@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0-1614",
+  "candidate": 53,
+  "installed": true,
+  "fullGameAccepted": false,
+  "tests": {
+    "sharedService": {
+      "passed": 1198,
+      "seconds": 131.364
+    },
+    "ios": {
+      "passed": 59,
+      "seconds": 9.859
+    },
+    "focusedCore": {
+      "passed": 46,
+      "seconds": 0.503
+    },
+    "iosSourceExactlyUnchangedSinceC52": true
+  },
+  "signedAudit": {
+    "ipaBytes": 137186922,
+    "ipaSha256": "e6fb879c7d9dc516af82d27de47726689daab7d2aec0bf070e24018f252bf039",
+    "serviceModulesVerified": 128,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "signedAndStrictlyVerified": true,
+    "zipMatchesSignedTree": true
+  },
+  "frozenSourcePinsVerified": 308,
+  "packagedRuntime": {
+    "first": {
+      "candidate": 53,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "pairedSourceUnchanged": true,
+      "nativeWeeklyTwoRewardsAtomic": true,
+      "virtualDiamondPackExactContents": true,
+      "independentEmptySocialRealm": true,
+      "noOfficialFriendsOrRewardsFabricated": true,
+      "all520PanelsAnd21HistoriesPreserved": true,
+      "coldOldRetryNoRepeatedGrant": false,
+      "nativeUiVerified": false
+    },
+    "cold": {
+      "candidate": 53,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "pairedSourceUnchanged": true,
+      "nativeWeeklyTwoRewardsAtomic": true,
+      "virtualDiamondPackExactContents": true,
+      "independentEmptySocialRealm": true,
+      "noOfficialFriendsOrRewardsFabricated": true,
+      "all520PanelsAnd21HistoriesPreserved": true,
+      "coldOldRetryNoRepeatedGrant": true,
+      "nativeUiVerified": false
+    }
+  },
+  "ownUpdate": {
+    "candidate": 53,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeClaimAndPurchase": {
+    "candidate": 51,
+    "nativeWeeklyTwoRewardsVerified": true,
+    "exactShards170AndClusterS1": true,
+    "nativePurchasePack1Verified": true,
+    "exactWallet3860To3260": true,
+    "bonusRemaining3To2": true,
+    "contents": {
+      "pokeBiscuit": 8,
+      "energyPillow": 1,
+      "helperWhistle": 1,
+      "clusterM": 1
+    },
+    "sourcePanels520AndHistories21TeamsRecipesPreserved": true,
+    "socialUpdateSucceeded": true,
+    "socialFriendListStillFailedReason": "invalid_social_friend_list_type",
+    "fullGameAccepted": false
+  },
+  "native": {
+    "first": {
+      "candidate": 53,
+      "phase": "first",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "nativeCampAndSocialEmptyPageObserved": true,
+      "nativeFriendTabsObserved": true,
+      "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+      "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+      "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+      "noNewHttp400Or503": true,
+      "fullProcessColdRestart": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 53,
+      "phase": "cold",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "nativeCampAndSocialEmptyPageObserved": true,
+      "nativeFriendTabsObserved": true,
+      "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+      "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+      "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+      "noNewHttp400Or503": true,
+      "fullProcessColdRestart": true,
+      "fullGameAccepted": false
+    }
+  },
+  "implementation": {
+    "weekly": "original current assignment IDs, thresholds and assigned incense; atomic rewards and durable retry receipt",
+    "diamondShop": "original ordinary items and expanded packs, stored month/event counts, free-first independent wallet policy, capacity gates and atomic receipt",
+    "social": "independent empty realm only; original flags1/2/4 and combined7; first-entry informational flag90 without rewards",
+    "nativeStartup": "all8 current manual-research adaptations checked by the same callable guard on Mac and iOS"
+  },
+  "retainedFailures": [
+    {
+      "candidate": 50,
+      "stage": "native startup",
+      "reason": "stale guard expected old immediate-research finish bytes",
+      "saveReset": false
+    },
+    {
+      "candidate": 51,
+      "stage": "native social friend list",
+      "reason": "flags enum misread as zero-based tab index",
+      "saveReset": false
+    },
+    {
+      "candidate": 52,
+      "stage": "native social first explanation",
+      "reason": "informational tutorial90 not implemented",
+      "saveReset": false
+    }
+  ],
+  "harnessCorrections": [
+    "C50 first signed QA gameplay passed, but cleanup called close_server with a second argument. Cleanup corrected; same paired state cold replay passed, no reset.",
+    "Initial private copy destination collided with devicectl JSON-output log. Re-copied to distinct body path; no app writes."
+  ],
+  "pending": [
+    "EX weekly mission claims",
+    "Other event products/month boundaries, full-bag/insufficient native UI branches",
+    "Social sharing preferences, official/local peer exchange and future populated-realm migration",
+    "Manual sleep three equal sections and original sleep-type colors",
+    "Manual pending-camp flow/source display native regression",
+    "First Settings blank notice and weekly event effects",
+    "Remaining full gameplay and final same-IPA acceptance"
+  ],
+  "phonePaused": false,
+  "googleHealthDeferred": true,
+  "officialAppAccessed": false,
+  "originalSaveOrMediaPublished": false
+}

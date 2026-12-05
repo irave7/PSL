@@ -40,7 +40,7 @@
     "helperVerifiedOnPhone": true,
     "macPreparationComplete": true,
     "embeddedRuntimeProbeCompiled": true,
-    "phoneConnectionDeferred": true,
+    "phoneConnectionDeferred": false,
     "selectedStaticDeclarationClassesMatched": 11,
     "iosNativeIntegrationVerified": false,
     "iosSaveCompatibilityVerified": false,
@@ -54,10 +54,10 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-pending-manual-C49-20261205.md",
+    "progressDocument": "progress/ios-core-claims-shop-social-C53-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
-    "phoneCurrentlyRequired": false,
+    "phoneCurrentlyRequired": true,
     "privateOriginalUiIntegrationIpaBuilt": true,
     "originalUiIntegrationExecuted": true,
     "playableGame": false,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 47,
+      "candidate": 53,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137164210,
-      "ipaSha256": "0bbf641b7cbb3d16dbff9c0700fec46eeb1f01e17a0b5fce493565c77ca5ba6c",
+      "ipaBytes": 137186922,
+      "ipaSha256": "e6fb879c7d9dc516af82d27de47726689daab7d2aec0bf070e24018f252bf039",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 121,
+      "serviceModulesVerified": 128,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C47 passes1129service/56iOS and exact signed natural double Bad Dreams, independent restart/retry and same rejected pending-Stockpile-bank repair without reset. Own original camp/full cold save verified. Native complex skill animations, remaining217-scenario ledger and final same-IPA regression remain incomplete.",
+      "currentBlock": "C53 installed and normal camp/weekly batch reward/ordinary600-diamond purchase/empty social realm/cold persistence verified;1198 service/59 unchanged iOS checks and exact signed replay pass. Manual layout, pending research native flow, Settings notice, weekly activities, remaining skills and full225-case ledger still incomplete.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -553,9 +553,9 @@
         "Resolve remaining shared gameplay and official-save-copy import"
       ]
     },
-    "phoneOperationsRequireFreshCoordination": true,
+    "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 47,
+      "candidate": 53,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,13 +568,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137164210,
-      "ipaSha256": "0bbf641b7cbb3d16dbff9c0700fec46eeb1f01e17a0b5fce493565c77ca5ba6c",
+      "ipaBytes": 137186922,
+      "ipaSha256": "e6fb879c7d9dc516af82d27de47726689daab7d2aec0bf070e24018f252bf039",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 121,
+      "serviceModulesVerified": 128,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 49,
+      "candidate": 53,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,13 +599,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137172000,
-      "ipaSha256": "ceb091e6e1ed68f2012a156452b7199ba92467cd2bdd62f0144fdebeee26de05",
+      "ipaBytes": 137186922,
+      "ipaSha256": "e6fb879c7d9dc516af82d27de47726689daab7d2aec0bf070e24018f252bf039",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 124,
+      "serviceModulesVerified": 128,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -616,9 +616,9 @@
       "nativeResourceTransportLinked": true,
       "downloadableResourceIndexConfigured": true
     },
-    "latestSignedCandidateInstalled": false,
-    "latestSignedCandidate": 49,
-    "installedCandidate": 47,
+    "latestSignedCandidateInstalled": true,
+    "latestSignedCandidate": 53,
+    "installedCandidate": 53,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -993,7 +993,7 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 47,
+      "candidate": 53,
       "localServiceReady": true,
       "errorCode": 0,
       "localPartners": 520,
@@ -1013,7 +1013,7 @@
       "officialAppOperated": false,
       "androidOperated": false,
       "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C47 own-only install and full cold camp185520 preserve all520panels,21histories,inventories,teams,recipes,stock,identity,skill receipts/help claims/mirrors/bonus rows. All10 pre-upgrade forecast identities/times/items/raw hits retained. No new400/503. Exact signed paired-copy natural double Bad Dreams strength and non-Dark energy loss pass; first candidate was rejected for an unexecuted Stockpile bank boot read. Final signed runtime reopens the exact failed save without reset, retaining both pending plans. Native Bad Dreams/Stockpile animations and full gameplay remain pending.",
+      "verificationScope": "C53 independent camp202941, earlier native two weekly rewards and600-diamond pack preserved exactly, original empty social page/friend and waiting tabs/back; full-process cold re-entry confirms no repeated first-visit notice, rewards or charge. All paired updates preserve data. Full game remains incomplete.",
       "originalFavoriteColdRestartVerified": true,
       "normalCandyGrowthAndColdRestartVerified": true,
       "energyPillowAndColdRestartVerified": true,
@@ -1031,7 +1031,56 @@
       "nativeStockpileModelObserved": true,
       "nativeStockpileActivationObserved": false,
       "nativeOrdinaryDrifblimBerryPickupAndColdVerifiedCandidate": 46,
-      "nativeBadDreamsAnimationVerified": false
+      "nativeBadDreamsAnimationVerified": false,
+      "historicalEvidenceRetained": true,
+      "latestNativeEvidence": {
+        "first": {
+          "candidate": 53,
+          "phase": "first",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "nativeCampAndSocialEmptyPageObserved": true,
+          "nativeFriendTabsObserved": true,
+          "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+          "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+          "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+          "noNewHttp400Or503": true,
+          "fullProcessColdRestart": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 53,
+          "phase": "cold",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "nativeCampAndSocialEmptyPageObserved": true,
+          "nativeFriendTabsObserved": true,
+          "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+          "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+          "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+          "noNewHttp400Or503": true,
+          "fullProcessColdRestart": true,
+          "fullGameAccepted": false
+        }
+      },
+      "nativeWeeklyClaimAndDiamondPurchase": {
+        "candidate": 51,
+        "nativeWeeklyTwoRewardsVerified": true,
+        "exactShards170AndClusterS1": true,
+        "nativePurchasePack1Verified": true,
+        "exactWallet3860To3260": true,
+        "bonusRemaining3To2": true,
+        "contents": {
+          "pokeBiscuit": 8,
+          "energyPillow": 1,
+          "helperWhistle": 1,
+          "clusterM": 1
+        },
+        "sourcePanels520AndHistories21TeamsRecipesPreserved": true,
+        "socialUpdateSucceeded": true,
+        "socialFriendListStillFailedReason": "invalid_social_friend_list_type",
+        "fullGameAccepted": false
+      }
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1060,14 +1109,14 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 221,
+      "scenarios": 225,
       "apkReferenceTopics": 114,
-      "additionalBranches": 107,
+      "additionalBranches": 111,
       "pending": 164,
-      "partial": 57,
+      "partial": 61,
       "fullGameAccepted": false
     },
-    "lastNativeGameplayVerifiedCandidate": 47,
+    "lastNativeGameplayVerifiedCandidate": 53,
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -1174,36 +1223,45 @@
       }
     },
     "previousNativeGameplayMilestone": {
-      "candidate": 21,
+      "candidate": 47,
       "localServiceReady": true,
       "errorCode": 0,
-      "localPartners": 518,
-      "originalTitleAndLoginObserved": true,
-      "priorDatabaseNullReferenceResolved": true,
-      "firstDownloadPromptMb": 1177.6,
-      "remainingDownloadAfterUpdateMb": 1123.8,
-      "firstDownloadCompleted": true,
-      "campReached": true,
-      "ownWorldAndHelpPreserved": true,
-      "nativeCacheMigrationTablesPreserved": 11,
+      "localPartners": 520,
+      "sleepHistoryRows": 21,
+      "originalCampAndMenusObserved": true,
+      "originalManualTimeFormObserved": true,
+      "firstUseTypePreferenceCrashFixed": true,
+      "allThreeNativeTypeChoicesCorrectlySelected": true,
+      "selectionRememberedAcrossUpdateAndProcessRestart": true,
+      "pairedWorldAndHelpPreservedOnUpdate": true,
+      "fullGameAccepted": false,
+      "firstNativeManualResearchEvidenceCandidate": 26,
+      "secondNativeManualResearchVerified": true,
+      "secondNativeManualResearchExecutedCandidate": 32,
+      "newResearchPhotoPersistenceVerified": true,
+      "completeRestartAfterNewResearchVerified": true,
       "officialAppOperated": false,
       "androidOperated": false,
-      "sharedBackendTestsPreviouslyPassed": 941,
-      "iosUnitTestsPassed": 43,
-      "boxReached": true,
-      "boxCount": 518,
-      "requestedCaptainRibbonAvatarShownAfterColdRestart": true,
-      "nativeOrdinaryAvatarSubmissionCompleted": true,
-      "finalRelatedTestsPassed": 37,
-      "fullGameAccepted": false,
-      "requestedAvatarApplicationScope": "Pinned original captain 2000-hour ribbon, saved via profile protocol on stopped owned-world copy; original UI display confirmed after cold restart. Native picker scrolling remains a tool limitation.",
-      "remainingScope": "207-scenario detailed iOS ledger; candidate 25 original custom research and background calls remain unverified on phone.",
-      "scope": "Last observed original iPhone gameplay: candidate 21. Candidate 25 is installed but not launched; Mac and iPhone manual unlock is pending.",
-      "fiveMemberTeamSwitchObserved": true,
-      "manualCookingObserved": {
-        "ingredientUsed": 7,
-        "energyAdded": 1587
-      }
+      "researchPhotoCacheRebuildVerified": true,
+      "verificationScope": "C47 own-only install and full cold camp185520 preserve all520panels,21histories,inventories,teams,recipes,stock,identity,skill receipts/help claims/mirrors/bonus rows. All10 pre-upgrade forecast identities/times/items/raw hits retained. No new400/503. Exact signed paired-copy natural double Bad Dreams strength and non-Dark energy loss pass; first candidate was rejected for an unexecuted Stockpile bank boot read. Final signed runtime reopens the exact failed save without reset, retaining both pending plans. Native Bad Dreams/Stockpile animations and full gameplay remain pending.",
+      "originalFavoriteColdRestartVerified": true,
+      "normalCandyGrowthAndColdRestartVerified": true,
+      "energyPillowAndColdRestartVerified": true,
+      "candyConversionAndColdRestartVerified": true,
+      "dreamClusterSAndColdRestartVerified": true,
+      "dailyGiftClaimVerified": false,
+      "thirdDailyManualRejectionVerified": true,
+      "existingHistoryPhotoColdRestartVerifiedCandidate": 38,
+      "newMeasuredSoundGraphNativeUiVerified": false,
+      "nativeCampCandyAndColdRestartVerifiedCandidate": 38,
+      "nativeTeamRoundTripWithCandyMarkerVerified": true,
+      "newHealingWaveNativeUiVerified": true,
+      "nativeNaturalStrengthSkillVerifiedCandidate": 43,
+      "nativeSameLevelFourSourceBerryQueueVerifiedCandidate": 44,
+      "nativeStockpileModelObserved": true,
+      "nativeStockpileActivationObserved": false,
+      "nativeOrdinaryDrifblimBerryPickupAndColdVerifiedCandidate": 46,
+      "nativeBadDreamsAnimationVerified": false
     },
     "manualSleepResearch": {
       "candidate": 33,
@@ -1434,7 +1492,9 @@
           "First Settings blank notification: cause not established, no indiscriminate popup suppression",
           "Weekly events: official and Master schedules checked, effects/encounters/missions not enabled yet",
           "Complete gameplay acceptance remains unfinished"
-        ]
+        ],
+        "codeIncludedInInstalledCandidate": 53,
+        "nativeCampReturnAndPendingEntryVerified": false
       }
     },
     "updated": "2026-12-05",
@@ -3069,8 +3129,8 @@
       },
       "nativeAnimationVerified": false
     },
-    "nativeValidationPaused": true,
-    "nativeValidationResumeCondition": "User reconnects iPhone and resumes independent PSLocal testing.",
+    "nativeValidationPaused": false,
+    "nativeValidationResumeCondition": "User reconnected, locked iPhone and authorized own PSLocal autonomous testing; same-session validation resumed.",
     "disguise": {
       "candidate": 48,
       "installed": false,
@@ -3142,7 +3202,8 @@
         "Native ordinary/critical animation and displayed quantities",
         "Same-second critical activation/research-reward boundary remains explicitly guarded",
         "Remaining complete gameplay and final same-IPA regression"
-      ]
+      ],
+      "codeIncludedInInstalledCandidate": 53
     },
     "settingsBlankNotice": {
       "status": "reported-pending-cause-identification",
@@ -3155,13 +3216,123 @@
       "officialSource": "https://www.pokemonsleep.net/zh/news/343537393639393336363036363931333333/",
       "overlapAndSleepStartSnapshotRequired": true,
       "unknownOfficialEncounterOddsInvented": false
+    },
+    "coreClaimsShopSocial": {
+      "candidate": 53,
+      "document": "progress/ios-core-claims-shop-social-C53-20261205.md",
+      "tests": {
+        "sharedService": {
+          "passed": 1198,
+          "seconds": 131.364
+        },
+        "ios": {
+          "passed": 59,
+          "seconds": 9.859
+        },
+        "focusedCore": {
+          "passed": 46,
+          "seconds": 0.503
+        },
+        "iosSourceExactlyUnchangedSinceC52": true
+      },
+      "packagedRuntime": {
+        "first": {
+          "candidate": 53,
+          "phase": "first",
+          "exactSignedRuntime": true,
+          "explicitMacResourceFixture": true,
+          "pairedSourceUnchanged": true,
+          "nativeWeeklyTwoRewardsAtomic": true,
+          "virtualDiamondPackExactContents": true,
+          "independentEmptySocialRealm": true,
+          "noOfficialFriendsOrRewardsFabricated": true,
+          "all520PanelsAnd21HistoriesPreserved": true,
+          "coldOldRetryNoRepeatedGrant": false,
+          "nativeUiVerified": false
+        },
+        "cold": {
+          "candidate": 53,
+          "phase": "cold",
+          "exactSignedRuntime": true,
+          "explicitMacResourceFixture": true,
+          "pairedSourceUnchanged": true,
+          "nativeWeeklyTwoRewardsAtomic": true,
+          "virtualDiamondPackExactContents": true,
+          "independentEmptySocialRealm": true,
+          "noOfficialFriendsOrRewardsFabricated": true,
+          "all520PanelsAnd21HistoriesPreserved": true,
+          "coldOldRetryNoRepeatedGrant": true,
+          "nativeUiVerified": false
+        }
+      },
+      "native": {
+        "first": {
+          "candidate": 53,
+          "phase": "first",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "nativeCampAndSocialEmptyPageObserved": true,
+          "nativeFriendTabsObserved": true,
+          "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+          "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+          "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+          "noNewHttp400Or503": true,
+          "fullProcessColdRestart": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 53,
+          "phase": "cold",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "nativeCampAndSocialEmptyPageObserved": true,
+          "nativeFriendTabsObserved": true,
+          "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+          "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+          "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+          "noNewHttp400Or503": true,
+          "fullProcessColdRestart": true,
+          "fullGameAccepted": false
+        }
+      },
+      "nativeClaimAndPurchase": {
+        "candidate": 51,
+        "nativeWeeklyTwoRewardsVerified": true,
+        "exactShards170AndClusterS1": true,
+        "nativePurchasePack1Verified": true,
+        "exactWallet3860To3260": true,
+        "bonusRemaining3To2": true,
+        "contents": {
+          "pokeBiscuit": 8,
+          "energyPillow": 1,
+          "helperWhistle": 1,
+          "clusterM": 1
+        },
+        "sourcePanels520AndHistories21TeamsRecipesPreserved": true,
+        "socialUpdateSucceeded": true,
+        "socialFriendListStillFailedReason": "invalid_social_friend_list_type",
+        "fullGameAccepted": false
+      },
+      "independentEmptySocialOnly": true,
+      "officialFriendsConnected": false,
+      "firstVisitInformationalFlag90": true,
+      "pending": [
+        "EX weekly mission claims",
+        "Other event products/month boundaries, full-bag/insufficient native UI branches",
+        "Social sharing preferences, official/local peer exchange and future populated-realm migration",
+        "Manual sleep three equal sections and original sleep-type colors",
+        "Manual pending-camp flow/source display native regression",
+        "First Settings blank notice and weekly event effects",
+        "Remaining full gameplay and final same-IPA acceptance"
+      ],
+      "fullGameAccepted": false
     }
   },
   "next": [
-    "Mac-only while iPhone disconnected. C49 signed/1154 service/57 iOS/exact paired-copy pending first and second research plus independent cold/retries passed; native camp-return/bottom-right/Plus+ display and obsolete-notice removal still unverified.",
-    "Identify first Settings blank notice and fully integrate versioned weekly events including Skills Week and overlapping New Moon; preserve sleep-start event snapshots and explicit unknown odds.",
-    "Resume native only after user reconnection. Phone remains C47; verify pending-research flow and missing skill animations, natural Stockpile bank/release/cold, audio, daily gift and all221 ledger scenarios (57 partial/164 pending). Final full regression must use same delivered IPA.",
-    "Keep original-save-copy and future numerical/item editing interfaces; complete normal gameplay before later requested maxima/permanent local options."
+    "Continue manual sleep form three evenly spaced sections with original sleep-type colors; verify saved pending research/camp entry/Plus+ display on own iPhone.",
+    "Investigate first Settings blank notice and complete versioned weekly event effects and remaining normal gameplay.",
+    "C53 native ordinary weekly rewards and600-diamond pack/cold preservation plus independent empty social entry/tabs verified. Other event products/month boundaries, native capacity errors, EX claims, sharing preferences/populated social realm and remaining225-case ledger still pending.61 partial/164 pending; same-IPA final regression required.",
+    "Google Health deferred to later cheat/editor work. Keep original-save-copy and numerical/item interfaces; normal gameplay precedes requested maxima/permanent local options."
   ],
   "onlineResources": {
     "platform": "android",

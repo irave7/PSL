@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 47,
-  "lastNativeVerifiedCandidate": 47,
-  "candidateUnderVerification": 49,
+  "installedCandidate": 53,
+  "lastNativeVerifiedCandidate": 53,
+  "candidateUnderVerification": 53,
   "apkBaselineCases": 114,
   "counts": {
     "pending": 164,
-    "partial": 57
+    "partial": 61
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4778,6 +4778,86 @@
         "ios-pending-manual-C49-20261205.json"
       ],
       "note": "已核對12月7日技能週及重疊新月原版資料與公告；完整技能、遭遇權重、任務、入口尚未接入，不因查得排程而冒稱活動正常。未知官方UP數值不捏造。"
+    },
+    {
+      "id": "D107",
+      "group": "local_progression",
+      "title": "每週任務兩項批次領獎及重啟保存",
+      "operation": "原版任務→一併領取兩項→報酬→完整重啟→再看任務",
+      "expected": "170碎片和夢之塊S1各領一次，標記保留、不重發，未達成任務不變。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "partial-C53-native-specified-ordinary-scenario-other-branches-pending",
+        "數值與存檔正確": "pass-C53-native-paired-DB-exact-audit",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C53-exact-signed-copy-independent-process-old-request-replay",
+        "冷重啟保存": "pass-C53-own-iPhone-full-process-restart",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-core-claims-shop-social-C53-20261205.json"
+      ],
+      "note": "C51真機原先-000002已修復，C53保留後再驗；EX任務領獎仍待獨立接入。"
+    },
+    {
+      "id": "D108",
+      "group": "local_progression",
+      "title": "綜合商店鑽石禮包與每月贈品計數",
+      "operation": "原版600鑽禮包→確認→完成→完整重啟→再開商店",
+      "expected": "3860→3260，四種物品按原版表，贈品剩餘3→2，冷啟動保持。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "partial-C53-native-specified-ordinary-scenario-other-branches-pending",
+        "數值與存檔正確": "pass-C53-native-paired-DB-exact-audit",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C53-exact-signed-copy-independent-process-old-request-replay",
+        "冷重啟保存": "pass-C53-own-iPhone-full-process-restart",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-core-claims-shop-social-C53-20261205.json"
+      ],
+      "note": "實際普通禮包已驗；其他活動商品、月界、滿包與不足的全部原版UI仍待驗。真實付款不執行。"
+    },
+    {
+      "id": "D109",
+      "group": "local_progression",
+      "title": "獨立社群頁與好友名單空狀態",
+      "operation": "主選單→社群研究→好友名單→返回→完整重啟",
+      "expected": "原版三名單旗標1/2/4與組合7正常解析，沒有好友時不發假研究或糖果。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "partial-C53-native-specified-ordinary-scenario-other-branches-pending",
+        "數值與存檔正確": "pass-C53-native-paired-DB-exact-audit",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C53-exact-signed-copy-independent-process-old-request-replay",
+        "冷重啟保存": "pass-C53-own-iPhone-full-process-restart",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-core-claims-shop-social-C53-20261205.json"
+      ],
+      "note": "此為獨立空社群範圍，不是官方好友互通；分享設定及未來本地同伴研究另驗。"
+    },
+    {
+      "id": "D110",
+      "group": "persistence_and_isolation",
+      "title": "手動研究轉場與啟動檢查使用一致契約",
+      "operation": "覆蓋安裝→原版標題→營地→完整重啟",
+      "expected": "保留原版完成視窗Close，檢查全部現行轉場，不被舊立即研究的檢查拒絕啟動。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "partial-C53-native-specified-ordinary-scenario-other-branches-pending",
+        "數值與存檔正確": "pass-C53-native-paired-DB-exact-audit",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pass-C53-exact-signed-copy-independent-process-old-request-replay",
+        "冷重啟保存": "pass-C53-own-iPhone-full-process-restart",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-core-claims-shop-social-C53-20261205.json"
+      ],
+      "note": "C50真機攔到舊啟動檢查，失敗記錄保留；C51修正、C53同一檢查Mac與iPhone均通過，不重置存檔。"
     }
   ],
   "routeInventory": {
