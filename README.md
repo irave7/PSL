@@ -33,3 +33,9 @@ PSLocal standalone project progress. Full gameplay has not been accepted.
 - [C36 native item use and cold restart](progress/ios-power-items-C36-20261205.md)
 
 Only sanitized progress is published here. No private saves, photos, device identifiers, original executable files or disassembly are included.
+
+### iOS C74–C75（2026-12-05）
+
+已更新獨立 iPhone 版本至 C75，保留目前513隻伙伴。C74午睡放鬆券已由使用者確認可用；C75補上寄放／領回、取消強制大暴擊，修正普通餵食 nullable 標記，並核對提示勾選的持久保存。後端1382項／iOS109項通過；原版標題與營地已進入，寄放／領回的完整真機畫面及午睡島拾取仍待驗收。完整遊戲尚未完成。
+
+詳見 [C74 午睡島入口與贈券](progress/ios-nid-premium-C74-20261205.md)、[C75 寄放與餵食／提示設定](progress/ios-gameplay-C75-20261205.md) 和 [詳細驗收清單](progress/ios-gameplay-acceptance.md)。僅同步去識別化進度，沒有上傳存檔、素材、媒體或安裝包。

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 74,
+  "clientVersion": "3.10.0-1614",
+  "status": "partial-full-game-not-accepted",
+  "fullGameAccepted": false,
+  "installedOnOwnIphone": true,
+  "sourcePartnerCount": 512,
+  "sourceFilesFrozen": 364,
+  "tests": {
+    "backend": {
+      "passed": 1372,
+      "seconds": 135.14
+    },
+    "ios": {
+      "passed": 104,
+      "seconds": 36.103
+    }
+  },
+  "signed": {
+    "ipaBytes": 137250544,
+    "ipaSha256": "035754a1880e9d67279ee390639e61d43790e413cf0e1662f6cc54b72f02aeca",
+    "serviceModules": 144,
+    "strictAuditPassed": true
+  },
+  "defects": [
+    {
+      "candidate": 71,
+      "issue": "empty NID pickItems object was not the original required array",
+      "originalNativeJsonParsingExceptionObserved": true,
+      "fixedIn": 72
+    },
+    {
+      "candidate": 72,
+      "issue": "original first NID intro flag190 unimplemented",
+      "fixedIn": 73
+    },
+    {
+      "candidate": 73,
+      "issue": "original gift flag200 unimplemented; user reproduced failure",
+      "fixedIn": 74
+    }
+  ],
+  "nid": {
+    "nativeKeysAndGiftAndDurationChecked": true,
+    "pickItemsIsArray": true,
+    "repairOnlyMalformedEmptyContainerPreservesOtherWorld": true,
+    "intro190Durable": true,
+    "gift200": {
+      "itemType": 37,
+      "itemId": 1,
+      "count": 1,
+      "flagAndGiftAtomic": true
+    },
+    "ticket": {
+      "originalPath": true,
+      "secondsEach": 604800,
+      "maximumSeconds": 5184000,
+      "debitAndTimerAtomic": true,
+      "emptyIslandTimerPaused": true,
+      "retryReceipted": true
+    },
+    "guide201RequiresActualTicketReceipt": true,
+    "exactSignedFirstAndIndependentColdPass": true,
+    "pausedEightDayColdCasePass": true,
+    "nativeEntrySceneAndOriginalIntroObservedInC72AndC73": true,
+    "nativeGiftAndUseC74Verified": true,
+    "nativeReturnAndRepeatEntryVerified": false,
+    "occupiedIslandTrainingAndLootImplemented": false,
+    "entrustAndTakeBackStillPending": true
+  },
+  "premium": {
+    "localPermissionEnabled": true,
+    "billingCalled": false,
+    "subscriptionReceiptCreated": false,
+    "giftsOrStockRefillInvented": false,
+    "rollingSafeExpiryDays": 365,
+    "renewInsideLastDays": 30,
+    "twoTrialRecommendationGatesDisabled": true,
+    "originalShopGateUnchanged": true,
+    "nativePermissionAndColdPreservationVerified": true,
+    "nativeTrialEntryVisuallyRemoved": false
+  },
+  "nativePreservation": {
+    "freshPairedBackupBeforeUpdate": true,
+    "exactPrePostInstallPreserved": true,
+    "firstAndIndependentColdPreserved": true,
+    "all512CompletePartnersTeamsHistoriesAndOldTablesRetained": true,
+    "helpingExactlyMatchesIndependentSignedElapsedTimeProjection": true,
+    "resourcePresetNotReapplied": true,
+    "noOriginalAppAccess": true
+  },
+  "inheritedC70": {
+    "weeklySkillProbabilityAndLevelOwnersImplemented": true,
+    "originalUiActivationAndExactSignedRealSkillsWeekScenarioStillPending": true
+  },
+  "pendingUserRequests": {
+    "diamondPackagesDirectLocalCreditWithoutBilling": "requested-not-implemented",
+    "natureMintAndManualInspirationSeed": "requirements-recorded-core-validation-first",
+    "legalSpeciesIngredientCombinationsOnly": true,
+    "originalStyleUiAndNatureMintMarkRequested": true
+  },
+  "publication": {
+    "progressDocumentationOnly": true,
+    "savesAndAssetsAndMediaAndBinariesIncluded": false
+  }
+}

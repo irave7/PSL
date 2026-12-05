@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "clientBuild": 1614,
+  "candidate": 75,
+  "installed": true,
+  "fullGameAccepted": false,
+  "sourcePartnerCount": 513,
+  "sourceFilesFrozen": 369,
+  "tests": {
+    "backend": {
+      "passed": 1382,
+      "seconds": 139.186
+    },
+    "ios": {
+      "passed": 109,
+      "seconds": 40.407
+    }
+  },
+  "build": {
+    "ipaBytes": 137256079,
+    "ipaSha256": "a1b3b5fa69d17412118bee1939bf33ef2bb197d032b9bc974c17dc0cd1d618bb",
+    "signedAndStrictlyAudited": true,
+    "backendModules": 145,
+    "arm64Binaries": 73,
+    "resolvedDependencies": 228
+  },
+  "nid": {
+    "userGiftAndTicketC74Verified": true,
+    "reportedFailure": "native-start-route-unimplemented",
+    "nativeStartEndRegistered": true,
+    "sessionAndUdAtomic": true,
+    "versionIntentReceipts": true,
+    "sameCurrentLevel1PartnerUsedInSignedCopy": true,
+    "entrustUpdateReturnAndTwoIndependentColdProcessesPass": true,
+    "occupiedTicketConsumptionOnce": true,
+    "emptyTimerPaused": true,
+    "unownedTrainingNeverErased": true,
+    "originalExpPreviewExecutions": 144,
+    "negativeNatureExpPenaltyIgnoredByOriginalPreview": true,
+    "energyPolicy": "local-whole-raw-unit-recovery-Master15-per-day-preserve-existing-excess-cap100",
+    "teamActivationWhileEntrustedRejected": true,
+    "actualReturnRequiredForTutorial211": true,
+    "pickupLotteryImplemented": false,
+    "officialHiddenPickupOddsVerified": false,
+    "nativeEntrustVerified": false,
+    "nativeReturnVerified": false
+  },
+  "feeding": {
+    "normalSuccessFlag": null,
+    "greatSuccessFlag": 1,
+    "superSuccessFlag": 2,
+    "unchangedOriginalAnimationBranchExecuted": true,
+    "explicitZeroWronglyTookSuperAnimation": true,
+    "forcedSuperSuccessDefaultRemoved": true,
+    "activeLegacyNormalEncodingRepaired": true,
+    "earnedPointsCapturedPartnersAndOldReceiptsNotRewritten": true,
+    "ordinaryStockAndHungryShinyMasterEffectsRetained": true,
+    "officialHiddenCriticalProbabilitiesVerified": false,
+    "nativeNewFeedVisualVerified": false
+  },
+  "notices": {
+    "originalNativeGetSetAndPopupHandlersRetained": true,
+    "unchangedNativeGettersSettersExecutedAgainstExplicitSqliteHelperFixture": true,
+    "newCacheReadsSavedTrueAndFalse": true,
+    "allThreeActualPhoneSettingsPreservedAfterUpdateAndTwoStarts": true,
+    "previouslyCheckedExpGaugeRetainsOne": true,
+    "newNativeUiToggleRoundTripVerified": false
+  },
+  "phone": {
+    "freshPairedBackup": true,
+    "all513PanelsTeamsInventoryRetained": true,
+    "oldJournalsAndReceiptsRetained": true,
+    "historyChangesOnlyNormalFeedingNullEncoding": true,
+    "helpingMatchesExactSignedElapsedTimeProjection": true,
+    "resourcesNotReapplied": true,
+    "firstStartupErrorDeltaNotIndependentlyCaptured": true,
+    "coldAdded400Or503": false,
+    "coldPreviousFailureListUnchanged": true,
+    "originalTitleAndCampObserved": true,
+    "nativeEntrustControl": "intermittent-mirroring-drag-noWindowsAvailable-await-user-or-restored-control",
+    "originalAppOperated": false,
+    "androidOperated": false
+  },
+  "qaLimitations": [
+    "Mac resource bridge explicitly forbids fetching; no native UI inference",
+    "Original hidden lotteries and server rules remain unverified where stated",
+    "NID pickup/training full acceptance and final same-IPA regression remain incomplete"
+  ],
+  "publication": {
+    "progressOnly": true,
+    "savesAssetsMediaBinariesAndDisassemblyIncluded": false
+  }
+}

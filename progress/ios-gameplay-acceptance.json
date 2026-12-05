@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 62,
+  "installedCandidate": 75,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 69,
+  "candidateUnderVerification": 75,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 155,
-    "partial": 81,
+    "pending": 157,
+    "partial": 88,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -5128,6 +5128,186 @@
         "ios-research-events-C69-20261205.json"
       ],
       "note": "1331後端／97iOS及未改Master活動735實際簽名副本研究／收服／冷重啟通過。僅副本補入集中薰香；無活動日期、面板或活力造值。睡意之力／糖果取整仍屬本地策略；研究副技能／條件／EX、特殊訪客、原版UI與完整活動尚待。"
+    },
+    {
+      "id": "D123",
+      "group": "skills",
+      "title": "每週技能機率與發動等級加成",
+      "operation": "活動邊界→幫忙→發動→換島→重啟",
+      "expected": "事件時間套用；已賺得技能與舊五次預測保持；本體面板等級不改",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-nid-premium-C74-20261205.json"
+      ],
+      "note": "C70規則及原生契約測試已接入C74；原版技能動畫及實際活動簽名包場景仍待。"
+    },
+    {
+      "id": "D124",
+      "group": "local_progression",
+      "title": "午睡島初次資料與原版教學",
+      "operation": "營地告示牌→首次進入→教學190→再次進入",
+      "expected": "原版陣列格式；空島持久化；首次教學標記保存；不清除已有資料",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-nid-premium-C74-20261205.json"
+      ],
+      "note": "C71陣列錯誤、C72教學190缺口已修。C72／73原版場景及教學已觀察；整個午睡島未驗收。"
+    },
+    {
+      "id": "D125",
+      "group": "local_progression",
+      "title": "午睡島贈券、使用與教學完成",
+      "operation": "教學200→領一張37類1號券→使用→201→重啟",
+      "expected": "贈券與標記、用券與七天時間各自原子提交；重送不重複；空島暫停計時",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-nid-premium-C74-20261205.json"
+      ],
+      "note": "C73贈券錯誤由使用者重現。C74簽名副本及八天冷啟動通過；原版UI驗收依C74報告。寄放、領回及訓練仍待。 使用者已確認C74券可正常使用；後續寄放問題獨立列D129。"
+    },
+    {
+      "id": "D126",
+      "group": "local_progression",
+      "title": "本地月卡常駐與移除試用入口",
+      "operation": "冷啟動→商店→進階交換→返回→重啟",
+      "expected": "權限持續；安全顯示期限；試用推薦移除；正常點數扣款；不調用真實付款",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-nid-premium-C74-20261205.json"
+      ],
+      "note": "原版權限及冷啟動保存核對通過；兩個推薦閘已停用。商店畫面另列實機驗收，沒有製造訂閱收據或反覆發獎。"
+    },
+    {
+      "id": "D127",
+      "group": "local_progression",
+      "title": "鑽石方案本地領取",
+      "operation": "商店→任一鑽石方案→本地入帳→重試／重啟",
+      "expected": "原版方案UI；無真實扣款；正確數量及上限；同一操作只入帳一次",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-nid-premium-C74-20261205.json"
+      ],
+      "note": "使用者已明確指定為購買鑽石方案後直接本地入帳；尚未實作。"
+    },
+    {
+      "id": "D128",
+      "group": "requested_options",
+      "title": "性格薄荷與可手動選擇的靈感種子",
+      "operation": "原版商店道具→選個體→合法項目→確認→換隊／重啟",
+      "expected": "薄荷沿用原版修改標記；面板無標記；食材限原版槽位排列；SP及所有玩法計算一致",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-nid-premium-C74-20261205.json"
+      ],
+      "note": "需求已記錄；依原版幻獸靈感種子的可變項改為手動，普通寶可夢可用；先完成正常玩法驗收。"
+    },
+    {
+      "id": "D129",
+      "group": "local_progression",
+      "title": "午睡島寄放／訓練計時／領回與保存",
+      "operation": "新捕捉個體→寄放→時間推進→重啟→領回→上場",
+      "expected": "同一PID；計時正確；原版EXP預覽；不重複結算；不可同時作營地幫手",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-gameplay-C75-20261205.json"
+      ],
+      "note": "513伙伴簽名副本及兩次獨立冷啟動通過；原版EXP144組執行一致。原版UI依C75觀察欄，拾取抽選未實作。"
+    },
+    {
+      "id": "D130",
+      "group": "sleep_research",
+      "title": "普通餵食動畫與點數一致並取消強制大暴擊",
+      "operation": "普通／貪吃／成功／異色→重試→重啟",
+      "expected": "普通nullable空值；動畫與加點一致；庫存正常；原有獎勵不重寫",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-gameplay-C75-20261205.json"
+      ],
+      "note": "實際原版分支驗證0會誤走大暴擊，已改null；既有本機標記精確修復。隱藏官方機率及真機新餵食動畫另列。"
+    },
+    {
+      "id": "D131",
+      "group": "settings",
+      "title": "不再顯示升級與EXP轉換提示",
+      "operation": "原版勾選→確認→再次觸發→冷啟動",
+      "expected": "原版勾選永久保存；提示略過不略過獎勵；可在設定取消",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-gameplay-C75-20261205.json"
+      ],
+      "note": "原版Get/Set實際執行與SQLite替身冷快取通過；手機三項舊值更新及兩次啟動保存，其中EXP糖果量表仍勾選。新UI逐項勾選仍待。"
     }
   ],
   "routeInventory": {
@@ -5149,5 +5329,6 @@
     "不轉移或改動官方帳號",
     "官方社交／線上排名／活動連線需另列本地替代範圍"
   ],
-  "userOptionsFile": "work/pslocal-next-local-options.json"
+  "userOptionsFile": "work/pslocal-next-local-options.json",
+  "latestNativePreservationCandidate": 74
 }

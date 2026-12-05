@@ -563,7 +563,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 62,
+      "candidate": 75,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -576,13 +576,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137211275,
-      "ipaSha256": "68e4455795bc11049c353b8dc4590f21fd78e4d459178f25cc045c7cef268179",
+      "ipaBytes": 137256079,
+      "ipaSha256": "a1b3b5fa69d17412118bee1939bf33ef2bb197d032b9bc974c17dc0cd1d618bb",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 132,
+      "serviceModulesVerified": 145,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -594,7 +594,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 69,
+      "candidate": 75,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -607,13 +607,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137237568,
-      "ipaSha256": "0b7c399104c3777edf98851f90dcc085ddeac2d2b83629d4ae129af0c2455f90",
+      "ipaBytes": 137256079,
+      "ipaSha256": "a1b3b5fa69d17412118bee1939bf33ef2bb197d032b9bc974c17dc0cd1d618bb",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 140,
+      "serviceModulesVerified": 145,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -624,9 +624,9 @@
       "nativeResourceTransportLinked": true,
       "downloadableResourceIndexConfigured": true
     },
-    "latestSignedCandidateInstalled": false,
-    "latestSignedCandidate": 69,
-    "installedCandidate": 62,
+    "latestSignedCandidateInstalled": true,
+    "latestSignedCandidate": 75,
+    "installedCandidate": 75,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -1233,46 +1233,22 @@
         "fullGameAccepted": false
       },
       "latestStorageAndUpdateEvidence": {
-        "candidate": 62,
-        "originalTitleObserved": true,
-        "evidence": {
-          "first": {
-            "candidate": 62,
-            "phase": "first",
-            "ownBundleOnly": true,
-            "originalAppAccessed": false,
-            "everyExistingPartnerHistoryAndWorldTablePreserved": true,
-            "onlyTwoEmptyWhistleReceiptTablesAdded": true,
-            "resourcePresetNotRepeated": true,
-            "currentResourcesPreserved": true,
-            "helpingExactlyMatchesNormalElapsedTimeProjection": true,
-            "noNew400Or503": true,
-            "freshRuntimeReportMatchesIncrementedBoot": true,
-            "fullProcessColdRestart": false,
-            "nativeWhistleUiVerified": false,
-            "fullGameAccepted": false,
-            "whistleReceiptTablesDurable": true
-          },
-          "cold": {
-            "candidate": 62,
-            "phase": "cold",
-            "ownBundleOnly": true,
-            "originalAppAccessed": false,
-            "everyExistingPartnerHistoryAndWorldTablePreserved": true,
-            "onlyTwoEmptyWhistleReceiptTablesAdded": false,
-            "resourcePresetNotRepeated": true,
-            "currentResourcesPreserved": true,
-            "helpingExactlyMatchesNormalElapsedTimeProjection": true,
-            "noNew400Or503": true,
-            "freshRuntimeReportMatchesIncrementedBoot": true,
-            "fullProcessColdRestart": true,
-            "nativeWhistleUiVerified": false,
-            "fullGameAccepted": false,
-            "whistleReceiptTablesDurable": true
-          }
-        },
-        "olderGameplayEvidenceRetainedAtOriginalCandidate": true,
-        "nativeWhistleUiVerified": false
+        "candidate": 75,
+        "localPartners": 513,
+        "freshPairedBackup": true,
+        "all513PanelsTeamsInventoryRetained": true,
+        "oldJournalsAndReceiptsRetained": true,
+        "historyChangesOnlyNormalFeedingNullEncoding": true,
+        "helpingMatchesExactSignedElapsedTimeProjection": true,
+        "resourcesNotReapplied": true,
+        "firstStartupErrorDeltaNotIndependentlyCaptured": true,
+        "coldAdded400Or503": false,
+        "coldPreviousFailureListUnchanged": true,
+        "originalTitleAndCampObserved": true,
+        "nativeEntrustControl": "intermittent-mirroring-drag-noWindowsAvailable-await-user-or-restored-control",
+        "originalAppOperated": false,
+        "androidOperated": false,
+        "verificationScope": "paired-storage-and-startup-original-title-camp-only-nid-native-entrust-pending"
       },
       "latestBackgroundResumeEvidence": {
         "candidate": 61,
@@ -1334,11 +1310,11 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 237,
+      "scenarios": 246,
       "apkReferenceTopics": 114,
-      "additionalBranches": 123,
-      "pending": 155,
-      "partial": 81,
+      "additionalBranches": 132,
+      "pending": 157,
+      "partial": 88,
       "fullGameAccepted": false,
       "failedNativeAwaitingFixVerification": 1
     },
@@ -3356,7 +3332,7 @@
       "nativeAnimationVerified": false
     },
     "nativeValidationPaused": false,
-    "nativeValidationResumeCondition": "User reconnected, locked iPhone and authorized own PSLocal autonomous testing; same-session validation resumed.",
+    "nativeValidationResumeCondition": "user-authorized-own-PSLocal-only",
     "disguise": {
       "candidate": 48,
       "installed": false,
@@ -4130,9 +4106,9 @@
         "preview-original-style-ui-before-implementation"
       ]
     },
-    "candidateUnderVerification": 69,
-    "iphoneNativeValidationPaused": true,
-    "sourceChangesNotYetOnPhone": true,
+    "candidateUnderVerification": 75,
+    "iphoneNativeValidationPaused": false,
+    "sourceChangesNotYetOnPhone": false,
     "energyCapacityC63": {
       "document": "progress/ios-energy-capacity-C63-20261205.json",
       "installed": false,
@@ -4242,10 +4218,10 @@
     },
     "currentDetailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 237,
+      "scenarios": 246,
       "counts": {
-        "pending": 155,
-        "partial": 81,
+        "pending": 157,
+        "partial": 88,
         "failed-native-awaiting-fix-verification": 1
       },
       "fullGameAccepted": false
@@ -4980,41 +4956,72 @@
         "Research EXP/Dream Shard Bonus subskill owners, conditional/HF/MSP/EX modifiers are not covered here.",
         "Official hidden UP weights, shiny/hunger/style lottery and special event visitors remain unverified."
       ]
+    },
+    "nidPremiumC74": {
+      "document": "progress/ios-nid-premium-C74-20261205.json",
+      "installedHistoricalCandidate": 74,
+      "userGiftAndUseVerified": true,
+      "fullNidAccepted": false
+    },
+    "gameplayC75": {
+      "document": "progress/ios-gameplay-C75-20261205.json",
+      "installed": true,
+      "tests": {
+        "backend": {
+          "passed": 1382,
+          "seconds": 139.186
+        },
+        "ios": {
+          "passed": 109,
+          "seconds": 40.407
+        }
+      },
+      "nid": {
+        "userGiftAndTicketC74Verified": true,
+        "reportedFailure": "native-start-route-unimplemented",
+        "nativeStartEndRegistered": true,
+        "sessionAndUdAtomic": true,
+        "versionIntentReceipts": true,
+        "sameCurrentLevel1PartnerUsedInSignedCopy": true,
+        "entrustUpdateReturnAndTwoIndependentColdProcessesPass": true,
+        "occupiedTicketConsumptionOnce": true,
+        "emptyTimerPaused": true,
+        "unownedTrainingNeverErased": true,
+        "originalExpPreviewExecutions": 144,
+        "negativeNatureExpPenaltyIgnoredByOriginalPreview": true,
+        "energyPolicy": "local-whole-raw-unit-recovery-Master15-per-day-preserve-existing-excess-cap100",
+        "teamActivationWhileEntrustedRejected": true,
+        "actualReturnRequiredForTutorial211": true,
+        "pickupLotteryImplemented": false,
+        "officialHiddenPickupOddsVerified": false,
+        "nativeEntrustVerified": false,
+        "nativeReturnVerified": false
+      },
+      "feeding": {
+        "normalSuccessFlag": null,
+        "greatSuccessFlag": 1,
+        "superSuccessFlag": 2,
+        "unchangedOriginalAnimationBranchExecuted": true,
+        "explicitZeroWronglyTookSuperAnimation": true,
+        "forcedSuperSuccessDefaultRemoved": true,
+        "activeLegacyNormalEncodingRepaired": true,
+        "earnedPointsCapturedPartnersAndOldReceiptsNotRewritten": true,
+        "ordinaryStockAndHungryShinyMasterEffectsRetained": true,
+        "officialHiddenCriticalProbabilitiesVerified": false,
+        "nativeNewFeedVisualVerified": false
+      },
+      "notices": {
+        "originalNativeGetSetAndPopupHandlersRetained": true,
+        "unchangedNativeGettersSettersExecutedAgainstExplicitSqliteHelperFixture": true,
+        "newCacheReadsSavedTrueAndFalse": true,
+        "allThreeActualPhoneSettingsPreservedAfterUpdateAndTwoStarts": true,
+        "previouslyCheckedExpGaugeRetainsOne": true,
+        "newNativeUiToggleRoundTripVerified": false
+      },
+      "fullGameAccepted": false
     }
   },
-  "next": [
-    "Actual weekly helping skill probability and level modifiers, keeping earned outcomes and old clock receipts stable.",
-    "Mini Candy Boost and research subskill/conditional/EX rule owners.",
-    "Original C63-C69 energy, capacity, premium, camp, incense and research bonus UI on reconnected iPhone.",
-    "Remaining ordinary gameplay and same-IPA full regression; original-save-copy import and later original-style editor.",
-    "Unchanged official hidden activity appearance weights and lottery timing remain unverified.",
-    "Native C63 energy list and C64-C68 shop/camp/incense UI; full same-IPA gameplay regression.",
-    "Remaining ordinary gameplay, official-save-copy import and later original-style editor.",
-    "Original equipment, result, unused-item return and all incense effect UI on iPhone.",
-    "Official hidden style/hunger lottery and rounding; resting Box recovery interaction.",
-    "C63 energy-list correction native UI and full same-IPA regression.",
-    "Remaining ordinary gameplay, original-save-copy import and later original-style editor.",
-    "Actual native three-slot selection and travel UI.",
-    "C63 Box energy fix native UI, remaining ordinary gameplay, weekly events and full same-IPA regression.",
-    "Original-save-copy import and later original-style editor.",
-    "Original Good Camp confirmation/result, active display and actual expiry UI on iPhone.",
-    "C63 Box energy-list correction and capacity expansion original UI.",
-    "Remaining ordinary gameplay, weekly-event effect owners, same-IPA full regression.",
-    "Original-save-copy import and later original-style Pokemon/item editor.",
-    "Original premium catalog/purchase/result UI, insufficient balance, full bag and actual monthly transition.",
-    "Original-style local permission control after ordinary gameplay stabilizes; remaining premium benefit rules.",
-    "C63 Box energy list and four capacity upgrades on iPhone.",
-    "Remaining ordinary gameplay, manual pending research, weekly event effects and same-IPA regression.",
-    "Original-save-copy import and later Pokemon/item editor interfaces.",
-    "C63 native Box list energy versus team/detail after switch, recovery and cold restart; phone currently disconnected.",
-    "C63 original bag, Box and pot expansion confirmation, cancellation and result UI.",
-    "Original native whistle use/box/pickup animation and cross-skill UI operation.",
-    "Whistle cross-week/field/EX interactions and exact original server fractional rounding.",
-    "Remaining ordinary skills/items/shops/manual research/weekly activities and same-IPA full regression.",
-    "Official-save-copy import and later Pokemon/item editor interfaces.",
-    "Manual first/second pending-camp research and three sleep-type/date controls.",
-    "First Settings blank notice and actual weekly event effects."
-  ],
+  "next": "Complete C75 native entrust/return and normal feeding confirmation; NID pickup owner and remaining normal gameplay; local diamond-package credit; original-save-copy import; original-style mint/manual seed editor after core acceptance.",
   "onlineResources": {
     "platform": "android",
     "resourceRelease": "android-resources-3.10.0-c44-v1",
