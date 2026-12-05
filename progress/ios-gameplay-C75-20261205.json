@@ -45,7 +45,7 @@
     "actualReturnRequiredForTutorial211": true,
     "pickupLotteryImplemented": false,
     "officialHiddenPickupOddsVerified": false,
-    "nativeEntrustVerified": false,
+    "nativeEntrustVerified": true,
     "nativeReturnVerified": false
   },
   "feeding": {
@@ -80,7 +80,7 @@
     "coldAdded400Or503": false,
     "coldPreviousFailureListUnchanged": true,
     "originalTitleAndCampObserved": true,
-    "nativeEntrustControl": "intermittent-mirroring-drag-noWindowsAvailable-await-user-or-restored-control",
+    "nativeEntrustControl": "user-confirmed-newly-caught-level1-Noibat-entrust-success",
     "originalAppOperated": false,
     "androidOperated": false
   },

@@ -168,7 +168,7 @@
       "completeIosResourceSourceVerified": true,
       "macColdHttpsDeliveryVerified": true
     },
-    "sourceChangesNotYetInSignedGameIpa": false,
+    "sourceChangesNotYetInSignedGameIpa": true,
     "onboarding": {
       "nativeOriginalUiObserved": true,
       "parameterFixInstalled": true,
@@ -4108,7 +4108,7 @@
     },
     "candidateUnderVerification": 75,
     "iphoneNativeValidationPaused": false,
-    "sourceChangesNotYetOnPhone": false,
+    "sourceChangesNotYetOnPhone": true,
     "energyCapacityC63": {
       "document": "progress/ios-energy-capacity-C63-20261205.json",
       "installed": false,
@@ -4220,8 +4220,8 @@
       "document": "progress/ios-gameplay-acceptance.json",
       "scenarios": 246,
       "counts": {
-        "pending": 157,
-        "partial": 88,
+        "pending": 156,
+        "partial": 89,
         "failed-native-awaiting-fix-verification": 1
       },
       "fullGameAccepted": false
@@ -4994,8 +4994,9 @@
         "actualReturnRequiredForTutorial211": true,
         "pickupLotteryImplemented": false,
         "officialHiddenPickupOddsVerified": false,
-        "nativeEntrustVerified": false,
-        "nativeReturnVerified": false
+        "nativeEntrustVerified": true,
+        "nativeReturnVerified": false,
+        "userConfirmedEntrust": true
       },
       "feeding": {
         "normalSuccessFlag": null,
@@ -5019,9 +5020,26 @@
         "newNativeUiToggleRoundTripVerified": false
       },
       "fullGameAccepted": false
+    },
+    "editorAndCampC76": {
+      "document": "progress/ios-editor-camp-C76-20261205.json",
+      "sourceStage": "Mac-only; not built or installed",
+      "backendPassed": 1403,
+      "iosPassed": 113,
+      "editorFocusedPassed": 21,
+      "creationParitySpeciesPatterns": 257,
+      "nativeEditorUiImplemented": false,
+      "nativeEditorShopEntriesImplemented": false,
+      "checkedSignedCampCandidate": 75,
+      "signedCampMealCapacityBefore": 118,
+      "signedCampMealCapacityAfter": 177,
+      "signedCampFirstResearchExtraHungry": 1,
+      "signedCampIndependentColdVerified": true,
+      "phoneChanged": false,
+      "fullGameAccepted": false
     }
   },
-  "next": "Complete C75 native entrust/return and normal feeding confirmation; NID pickup owner and remaining normal gameplay; local diamond-package credit; original-save-copy import; original-style mint/manual seed editor after core acceptance.",
+  "next": "Finish original native nature/subskill/ingredient selector, mint modification marker and shop entries; premium shop/trial visual checks; review NID Mac WIP; then same-IPA normal gameplay regression and official-save-copy interface. Main skills remain unchanged.",
   "onlineResources": {
     "platform": "android",
     "resourceRelease": "android-resources-3.10.0-c44-v1",

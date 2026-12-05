@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "platform": "ios",
+  "clientVersion": "3.10.0",
+  "clientBuild": 1614,
+  "sourceStage": "C76-Mac-development-only",
+  "installedCandidate": 75,
+  "latestSignedCandidate": 75,
+  "newIpaBuilt": false,
+  "newIpaInstalled": false,
+  "fullGameAccepted": false,
+  "tests": {
+    "backend": {
+      "passed": 1403,
+      "seconds": 154.69
+    },
+    "ios": {
+      "passed": 113,
+      "seconds": 41.013
+    },
+    "editorFocused": {
+      "passed": 21,
+      "seconds": 4.453
+    },
+    "campBackend": {
+      "passed": 23,
+      "seconds": 0.582
+    },
+    "campNative": {
+      "passed": 4,
+      "seconds": 1.449
+    }
+  },
+  "editor": {
+    "transactionOwnerImplemented": true,
+    "manualChoicesRequired": true,
+    "mainSkillEditing": false,
+    "speciesMainSkillAndExistingMythicalExtraSkillPreserved": true,
+    "subskillSlots": 5,
+    "ingredientSlots": 3,
+    "itemCountsFromVersionedDefinitions": true,
+    "subskillDuplicatesRejected": true,
+    "previewDoesNotConsumeItems": true,
+    "nativeSeedUseAndFixTwoStage": true,
+    "useConsumesOnce": true,
+    "cancelDiscardsWithoutApplying": true,
+    "coldPendingAndOldRetryPreserved": true,
+    "changedTargetRejected": true,
+    "unrelatedNicknameFavoriteAndUdRefreshKept": true,
+    "natureActualNatSelectedRawMintZero": true,
+    "natureModificationMarkSeparateDurableMetadata": true,
+    "historicalRestingEnergyRecoveredWithOldNatureOnce": true,
+    "actualGrowthOwnerUsesSelectedNature": true,
+    "heldItemsAndPendingSkillDrawsUnchanged": true,
+    "atomicInventoryPanelAndClockOutbox": true,
+    "entrustedPartnerProtected": true,
+    "unsafeLegacyMintOrNatureOverrideExplicitlyRejected": true,
+    "nativeRequestAndPendingWireStaticContractsChecked": true,
+    "distinctNativeSlotOffsetsChecked": true,
+    "allSpeciesPatternsCreationParity": 257,
+    "nativeUiImplemented": false,
+    "nativeMintMarkDisplayed": false,
+    "nativeShopEntriesImplemented": false,
+    "enabledByDefault": false,
+    "enabledOnIphone": false
+  },
+  "camp": {
+    "checkedCandidate": 75,
+    "exactSignedRuntime": true,
+    "normalFiniteTicket": true,
+    "permanentPreset": false,
+    "backendFocusedPassed": 23,
+    "nativeContractPassed": 4,
+    "unchangedNativePotCases": 600,
+    "helpSpeedRate": "6/5",
+    "carryCapacity": "ceil(base*6/5)",
+    "potCapacityRate": "3/2",
+    "durationHours": 168,
+    "speedAndCapacityBoundaryTestsPass": true,
+    "expiredBoostStopsWithoutDiscardingEarnedStock": true,
+    "firstDailyResearchExtraHungryVisitor": 1,
+    "secondDailyResearchExtraVisitor": 0,
+    "researchEligibilityFrozenAtSleepStart": true,
+    "actualSignedCopy": {
+      "candidate": 75,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "initialPartners": 513,
+      "finalPartners": 514,
+      "nativeDiamondShop500Purchase": true,
+      "oneTicketDebitAnd168HourExpiry": true,
+      "earnedHelpItemsAndSkillsPreserved": true,
+      "mealExceedsNonCampCapacity": true,
+      "mealNormalCapacity": 118,
+      "mealCampCapacity": 177,
+      "firstManualResearchNaturalVisitors": 7,
+      "extraHungryVisitors": 1,
+      "explicitDeferredResearchAndNativeMasterBiscuitRecruitment": true,
+      "independentColdPreservesResearchAndRecruitedPartner": false,
+      "allHistoricalRequestsReplayWithoutRepeatedRewards": true,
+      "sourcePairUnchanged": true,
+      "explicitMacResourceBridgeFixture": true,
+      "remoteFetchForbidden": true,
+      "phoneAccessed": false,
+      "originalUiVerified": false,
+      "officialHiddenLotteryVerified": false,
+      "fullGameAccepted": false
+    },
+    "independentColdSignedCopy": {
+      "candidate": 75,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "initialPartners": 513,
+      "finalPartners": 514,
+      "nativeDiamondShop500Purchase": true,
+      "oneTicketDebitAnd168HourExpiry": true,
+      "earnedHelpItemsAndSkillsPreserved": true,
+      "mealExceedsNonCampCapacity": true,
+      "mealNormalCapacity": 118,
+      "mealCampCapacity": 177,
+      "firstManualResearchNaturalVisitors": 7,
+      "extraHungryVisitors": 1,
+      "explicitDeferredResearchAndNativeMasterBiscuitRecruitment": true,
+      "independentColdPreservesResearchAndRecruitedPartner": true,
+      "allHistoricalRequestsReplayWithoutRepeatedRewards": true,
+      "sourcePairUnchanged": true,
+      "explicitMacResourceBridgeFixture": true,
+      "remoteFetchForbidden": true,
+      "phoneAccessed": false,
+      "originalUiVerified": false,
+      "officialHiddenLotteryVerified": false,
+      "fullGameAccepted": false
+    },
+    "primaryPhoneUiNewRoundTripVerified": false,
+    "currentPhoneModified": false,
+    "helpingRoundingSource": "pinned-community-model; not recovered closed-server scheduling",
+    "hiddenExtraEncounterLottery": "explicit-local-policy; official hidden weights unverified",
+    "firstQaFixtureLimitation": "Sunday non-camp pot required more foods than the source had; retained failed copy. Weekday run uses existing food stock, without stock or panel fixtures."
+  },
+  "premium": {
+    "installedPermanentLocalEntitlementRetained": true,
+    "newProductChangesThisStage": false,
+    "nativeAdvancedShopAndTrialVisualAcceptanceStillPending": true
+  },
+  "userNativeNidObservation": {
+    "entrustVerified": true,
+    "source": "user confirmation",
+    "returnVerified": false
+  },
+  "pending": [
+    "Original native item picker UI and nature modification icon",
+    "Original shop catalogue integration for both items",
+    "Native premium advanced shop/trial-entry visual checks",
+    "NID boundary and souvenir WIP needs additional dedicated review before packaging",
+    "Same-IPA full gameplay regression and official-save-copy interface"
+  ],
+  "publication": {
+    "sanitizedProgressOnly": true,
+    "savesAssetsBinariesMediaIdentifiersDisassemblyIncluded": false
+  }
+}

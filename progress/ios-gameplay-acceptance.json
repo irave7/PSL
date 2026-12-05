@@ -9,8 +9,8 @@
   "candidateUnderVerification": 75,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 157,
-    "partial": 88,
+    "pending": 156,
+    "partial": 89,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -5041,9 +5041,10 @@
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-good-camp-C65-20261205.json"
+        "ios-good-camp-C65-20261205.json",
+        "ios-editor-camp-C76-20261205.json"
       ],
-      "note": "1297後端／84iOS通過；最新512伙伴副本完成原生形狀HTTP購券、118→177鍋量料理119份、7+1訪客研究、收服至513、獨立冷重啟。來源及手機未改。幫忙係數採已固定MIT社群模型，額外訪客採明示本機抽選；隱藏官方權重及原版UI未宣稱驗收。"
+      "note": "1297後端／84iOS通過；最新512伙伴副本完成原生形狀HTTP購券、118→177鍋量料理119份、7+1訪客研究、收服至513、獨立冷重啟。來源及手機未改。幫忙係數採已固定MIT社群模型，額外訪客採明示本機抽選；隱藏官方權重及原版UI未宣稱驗收。 C76重新核查已安裝C75同一簽名包：513伙伴副本購券→168h使用→鍋118變177且實作119份料理→首輪7+1饑餓訪客→收服→獨立冷重啟／舊請求通過；沒有修改手機存檔。"
     },
     {
       "id": "D119",
@@ -5235,7 +5236,7 @@
       "title": "性格薄荷與可手動選擇的靈感種子",
       "operation": "原版商店道具→選個體→合法項目→確認→換隊／重啟",
       "expected": "薄荷沿用原版修改標記；面板無標記；食材限原版槽位排列；SP及所有玩法計算一致",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
         "數值與存檔正確": "pending",
@@ -5245,9 +5246,10 @@
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-nid-premium-C74-20261205.json"
+        "ios-nid-premium-C74-20261205.json",
+        "ios-editor-camp-C76-20261205.json"
       ],
-      "note": "需求已記錄；依原版幻獸靈感種子的可變項改為手動，普通寶可夢可用；先完成正常玩法驗收。"
+      "note": "C76僅Mac：手動五格副技能／三欄合法食材與性格的交易、預覽及冷重啟已實作，主技能固定；21項針對測試與257種類外型的新生個體相容性通過。原版選擇UI、薄荷標記與商店入口尚未完成，手機仍C75。"
     },
     {
       "id": "D129",
@@ -5267,7 +5269,7 @@
       "evidence": [
         "ios-gameplay-C75-20261205.json"
       ],
-      "note": "513伙伴簽名副本及兩次獨立冷啟動通過；原版EXP144組執行一致。原版UI依C75觀察欄，拾取抽選未實作。"
+      "note": "513伙伴簽名副本及兩次獨立冷啟動通過；原版EXP144組執行一致。原版UI依C75觀察欄，拾取抽選未實作。 使用者已確認C75嗡蝠可正常寄放；領回及拾取完整UI仍待。"
     },
     {
       "id": "D130",
@@ -5330,5 +5332,6 @@
     "官方社交／線上排名／活動連線需另列本地替代範圍"
   ],
   "userOptionsFile": "work/pslocal-next-local-options.json",
-  "latestNativePreservationCandidate": 74
+  "latestNativePreservationCandidate": 74,
+  "sourceWorkStage": "C76-not-built-or-installed"
 }
