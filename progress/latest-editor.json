@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "preparedCandidate": "C84r1",
+  "installedCandidate": "C83r17",
+  "starterCountEach": 99,
+  "consumedOnSuccess": 1,
+  "coldRestartRefills": false,
+  "macChecks": {
+    "backend": 1494,
+    "iosBridge": 159,
+    "editorState": 11,
+    "originalContracts": 11,
+    "stockMigration": 2,
+    "exactSignedFirstAndCold": true
+  },
+  "nativeUnityUiVerified": false,
+  "shopPending": true,
+  "fullGameAccepted": false
+}
