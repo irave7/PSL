@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 61,
+  "installed": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137205561,
+    "ipaSha256": "75a92a2d01f982a201124056ada90b541d9e21f35093892c2ac0bc698bd73acd",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 131,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1234,
+      "seconds": 125.825,
+      "reusedC60ResultBecauseAllBackendPinsUnchanged": true
+    },
+    "ios": {
+      "passed": 68,
+      "seconds": 11.775
+    },
+    "newRealSocketLifecycleCases": 8
+  },
+  "sourcePins": {
+    "count": 324,
+    "unchangedAfterTestsAndBuild": true
+  },
+  "capturedFailure": {
+    "candidate": 60,
+    "nativeNetworkErrorPopupObserved": true,
+    "foregroundLoopbackConnectionRefused": true,
+    "descriptorAndServingThreadStillAlive": true,
+    "newGameplay503Cause": false,
+    "kernelSocketReclamationInferredNotDirectlyObserved": true,
+    "applePrimaryGuidance": "https://developer.apple.com/library/archive/technotes/tn2277/_index.html"
+  },
+  "implementation": {
+    "backgroundClosesListener": true,
+    "foregroundSynchronouslyReopensSamePort": true,
+    "activeHealthChecksOwnedLoopbackOnly": true,
+    "brokenTransportMayRebind": true,
+    "protocolStoresAssetsResearchAndObservationsRetainIdentity": true,
+    "noBootOrPresetReplay": true,
+    "noGameplayRequestReplay": true,
+    "occupiedPortFailsWithoutTakeover": true,
+    "handlerTimeoutOrNon200NotHiddenByWorldRestart": true
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 61,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "repeatedBackgroundForegroundRealHttp": true,
+      "openDescriptorLiveThreadRefusalRecovered": true,
+      "sameProtocolStoresResearchAndObservations": true,
+      "worldAndHelpingUnchangedByTransitions": true,
+      "noBootPresetOrGameplayReplayDuringTransitions": true,
+      "nativePurchaseAndItemRetryExactlyOnce": true,
+      "all520Partners21HistoriesPreserved": true,
+      "pairedSourceUnchanged": true,
+      "independentProcessColdReplay": false,
+      "nativeUiVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 61,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "repeatedBackgroundForegroundRealHttp": true,
+      "openDescriptorLiveThreadRefusalRecovered": true,
+      "sameProtocolStoresResearchAndObservations": true,
+      "worldAndHelpingUnchangedByTransitions": true,
+      "noBootPresetOrGameplayReplayDuringTransitions": true,
+      "nativePurchaseAndItemRetryExactlyOnce": true,
+      "all520Partners21HistoriesPreserved": true,
+      "pairedSourceUnchanged": true,
+      "independentProcessColdReplay": true,
+      "nativeUiVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "ownUpdate": {
+    "candidate": 61,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeStorage": {
+    "first": {
+      "candidate": 61,
+      "phase": "first",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+      "noSchemaChange": true,
+      "resourcePresetNotRepeated": true,
+      "currentResourcesPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNew400Or503": true,
+      "freshRuntimeReportMatchesIncrementedBoot": true,
+      "fullProcessColdRestart": false,
+      "nativeListenerBackgroundUiVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 61,
+      "phase": "cold-2",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+      "noSchemaChange": true,
+      "resourcePresetNotRepeated": true,
+      "currentResourcesPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNew400Or503": true,
+      "freshRuntimeReportMatchesIncrementedBoot": true,
+      "fullProcessColdRestart": true,
+      "nativeListenerBackgroundUiVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "nativeBackground": {
+    "title": {
+      "scope": "original-native-title-background-resume",
+      "observedBackgroundSeconds": 59.38,
+      "listenerClosedBeforeSuspension": true,
+      "samePortReboundBeforeUnityForeground": true,
+      "generationIncreasedOnce": true,
+      "sameAppProcess": true,
+      "localHttpStatus": 200,
+      "healthElapsedSeconds": 0.034633208299055696,
+      "noNew400Or503": true,
+      "gameplayRequestCountIncreased": false,
+      "gameProcessRestarted": false,
+      "gameplayRequestsRetried": false
+    },
+    "camp": {
+      "scope": "original-native-camp-background-resume",
+      "observedBackgroundSeconds": 71.695,
+      "listenerClosedBeforeSuspension": true,
+      "samePortReboundBeforeUnityForeground": true,
+      "generationIncreasedOnce": true,
+      "sameAppProcess": true,
+      "localHttpStatus": 200,
+      "healthElapsedSeconds": 0.03055820823647082,
+      "noNew400Or503": true,
+      "gameplayRequestCountIncreased": true,
+      "gameProcessRestarted": false,
+      "gameplayRequestsRetried": false
+    }
+  },
+  "nativeCampResumedObserved": true,
+  "nativeBoxOperationAfterResumeVerified": false,
+  "nativeAutomaticClickControlIntermittentAfterUserLockedPhone": true,
+  "skillSettingsUnchanged": {
+    "uniform24HourTotalLimit": false,
+    "probabilityPityAndBankCapacityRetained": true
+  },
+  "verificationNotes": [
+    "First generic Mac test invocation lacked capstone; the existing inspection environment ran all68 successfully.",
+    "First cold capture stopped before startup completed; its stale boot report failed the freshness gate. Evidence retained. A separately captured completed cold-2 startup passed.",
+    "Title and camp foreground tests are bounded native evidence, not a claim that every background interval and all game branches are accepted."
+  ],
+  "pending": [
+    "Longer repeated camp background/foreground and all interrupted-operation UI branches.",
+    "Native manual first/second pending-camp research and all3 sleep-type/date controls.",
+    "First Settings blank notice, weekly event effects, remaining full-gameplay ledger, official-save-copy and later editing interfaces."
+  ],
+  "originalAppAccessed": false,
+  "saveOrOriginalBinariesPublished": false
+}

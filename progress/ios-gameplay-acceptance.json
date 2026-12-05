@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 60,
+  "installedCandidate": 61,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 60,
+  "candidateUnderVerification": 61,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 165,
-    "partial": 64
+    "pending": 164,
+    "partial": 65
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4886,19 +4886,19 @@
       "title": "長時間背景返回不誤報無網路",
       "operation": "營地或選單→背景停留→返回→正常操作",
       "expected": "分辨本機HTTP服務與原版前景請求錯誤；不丟存檔、不掩蓋錯誤或重複結算。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
+        "數值與存檔正確": "pass-C61-own-paired-storage-first-and-cold",
         "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "重試與中斷恢復": "partial-C61-real-sockets-signed-copy-and-native-title-listener-rebind",
+        "冷重啟保存": "pass-C61-own-full-process-restart",
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-manual-selection-background-C56-20261205.json"
+        "ios-background-listener-C61-20261205.json"
       ],
-      "note": "C59真實UIKit背景285.49秒後回到標題，本機健康HTTP200約19ms，遊戲請求數未變；未覆蓋營地返回及後續操作，根因和修復仍未確認。"
+      "note": "C60真機已捕獲前景後本機端口拒連，執行緒與描述符仍存活。C61按背景關閉／前景同步重綁監聽，68項iOS、簽名副本反覆切換／舊交易／獨立冷重啟通過；真機標題59秒與營地72秒返回HTTP200、遊戲請求繼續且無新增400/503。同進程、監聽代次遞增，冷存檔另核對。鏡像點擊間歇noWindowsAvailable，盒子後續操作及更長反覆輪次仍待。"
     },
     {
       "id": "D113",

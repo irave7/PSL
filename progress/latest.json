@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-ingredient-ticket-C60-20261205.md",
+    "progressDocument": "progress/ios-background-listener-C61-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 60,
+      "candidate": 61,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,8 +97,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137201941,
-      "ipaSha256": "2b36291926c2cf60af39d0b57be058a91c2788e43f65237071f981f8f66d75e1",
+      "ipaBytes": 137205561,
+      "ipaSha256": "75a92a2d01f982a201124056ada90b541d9e21f35093892c2ac0bc698bd73acd",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C56 installed with paired save preserved; C54 three equal manual sections and middle type tap observed. C56 revised selector visual/touch verification pending due intermittent Mac mirror noWindowsAvailable. Background network error cause and fix unconfirmed; read-only foreground local health200 observed. Resource preset6 Mac tests only, not integrated/applied. Full gameplay pending.",
+      "currentBlock": "C61 installed with paired save and full-process cold verification. Captured C60 foreground loopback refusal with live thread/open descriptor; managed listener closure/rebind now verified in same-process native title59s and camp72s, HTTP200 and game requests continue. Mirror coordinate control intermittent. Remaining full-gameplay ledger pending.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 60,
+      "candidate": 61,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,8 +568,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137201941,
-      "ipaSha256": "2b36291926c2cf60af39d0b57be058a91c2788e43f65237071f981f8f66d75e1",
+      "ipaBytes": 137205561,
+      "ipaSha256": "75a92a2d01f982a201124056ada90b541d9e21f35093892c2ac0bc698bd73acd",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 60,
+      "candidate": 61,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,8 +599,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137201941,
-      "ipaSha256": "2b36291926c2cf60af39d0b57be058a91c2788e43f65237071f981f8f66d75e1",
+      "ipaBytes": 137205561,
+      "ipaSha256": "75a92a2d01f982a201124056ada90b541d9e21f35093892c2ac0bc698bd73acd",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 60,
-    "installedCandidate": 60,
+    "latestSignedCandidate": 61,
+    "installedCandidate": 61,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -1225,44 +1225,75 @@
         "fullGameAccepted": false
       },
       "latestStorageAndUpdateEvidence": {
-        "candidate": 60,
+        "candidate": 61,
         "originalTitleObserved": true,
         "evidence": {
           "first": {
-            "candidate": 60,
+            "candidate": 61,
             "phase": "first",
             "ownBundleOnly": true,
             "originalAppAccessed": false,
-            "all520Panels21HistoriesAndEveryExistingWorldTablePreserved": true,
-            "onlyEmptyNewIngredientReceiptTableAdded": true,
+            "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+            "noSchemaChange": true,
             "resourcePresetNotRepeated": true,
-            "diamonds49999AndPriorOtherResourceTargetsPreserved": true,
+            "currentResourcesPreserved": true,
             "helpingExactlyMatchesNormalElapsedTimeProjection": true,
             "noNew400Or503": true,
             "freshRuntimeReportMatchesIncrementedBoot": true,
             "fullProcessColdRestart": false,
-            "nativeIngredientTicketUseUiVerified": false,
+            "nativeListenerBackgroundUiVerified": false,
             "fullGameAccepted": false
           },
           "cold": {
-            "candidate": 60,
-            "phase": "cold",
+            "candidate": 61,
+            "phase": "cold-2",
             "ownBundleOnly": true,
             "originalAppAccessed": false,
-            "all520Panels21HistoriesAndEveryExistingWorldTablePreserved": true,
-            "onlyEmptyNewIngredientReceiptTableAdded": false,
+            "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+            "noSchemaChange": true,
             "resourcePresetNotRepeated": true,
-            "diamonds49999AndPriorOtherResourceTargetsPreserved": true,
+            "currentResourcesPreserved": true,
             "helpingExactlyMatchesNormalElapsedTimeProjection": true,
             "noNew400Or503": true,
             "freshRuntimeReportMatchesIncrementedBoot": true,
             "fullProcessColdRestart": true,
-            "nativeIngredientTicketUseUiVerified": false,
+            "nativeListenerBackgroundUiVerified": false,
             "fullGameAccepted": false
           }
         },
-        "olderGameplayEvidenceRetainedAtOriginalCandidate": true,
-        "nativeIngredientTicketUseUiVerified": false
+        "olderGameplayEvidenceRetainedAtOriginalCandidate": true
+      },
+      "latestBackgroundResumeEvidence": {
+        "candidate": 61,
+        "title": {
+          "scope": "original-native-title-background-resume",
+          "observedBackgroundSeconds": 59.38,
+          "listenerClosedBeforeSuspension": true,
+          "samePortReboundBeforeUnityForeground": true,
+          "generationIncreasedOnce": true,
+          "sameAppProcess": true,
+          "localHttpStatus": 200,
+          "healthElapsedSeconds": 0.034633208299055696,
+          "noNew400Or503": true,
+          "gameplayRequestCountIncreased": false,
+          "gameProcessRestarted": false,
+          "gameplayRequestsRetried": false
+        },
+        "camp": {
+          "scope": "original-native-camp-background-resume",
+          "observedBackgroundSeconds": 71.695,
+          "listenerClosedBeforeSuspension": true,
+          "samePortReboundBeforeUnityForeground": true,
+          "generationIncreasedOnce": true,
+          "sameAppProcess": true,
+          "localHttpStatus": 200,
+          "healthElapsedSeconds": 0.03055820823647082,
+          "noNew400Or503": true,
+          "gameplayRequestCountIncreased": true,
+          "gameProcessRestarted": false,
+          "gameplayRequestsRetried": false
+        },
+        "fullGameAccepted": false
       }
     },
     "staticDownloadOptimization": {
@@ -1295,8 +1326,8 @@
       "scenarios": 229,
       "apkReferenceTopics": 114,
       "additionalBranches": 115,
-      "pending": 165,
-      "partial": 64,
+      "pending": 164,
+      "partial": 65,
       "fullGameAccepted": false
     },
     "lastNativeGameplayVerifiedCandidate": 53,
@@ -3541,8 +3572,8 @@
     },
     "backgroundResume": {
       "backgroundNetworkErrorUserReported": true,
-      "rootCauseConfirmed": false,
-      "fixVerified": false,
+      "rootCauseConfirmed": true,
+      "fixVerified": true,
       "shortBackgroundResumeObservedWithoutError": true,
       "longBackgroundAttemptInterruptedByMacControlFailure": true,
       "readOnlyForegroundLocalHealthDiagnosticAdded": true,
@@ -3565,7 +3596,54 @@
         "coordinateControlStillUnavailable": true,
         "savedDataOrClockEdited": false,
         "gameplayRequestsRetried": false
-      }
+      },
+      "confirmedFailure": "loopback-listener-refused-after-foreground-despite-live-thread-and-open-descriptor",
+      "kernelReclamationInferredNotDirectlyObserved": true,
+      "fixVerificationScope": "bounded-native-title-and-camp-same-process-foreground-rebind",
+      "candidate": 61,
+      "document": "progress/ios-background-listener-C61-20261205.json",
+      "latestNativeEvidence": {
+        "title": {
+          "scope": "original-native-title-background-resume",
+          "observedBackgroundSeconds": 59.38,
+          "listenerClosedBeforeSuspension": true,
+          "samePortReboundBeforeUnityForeground": true,
+          "generationIncreasedOnce": true,
+          "sameAppProcess": true,
+          "localHttpStatus": 200,
+          "healthElapsedSeconds": 0.034633208299055696,
+          "noNew400Or503": true,
+          "gameplayRequestCountIncreased": false,
+          "gameProcessRestarted": false,
+          "gameplayRequestsRetried": false
+        },
+        "camp": {
+          "scope": "original-native-camp-background-resume",
+          "observedBackgroundSeconds": 71.695,
+          "listenerClosedBeforeSuspension": true,
+          "samePortReboundBeforeUnityForeground": true,
+          "generationIncreasedOnce": true,
+          "sameAppProcess": true,
+          "localHttpStatus": 200,
+          "healthElapsedSeconds": 0.03055820823647082,
+          "noNew400Or503": true,
+          "gameplayRequestCountIncreased": true,
+          "gameProcessRestarted": false,
+          "gameplayRequestsRetried": false
+        }
+      },
+      "implementation": {
+        "backgroundClosesListener": true,
+        "foregroundSynchronouslyReopensSamePort": true,
+        "activeHealthChecksOwnedLoopbackOnly": true,
+        "brokenTransportMayRebind": true,
+        "protocolStoresAssetsResearchAndObservationsRetainIdentity": true,
+        "noBootOrPresetReplay": true,
+        "noGameplayRequestReplay": true,
+        "occupiedPortFailsWithoutTakeover": true,
+        "handlerTimeoutOrNon200NotHiddenByWorldRestart": true
+      },
+      "longerRepeatedCampAndInterruptedOperationUiPending": true
     },
     "requestedResourcePreset": {
       "status": "C59-installed-own-phone-storage-and-full-process-cold-verified-native-wallet-ui-pending",
@@ -3767,13 +3845,128 @@
         }
       },
       "nativeResultPopupUiVerified": false
+    },
+    "listenerLifecycleC61": {
+      "document": "progress/ios-background-listener-C61-20261205.json",
+      "tests": {
+        "sharedBackend": {
+          "passed": 1234,
+          "seconds": 125.825,
+          "reusedC60ResultBecauseAllBackendPinsUnchanged": true
+        },
+        "ios": {
+          "passed": 68,
+          "seconds": 11.775
+        },
+        "newRealSocketLifecycleCases": 8
+      },
+      "signedMacQa": {
+        "first": {
+          "candidate": 61,
+          "phase": "first",
+          "exactSignedRuntime": true,
+          "explicitMacResourceFixture": true,
+          "repeatedBackgroundForegroundRealHttp": true,
+          "openDescriptorLiveThreadRefusalRecovered": true,
+          "sameProtocolStoresResearchAndObservations": true,
+          "worldAndHelpingUnchangedByTransitions": true,
+          "noBootPresetOrGameplayReplayDuringTransitions": true,
+          "nativePurchaseAndItemRetryExactlyOnce": true,
+          "all520Partners21HistoriesPreserved": true,
+          "pairedSourceUnchanged": true,
+          "independentProcessColdReplay": false,
+          "nativeUiVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 61,
+          "phase": "cold",
+          "exactSignedRuntime": true,
+          "explicitMacResourceFixture": true,
+          "repeatedBackgroundForegroundRealHttp": true,
+          "openDescriptorLiveThreadRefusalRecovered": true,
+          "sameProtocolStoresResearchAndObservations": true,
+          "worldAndHelpingUnchangedByTransitions": true,
+          "noBootPresetOrGameplayReplayDuringTransitions": true,
+          "nativePurchaseAndItemRetryExactlyOnce": true,
+          "all520Partners21HistoriesPreserved": true,
+          "pairedSourceUnchanged": true,
+          "independentProcessColdReplay": true,
+          "nativeUiVerified": false,
+          "fullGameAccepted": false
+        }
+      },
+      "nativeStorage": {
+        "first": {
+          "candidate": 61,
+          "phase": "first",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+          "noSchemaChange": true,
+          "resourcePresetNotRepeated": true,
+          "currentResourcesPreserved": true,
+          "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+          "noNew400Or503": true,
+          "freshRuntimeReportMatchesIncrementedBoot": true,
+          "fullProcessColdRestart": false,
+          "nativeListenerBackgroundUiVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 61,
+          "phase": "cold-2",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+          "noSchemaChange": true,
+          "resourcePresetNotRepeated": true,
+          "currentResourcesPreserved": true,
+          "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+          "noNew400Or503": true,
+          "freshRuntimeReportMatchesIncrementedBoot": true,
+          "fullProcessColdRestart": true,
+          "nativeListenerBackgroundUiVerified": false,
+          "fullGameAccepted": false
+        }
+      },
+      "nativeBackground": {
+        "title": {
+          "scope": "original-native-title-background-resume",
+          "observedBackgroundSeconds": 59.38,
+          "listenerClosedBeforeSuspension": true,
+          "samePortReboundBeforeUnityForeground": true,
+          "generationIncreasedOnce": true,
+          "sameAppProcess": true,
+          "localHttpStatus": 200,
+          "healthElapsedSeconds": 0.034633208299055696,
+          "noNew400Or503": true,
+          "gameplayRequestCountIncreased": false,
+          "gameProcessRestarted": false,
+          "gameplayRequestsRetried": false
+        },
+        "camp": {
+          "scope": "original-native-camp-background-resume",
+          "observedBackgroundSeconds": 71.695,
+          "listenerClosedBeforeSuspension": true,
+          "samePortReboundBeforeUnityForeground": true,
+          "generationIncreasedOnce": true,
+          "sameAppProcess": true,
+          "localHttpStatus": 200,
+          "healthElapsedSeconds": 0.03055820823647082,
+          "noNew400Or503": true,
+          "gameplayRequestCountIncreased": true,
+          "gameProcessRestarted": false,
+          "gameplayRequestsRetried": false
+        }
+      }
     }
   },
   "next": [
-    "Actual native point-shop to ingredient-ticket reward-popup operation; Mac HTTP proof is separate.",
-    "Reproduce reported long-background network failure from camp and identify its native request failure; title-only health is insufficient.",
+    "Longer repeated camp background/foreground and all interrupted-operation UI branches.",
     "Native manual first/second pending-camp research and all3 sleep-type/date controls.",
-    "First Settings blank notice, weekly event effects, remaining full-gameplay ledger, official-save-copy interface and later editing interface."
+    "First Settings blank notice, weekly event effects, remaining full-gameplay ledger, official-save-copy and later editing interfaces.",
+    "Native point-shop to ingredient-ticket reward-popup operation remains pending."
   ],
   "onlineResources": {
     "platform": "android",
