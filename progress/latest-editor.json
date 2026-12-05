@@ -2,30 +2,31 @@
   "schemaVersion": 1,
   "date": "2026-12-06",
   "platform": "ios",
-  "installedCandidate": "C91r1",
+  "installedCandidate": "C92r1",
   "fullGameAccepted": false,
   "tests": {
-    "backend": 1536,
-    "ios": 199,
-    "socialAndProfileFocused": 32
+    "backend": 1550,
+    "ios": 202,
+    "friendshipFocused": 14,
+    "friendshipOriginalContracts": 3
   },
   "nativeVerified": {
-    "sixSharingSwitches": true,
-    "settingsSaveAndReopen": true,
-    "mixedSettingsColdRetention": true,
-    "originalPreferencesRestored": true,
-    "unacquiredFriendshipMedalDetailsAndReturn": true
+    "eligibleSpeciesAtFriendship100": 247,
+    "threeMedals": true,
+    "singleSettingsAndCancel": true,
+    "singleAndBatchColdRetention": true,
+    "batchOffOnAll247": true,
+    "rewardsRestoredOn": true,
+    "existingPanelsAndProfilePreserved": true
   },
-  "scope": {
-    "socialRealm": "independent-empty",
-    "officialAppTouched": false
-  },
+  "knownDefects": [
+    "normal-shiny-chance-incorrectly-zero-after-disabling-all-shiny"
+  ],
   "pending": [
-    "all-friendship-medals-and-related-features",
-    "detail-editor-live-refresh-completion",
-    "tool-shop",
-    "recipe-level-native-visual-check",
-    "remaining-gameplay-checklist"
+    "shiny-rate-and-medal-bonus",
+    "new-research-capture-native-check",
+    "medal-avatar-category-visual-check",
+    "remaining-full-game-checklist"
   ],
   "publication": "sanitized-progress-only"
 }
