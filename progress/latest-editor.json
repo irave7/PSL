@@ -1,78 +1,55 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C101r1",
+  "candidate": "C105r1",
   "installed": true,
   "fullGameAccepted": false,
-  "iosTests": 229,
-  "nativeEditorTests": 37,
-  "backendChanged": true,
-  "backendQualifiedRetained": 1557,
-  "exactSignedFirstAndColdPassed": true,
-  "latestPhoneEvidence": {
-    "candidate": "C100r1",
-    "freshStoppedPairedAndNativeBackup": true,
-    "originalPartnerCount": 514,
-    "nativeFirstColdMewFormOpened": true,
-    "nativeDistinctMainSkillRowsAndResolvedValues": true,
-    "nativeCurrentMainChoiceAndExclusiveSwitchWorked": true,
-    "nativeTwoConsecutiveMainCommits": true,
-    "nativeOriginalFullMainEffectObserved": true,
-    "nativeLatestFormImmediatelyShowsNewMainSkill": true,
-    "exactlyTwoCommitsForSameIndividual": true,
-    "mainSkillRestoredToOriginal": true,
-    "allCorePanelsTeamAndHistoryPreserved": true,
-    "seedConsumed": 2,
-    "remainingSeed": 86,
-    "remainingMint": 94,
-    "walletUnchanged": true,
-    "natureMarkerTableUnchanged": true,
-    "fullGameAccepted": false,
-    "officialAppTouched": false,
-    "nativeColdOriginalMainSkillAndCorePanelRetained": true
+  "tests": {
+    "backend": 1579,
+    "ios": 236,
+    "focusedResearch": 26
   },
-  "signedPackage": {
-    "bytes": 137390502,
-    "sha256": "5f277750e9d142a46eeaa1e64f771acd3b623ed6039a2b43e43b57850df65e2f"
+  "nativeEvidence": {
+    "twoManualResearchLoopsCompleted": true,
+    "captureBox514To515": true,
+    "newPartnerRetainedAfterFullCold": true,
+    "frozenCaptureAttributesVerified": true,
+    "feedingCancelAndColdResume": true,
+    "twoDistinctHistoryPhotosAndTypes": true,
+    "thirdDailyRegistrationBlocked": true,
+    "postUpdateAll515CorePanelsAndResearchHistoryPreserved": true
   },
-  "internalViewportToolEnabledInCurrentTestBuild": true,
-  "mustDisableBeforeDelivery": true,
+  "fixes": [
+    "Original ReportLater mode 2 and camp Report mode 3 now preserve and resume the same research.",
+    "Manual-success wording now explains saved pending research.",
+    "Premium bonus biscuit basic points now follow the native current-pass gate for manual and automatic feeding."
+  ],
+  "exactSignedCopy": {
+    "fourSeparateProcessChecksPassed": true,
+    "manualPremiumFourPoints": true,
+    "autoPremiumPointFormula": true,
+    "retryAndColdPersistence": true,
+    "sourceUnchanged": true,
+    "isolatedServiceClockNextSavedDay": true,
+    "phoneOrGlobalClockChanged": false,
+    "remoteResourcesDenied": true
+  },
   "acceptanceCases": {
     "total": 246,
-    "pending": 137,
-    "partial": 108,
-    "failed-native-awaiting-fix": 1
+    "pending": 133,
+    "partial": 112,
+    "failedNativeAwaitingFix": 1
   },
   "remaining": [
-    "幻獸薄荷實際套用及所有邊界的統一回歸尚未完整驗收",
-    "完整遊玩與所有邊界、中斷及特殊個體統一回歸尚未完成",
-    "原版隱藏機率及部分活動倍率仍未確定",
-    "全解鎖通用繼承碼依要求留待完整驗收後製作"
+    "Native new premium-biscuit points need the next natural eligible research day.",
+    "Five-photo selection grid clips its outer columns; four-photo 2x2 layout works.",
+    "Automatic empty-news fix still needs the next natural cross-day native check.",
+    "EX field gameplay adapters, generic tween null exceptions and the full gameplay matrix remain incomplete.",
+    "Official hidden RNG is not fully recovered; local fallback odds are not claimed as official."
   ],
-  "darkraiPhoneEvidence": {
-    "candidate": "C100r1",
-    "freshStoppedPairedAndNativeBackup": true,
-    "originalPartnerCount": 514,
-    "nativeDarkraiFixedMainAndFoodSubskillFields": true,
-    "nativeFirstFoodAndOriginalYieldsWorked": true,
-    "nativeTwoConsecutiveFoodCommits": true,
-    "nativeOriginalFullFoodEffectAndResultObserved": true,
-    "nativeLatestFormImmediatelyShowsNewFood": true,
-    "nativeFoodSPChanged10076To10092AndRestored": true,
-    "nativeMythicalNatureFirstChoiceAndCancelWorked": true,
-    "nativeNatureOriginalFontAndCentered": true,
-    "exactlyTwoCommitsForSameIndividual": true,
-    "foodsRestoredToOriginal": true,
-    "allCorePanelsTeamAndHistoryPreserved": true,
-    "seedConsumed": 2,
-    "remainingSeed": 84,
-    "remainingMint": 94,
-    "walletUnchanged": true,
-    "natureMarkerTableUnchanged": true,
-    "fullGameAccepted": false,
-    "officialAppTouched": false
+  "privacy": {
+    "officialAppTouched": false,
+    "assetsSourceSavesCredentialsIdentitiesAndBinariesPublished": false
   },
-  "editorHostNativeQualifiedAt": "C100r1",
-  "backendTests": 1566,
-  "latestGameplayReport": "progress/latest-gameplay.json"
+  "formalDeliveryMustDisableInternalViewportQA": true
 }
