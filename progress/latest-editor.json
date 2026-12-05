@@ -1,22 +1,20 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-05",
-  "preparedCandidate": "C84r3",
-  "installedCandidate": "C83r17",
+  "preparedCandidate": "C84r4",
+  "installedCandidate": "C84r4",
   "starterCountEach": 99,
   "consumedOnSuccess": 1,
   "coldRestartRefills": false,
   "macChecks": {
     "backendUnchangedQualified": 1494,
-    "iosBridge": 168,
-    "editorState": 17,
+    "iosBridge": 169,
+    "editorFocused": 19,
     "originalContracts": 12,
-    "stockMigration": 2,
-    "exactSignedFirstAndCold": true
+    "engineAndEntryFilesUnchanged": 152
   },
-  "recoveredCommitRefreshesCaches": true,
-  "primaryEntryRecovery": true,
-  "pendingTargetIsolation": true,
+  "phoneSavePreservationVerified": true,
+  "noticePatchIncludedAndAudited": true,
   "nativeUnityUiVerified": false,
   "shopPending": true,
   "fullGameAccepted": false
