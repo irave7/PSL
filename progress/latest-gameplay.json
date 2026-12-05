@@ -37,12 +37,11 @@
   "acceptanceCases": {
     "total": 246,
     "pending": 133,
-    "partial": 112,
-    "failedNativeAwaitingFix": 1
+    "partial": 113
   },
   "remaining": [
     "Native new premium-biscuit points need the next natural eligible research day.",
-    "Five-photo selection grid clips its outer columns; four-photo 2x2 layout works.",
+    "Original iOS photo selector is a fixed two-row horizontal scroller; the initial clipping-defect classification was withdrawn. Native horizontal gesture verification remains pending; no UI change was made.",
     "Automatic empty-news fix still needs the next natural cross-day native check.",
     "EX field gameplay adapters, generic tween null exceptions and the full gameplay matrix remain incomplete.",
     "Official hidden RNG is not fully recovered; local fallback odds are not claimed as official."
@@ -51,5 +50,13 @@
     "officialAppTouched": false,
     "assetsSourceSavesCredentialsIdentitiesAndBinariesPublished": false
   },
-  "formalDeliveryMustDisableInternalViewportQA": true
+  "formalDeliveryMustDisableInternalViewportQA": true,
+  "photoLayout": {
+    "originalFixedRows": 2,
+    "horizontalScroll": true,
+    "verticalScroll": false,
+    "noUiMutation": true,
+    "initialDefectClassificationWithdrawn": true,
+    "nativeHorizontalGesturePending": true
+  }
 }
