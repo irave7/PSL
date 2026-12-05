@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 56,
+  "installed": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137192844,
+    "ipaSha256": "9909e2af2cb6aa8f2dab5d78f5847692a184e0a631fc576d7f20c9fd6bd74afc",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 128,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "ownUpdate": {
+    "candidate": 56,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "tests": {
+    "ios": {
+      "passed": 59,
+      "seconds": 8.615
+    },
+    "sharedBackendSourceUnchangedSinceC53": true,
+    "lastSharedBackendTests": 1198,
+    "resourcePresetMacOnlyTests": 6
+  },
+  "nativeC54": {
+    "threeEqualManualSectionsObserved": true,
+    "originalTimeControlsAndThreeNativePaletteButtonsObserved": true,
+    "middleTypeActualClickObserved": true,
+    "typeHitRegions": 3,
+    "overlay": false,
+    "pendingCampResearchFlowVerified": false
+  },
+  "nativeC56": {
+    "originalTitleObserved": true,
+    "updatedSelectorVisuallyVerified": false,
+    "updatedSelectorTouchVerified": false,
+    "foregroundHealthHttp200": true,
+    "foregroundHealthSeconds": 0.0224,
+    "savePreservedAtInstall": true
+  },
+  "selectorChanges": {
+    "nativeRoundedButtonSpriteRetained": true,
+    "nativeSleepTypePaletteRetained": true,
+    "selectedSolidFillWithShapeFollowingOutline": true,
+    "unselectedPaleFill": true,
+    "textPrefixCheckRemoved": true,
+    "fontSize": 36,
+    "previousFontSize": 44,
+    "horizontalAndVerticalCenterFromOriginalTMPEnum": 514,
+    "marginsCleared": true
+  },
+  "lifecycle": {
+    "backgroundNetworkErrorUserReported": true,
+    "rootCauseConfirmed": false,
+    "fixVerified": false,
+    "shortBackgroundResumeObservedWithoutError": true,
+    "longBackgroundAttemptInterruptedByMacControlFailure": true,
+    "readOnlyForegroundLocalHealthDiagnosticAdded": true,
+    "noExternalProbe": true,
+    "noGameplayRetryOrSaveMutation": true
+  },
+  "resourcePreset": {
+    "status": "unreleased-Mac-unit-tested-not-integrated-not-applied-to-phone",
+    "oneTimeReceiptAndNoRefillAfterSpending": true,
+    "lateFailureRollbackVerified": true,
+    "ambiguousCandyRefusesWholeWrite": true,
+    "shardsMax": 999999999,
+    "totalDiamondsMax": 9999,
+    "sleepPointsMax": 50000,
+    "familyCandyMax": 9999,
+    "potExpansionLevel": 25,
+    "basePotCapacity": 87,
+    "permanentCampTicketCancelled": true,
+    "rewardSaturationAndShopUseEdgesPending": true
+  },
+  "control": {
+    "mirrorScreenshotAndNativeMenusWork": true,
+    "coordinateClicksIntermittentlyFailNoWindowsAvailable": true,
+    "userForegroundWindowActionRequested": true,
+    "usbAuditExperimentBuiltButNotInstalled": true,
+    "usbAuditCodeRemovedFromProduct": true
+  },
+  "pending": [
+    "C56 native type selection/centering/font review and all3 type taps/date-picker controls",
+    "Native first/second manual sleep pending camp/right-bottom research and cold save",
+    "Long background resume error reproduction and actual fix",
+    "Integrate one-time requested resource preset only after capped reward/spending boundaries pass",
+    "Original ordinary and point-shop purchase-to-use native regression",
+    "First Settings blank notice, weekly event effects, remaining full gameplay ledger"
+  ],
+  "originalAppAccessed": false,
+  "saveOrOriginalBinariesPublished": false
+}

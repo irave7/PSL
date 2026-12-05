@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-core-claims-shop-social-C53-20261205.md",
+    "progressDocument": "progress/ios-manual-selection-background-C56-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 53,
+      "candidate": 56,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,8 +97,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137186922,
-      "ipaSha256": "e6fb879c7d9dc516af82d27de47726689daab7d2aec0bf070e24018f252bf039",
+      "ipaBytes": 137192844,
+      "ipaSha256": "9909e2af2cb6aa8f2dab5d78f5847692a184e0a631fc576d7f20c9fd6bd74afc",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -167,13 +167,13 @@
       "completeIosResourceSourceVerified": true,
       "macColdHttpsDeliveryVerified": true
     },
-    "sourceChangesNotYetInSignedGameIpa": false,
+    "sourceChangesNotYetInSignedGameIpa": true,
     "onboarding": {
       "nativeOriginalUiObserved": true,
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C53 installed and normal camp/weekly batch reward/ordinary600-diamond purchase/empty social realm/cold persistence verified;1198 service/59 unchanged iOS checks and exact signed replay pass. Manual layout, pending research native flow, Settings notice, weekly activities, remaining skills and full225-case ledger still incomplete.",
+      "currentBlock": "C56 installed with paired save preserved; C54 three equal manual sections and middle type tap observed. C56 revised selector visual/touch verification pending due intermittent Mac mirror noWindowsAvailable. Background network error cause and fix unconfirmed; read-only foreground local health200 observed. Resource preset6 Mac tests only, not integrated/applied. Full gameplay pending.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -555,7 +555,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 53,
+      "candidate": 56,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,8 +568,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137186922,
-      "ipaSha256": "e6fb879c7d9dc516af82d27de47726689daab7d2aec0bf070e24018f252bf039",
+      "ipaBytes": 137192844,
+      "ipaSha256": "9909e2af2cb6aa8f2dab5d78f5847692a184e0a631fc576d7f20c9fd6bd74afc",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -586,7 +586,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 53,
+      "candidate": 56,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,8 +599,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137186922,
-      "ipaSha256": "e6fb879c7d9dc516af82d27de47726689daab7d2aec0bf070e24018f252bf039",
+      "ipaBytes": 137192844,
+      "ipaSha256": "9909e2af2cb6aa8f2dab5d78f5847692a184e0a631fc576d7f20c9fd6bd74afc",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -617,8 +617,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 53,
-    "installedCandidate": 53,
+    "latestSignedCandidate": 56,
+    "installedCandidate": 56,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -3326,13 +3326,68 @@
         "Remaining full gameplay and final same-IPA acceptance"
       ],
       "fullGameAccepted": false
+    },
+    "manualSelectorC56": {
+      "document": "progress/ios-manual-selection-background-C56-20261205.json",
+      "candidate": 56,
+      "nativeC54": {
+        "threeEqualManualSectionsObserved": true,
+        "originalTimeControlsAndThreeNativePaletteButtonsObserved": true,
+        "middleTypeActualClickObserved": true,
+        "typeHitRegions": 3,
+        "overlay": false,
+        "pendingCampResearchFlowVerified": false
+      },
+      "nativeC56": {
+        "originalTitleObserved": true,
+        "updatedSelectorVisuallyVerified": false,
+        "updatedSelectorTouchVerified": false,
+        "foregroundHealthHttp200": true,
+        "foregroundHealthSeconds": 0.0224,
+        "savePreservedAtInstall": true
+      },
+      "tests": {
+        "ios": {
+          "passed": 59,
+          "seconds": 8.615
+        },
+        "sharedBackendSourceUnchangedSinceC53": true,
+        "lastSharedBackendTests": 1198,
+        "resourcePresetMacOnlyTests": 6
+      }
+    },
+    "backgroundResume": {
+      "backgroundNetworkErrorUserReported": true,
+      "rootCauseConfirmed": false,
+      "fixVerified": false,
+      "shortBackgroundResumeObservedWithoutError": true,
+      "longBackgroundAttemptInterruptedByMacControlFailure": true,
+      "readOnlyForegroundLocalHealthDiagnosticAdded": true,
+      "noExternalProbe": true,
+      "noGameplayRetryOrSaveMutation": true
+    },
+    "requestedResourcePreset": {
+      "status": "unreleased-Mac-unit-tested-not-integrated-not-applied-to-phone",
+      "oneTimeReceiptAndNoRefillAfterSpending": true,
+      "lateFailureRollbackVerified": true,
+      "ambiguousCandyRefusesWholeWrite": true,
+      "shardsMax": 999999999,
+      "totalDiamondsMax": 9999,
+      "sleepPointsMax": 50000,
+      "familyCandyMax": 9999,
+      "potExpansionLevel": 25,
+      "basePotCapacity": 87,
+      "permanentCampTicketCancelled": true,
+      "rewardSaturationAndShopUseEdgesPending": true
     }
   },
   "next": [
-    "Continue manual sleep form three evenly spaced sections with original sleep-type colors; verify saved pending research/camp entry/Plus+ display on own iPhone.",
-    "Investigate first Settings blank notice and complete versioned weekly event effects and remaining normal gameplay.",
-    "C53 native ordinary weekly rewards and600-diamond pack/cold preservation plus independent empty social entry/tabs verified. Other event products/month boundaries, native capacity errors, EX claims, sharing preferences/populated social realm and remaining225-case ledger still pending.61 partial/164 pending; same-IPA final regression required.",
-    "Google Health deferred to later cheat/editor work. Keep original-save-copy and numerical/item interfaces; normal gameplay precedes requested maxima/permanent local options."
+    "C56 native type selection/centering/font review and all3 type taps/date-picker controls",
+    "Native first/second manual sleep pending camp/right-bottom research and cold save",
+    "Long background resume error reproduction and actual fix",
+    "Integrate one-time requested resource preset only after capped reward/spending boundaries pass",
+    "Original ordinary and point-shop purchase-to-use native regression",
+    "First Settings blank notice, weekly event effects, remaining full gameplay ledger"
   ],
   "onlineResources": {
     "platform": "android",

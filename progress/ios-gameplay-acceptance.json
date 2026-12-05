@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 53,
-  "lastNativeVerifiedCandidate": 53,
-  "candidateUnderVerification": 53,
+  "installedCandidate": 56,
+  "lastNativeVerifiedCandidate": 54,
+  "candidateUnderVerification": 56,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 164,
-    "partial": 61
+    "pending": 166,
+    "partial": 62
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4858,6 +4858,66 @@
         "ios-core-claims-shop-social-C53-20261205.json"
       ],
       "note": "C50真機攔到舊啟動檢查，失敗記錄保留；C51修正、C53同一檢查Mac與iPhone均通過，不重置存檔。"
+    },
+    {
+      "id": "D111",
+      "group": "custom_research",
+      "title": "睡眠類型三等距與原版選中樣式",
+      "operation": "追加睡眠資料→三種類型切換→原版時間選擇",
+      "expected": "原版時間控件保留、文字縮小且完整置中；類型按鈕不誤開時間窗口、不重疊。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "partial-C54-three-equal-sections-and-middle-type-tap-only",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-manual-selection-background-C56-20261205.json"
+      ],
+      "note": "C54三等距與中間類型實際點擊已見；C56新選中底色/輪廓、36字號與置中已安裝，真機尚待。"
+    },
+    {
+      "id": "D112",
+      "group": "persistence_and_isolation",
+      "title": "長時間背景返回不誤報無網路",
+      "operation": "營地或選單→背景停留→返回→正常操作",
+      "expected": "分辨本機HTTP服務與原版前景請求錯誤；不丟存檔、不掩蓋錯誤或重複結算。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-manual-selection-background-C56-20261205.json"
+      ],
+      "note": "使用者回報；短輪未重現。長輪遇Mac鏡像控制故障。C56只讀前景健康診斷已見啟動HTTP200；根因與修復未確認。"
+    },
+    {
+      "id": "D113",
+      "group": "local_progression",
+      "title": "合法滿額資源與最大基礎鍋子",
+      "operation": "單次套用→原版一般/點數商店購買→使用→重啟",
+      "expected": "夢碎/鑽石/點數/各家族糖果不溢位，鍋子87；不常駐露營券，消耗不因重啟補回。",
+      "iosStatus": "pending",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "pending",
+        "取消與條件不足": "pending",
+        "重試與中斷恢復": "pending",
+        "冷重啟保存": "pending",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-manual-selection-background-C56-20261205.json"
+      ],
+      "note": "原版上限已核對，單次補滿6項Mac測試通過；尚未接入或套用手機，滿額獎勵與商店使用邊界待驗。"
     }
   ],
   "routeInventory": {

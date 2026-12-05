@@ -2,11 +2,12 @@
 
 PSLocal standalone project progress. Full gameplay has not been accepted.
 
+- [C56 selector revision, background diagnosis and resource ceilings (native revision pending)](progress/ios-manual-selection-background-C56-20261205.md)
 - [Current platform status](progress/latest.json)
 - [iOS detailed gameplay ledger](progress/ios-gameplay-acceptance.md)
 - [C53 native weekly claims, diamond pack, empty social and cold save proof](progress/ios-core-claims-shop-social-C53-20261205.md)
-- [C49 pending manual research, Mac-only cold proof (not installed)](progress/ios-pending-manual-C49-20261205.md)
-- [C48 Disguise settlement and cold bank (not installed)](progress/ios-disguise-C48-20261205.md)
+- [C49 pending manual research, Mac-only cold proof (included; native flow pending)](progress/ios-pending-manual-C49-20261205.md)
+- [C48 Disguise settlement and cold bank (included; native animation pending)](progress/ios-disguise-C48-20261205.md)
 - [C47 Bad Dreams, pending-bank boot repair and native cold regression](progress/ios-bad-dreams-C47-20261205.md)
 - [C46 Stockpile bank, settlement and native cold regression](progress/ios-stockpile-C46-20261205.md)
 - [C45 Moonlight settlement and native cold regression](progress/ios-moonlight-C45-20261205.md)
