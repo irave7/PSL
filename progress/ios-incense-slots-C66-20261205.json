@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 66,
+  "installed": false,
+  "installedCandidate": 62,
+  "phoneValidationPaused": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137225853,
+    "ipaSha256": "26d30694d0df0eff880bdcb67b49ecaad2cea681298e539154b270e109cbbe48",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 136,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1300,
+      "seconds": 126.498
+    },
+    "ios": {
+      "passed": 87,
+      "seconds": 26.452
+    },
+    "newBackendCases": 3,
+    "newNativeContractCases": 3
+  },
+  "sourcePins": {
+    "count": 343,
+    "unchangedAfterTestsBuildAndMacQa": true
+  },
+  "versionCorrection": {
+    "previousTravelMaximum": 2,
+    "currentNativeMaximum": 3,
+    "nativeSlotIds": [
+      1,
+      2,
+      3
+    ],
+    "officialAnnouncement": "https://www.pokemonsleep.net/en/news/343431333739343830363430393436313737/",
+    "introducedIn": "3.8.0",
+    "nativeIndexPlusOneAssignmentChecked": true,
+    "invalidZeroFourthAndDuplicateSlotsRejectedBeforeWorldMutation": true,
+    "threeGenericIncensesRetained": true,
+    "incompatibleThirdPokemonIncenseReturnedExactlyOnce": true
+  },
+  "nativeEffectsConfirmed": {
+    "PokemonExpUp": 30,
+    "CoinUp": 40,
+    "PokemonPowerRecoverUp": 50,
+    "ResearchExpUp": 60,
+    "OnePokemonIncrease": 70
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 66,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "partners": 512,
+      "threeSlotEquippedInputFixture": true,
+      "nativeSlots": [
+        1,
+        2,
+        3
+      ],
+      "twoTravelTicketsPurchasedWith300Diamonds": true,
+      "threeGenericIncensesRetainedDuringActualHttpTravel": true,
+      "incompatibleThirdPokemonIncenseReturnedExactlyOnce": true,
+      "oldRequestsDoNotChargeOrRefundAgain": true,
+      "independentColdRestartVerified": false,
+      "allOriginalPartnersTeamHistoryRecipesRetained": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "nativeResourceBridgeExplicitDenyFixture": true,
+      "incenseSetUnsetConsumptionOrEffectsVerified": false,
+      "originalUiVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 66,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "partners": 512,
+      "threeSlotEquippedInputFixture": true,
+      "nativeSlots": [
+        1,
+        2,
+        3
+      ],
+      "twoTravelTicketsPurchasedWith300Diamonds": true,
+      "threeGenericIncensesRetainedDuringActualHttpTravel": true,
+      "incompatibleThirdPokemonIncenseReturnedExactlyOnce": true,
+      "oldRequestsDoNotChargeOrRefundAgain": true,
+      "independentColdRestartVerified": true,
+      "allOriginalPartnersTeamHistoryRecipesRetained": true,
+      "sourcePairUnchanged": true,
+      "phoneAccessed": false,
+      "nativeResourceBridgeExplicitDenyFixture": true,
+      "incenseSetUnsetConsumptionOrEffectsVerified": false,
+      "originalUiVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "equippedInputFixtureOnly": true,
+  "incenseSetUnsetConsumptionAndEffectsAccepted": false,
+  "c63EnergyFixAndC64PremiumAndC65FiniteCampIncluded": true,
+  "sourceSaveOrOriginalBinariesPublished": false,
+  "phoneAccessed": false,
+  "pending": [
+    "Actual native three-slot selection and travel UI.",
+    "Incense equip/unset and atomic sleep consumption with every effect owner.",
+    "C63 Box energy fix native UI, remaining ordinary gameplay, weekly events and full same-IPA regression.",
+    "Original-save-copy import and later original-style editor."
+  ]
+}

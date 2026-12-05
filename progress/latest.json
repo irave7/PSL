@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-good-camp-C65-20261205.md",
+    "progressDocument": "progress/ios-incense-slots-C66-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": false,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 65,
+      "candidate": 66,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,8 +97,8 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137225803,
-      "ipaSha256": "577c62009ad4aca1b0d8b158e14fd3c4116963b1bc3f5b7068c33ac116b627e0",
+      "ipaBytes": 137225853,
+      "ipaSha256": "26d30694d0df0eff880bdcb67b49ecaad2cea681298e539154b270e109cbbe48",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
@@ -174,7 +174,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C65 finite Good Camp is integrated and Mac signed-copy verified through shop, expanded meal, deferred research, recruitment and cold replay. Phone remains C62/disconnected; native camp and Box energy UI/full-game acceptance pending.",
+      "currentBlock": "C66 corrects three incense slots and one-based IDs during travel. Full 1300 backend/87 iOS and signed-copy travel/refund/cold checks pass. Equipped inputs are fixtures; incense set/unset/consumption/effects and native UI remain pending. Phone unchanged C62/disconnected.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -4126,7 +4126,7 @@
         "preview-original-style-ui-before-implementation"
       ]
     },
-    "candidateUnderVerification": 65,
+    "candidateUnderVerification": 66,
     "iphoneNativeValidationPaused": true,
     "sourceChangesNotYetOnPhone": true,
     "energyCapacityC63": {
@@ -4238,10 +4238,10 @@
     },
     "currentDetailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 233,
+      "scenarios": 234,
       "counts": {
         "pending": 157,
-        "partial": 75,
+        "partial": 76,
         "failed-native-awaiting-fix-verification": 1
       },
       "fullGameAccepted": false
@@ -4468,9 +4468,103 @@
           "fullGameAccepted": false
         }
       }
+    },
+    "incenseSlotsC66": {
+      "document": "progress/ios-incense-slots-C66-20261205.json",
+      "installed": false,
+      "tests": {
+        "sharedBackend": {
+          "passed": 1300,
+          "seconds": 126.498
+        },
+        "ios": {
+          "passed": 87,
+          "seconds": 26.452
+        },
+        "newBackendCases": 3,
+        "newNativeContractCases": 3
+      },
+      "versionCorrection": {
+        "previousTravelMaximum": 2,
+        "currentNativeMaximum": 3,
+        "nativeSlotIds": [
+          1,
+          2,
+          3
+        ],
+        "officialAnnouncement": "https://www.pokemonsleep.net/en/news/343431333739343830363430393436313737/",
+        "introducedIn": "3.8.0",
+        "nativeIndexPlusOneAssignmentChecked": true,
+        "invalidZeroFourthAndDuplicateSlotsRejectedBeforeWorldMutation": true,
+        "threeGenericIncensesRetained": true,
+        "incompatibleThirdPokemonIncenseReturnedExactlyOnce": true
+      },
+      "nativeEffectsConfirmed": {
+        "PokemonExpUp": 30,
+        "CoinUp": 40,
+        "PokemonPowerRecoverUp": 50,
+        "ResearchExpUp": 60,
+        "OnePokemonIncrease": 70
+      },
+      "signedMacQa": {
+        "first": {
+          "candidate": 66,
+          "phase": "first",
+          "exactSignedRuntime": true,
+          "partners": 512,
+          "threeSlotEquippedInputFixture": true,
+          "nativeSlots": [
+            1,
+            2,
+            3
+          ],
+          "twoTravelTicketsPurchasedWith300Diamonds": true,
+          "threeGenericIncensesRetainedDuringActualHttpTravel": true,
+          "incompatibleThirdPokemonIncenseReturnedExactlyOnce": true,
+          "oldRequestsDoNotChargeOrRefundAgain": true,
+          "independentColdRestartVerified": false,
+          "allOriginalPartnersTeamHistoryRecipesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "incenseSetUnsetConsumptionOrEffectsVerified": false,
+          "originalUiVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 66,
+          "phase": "cold",
+          "exactSignedRuntime": true,
+          "partners": 512,
+          "threeSlotEquippedInputFixture": true,
+          "nativeSlots": [
+            1,
+            2,
+            3
+          ],
+          "twoTravelTicketsPurchasedWith300Diamonds": true,
+          "threeGenericIncensesRetainedDuringActualHttpTravel": true,
+          "incompatibleThirdPokemonIncenseReturnedExactlyOnce": true,
+          "oldRequestsDoNotChargeOrRefundAgain": true,
+          "independentColdRestartVerified": true,
+          "allOriginalPartnersTeamHistoryRecipesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "incenseSetUnsetConsumptionOrEffectsVerified": false,
+          "originalUiVerified": false,
+          "fullGameAccepted": false
+        }
+      },
+      "equippedInputFixtureOnly": true,
+      "incenseSetUnsetConsumptionAndEffectsAccepted": false
     }
   },
   "next": [
+    "Actual native three-slot selection and travel UI.",
+    "Incense equip/unset and atomic sleep consumption with every effect owner.",
+    "C63 Box energy fix native UI, remaining ordinary gameplay, weekly events and full same-IPA regression.",
+    "Original-save-copy import and later original-style editor.",
     "Original Good Camp confirmation/result, active display and actual expiry UI on iPhone.",
     "C63 Box energy-list correction and capacity expansion original UI.",
     "Incense equip/unset, research effects and exact-once consumption.",

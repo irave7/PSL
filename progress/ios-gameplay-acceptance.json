@@ -6,11 +6,11 @@
   "fullGameAccepted": false,
   "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 65,
+  "candidateUnderVerification": 66,
   "apkBaselineCases": 114,
   "counts": {
     "pending": 157,
-    "partial": 75,
+    "partial": 76,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -5038,6 +5038,26 @@
         "ios-good-camp-C65-20261205.json"
       ],
       "note": "1297後端／84iOS通過；最新512伙伴副本完成原生形狀HTTP購券、118→177鍋量料理119份、7+1訪客研究、收服至513、獨立冷重啟。來源及手機未改。幫忙係數採已固定MIT社群模型，額外訪客採明示本機抽選；隱藏官方權重及原版UI未宣稱驗收。"
+    },
+    {
+      "id": "D119",
+      "group": "local_progression",
+      "title": "原版三個薰香槽位與換島返還",
+      "operation": "設定槽位1／2／3→換島→第三槽不適用時返還→重啟／重試",
+      "expected": "三個適用薰香保留；不適用的第三槽只返還一次；非法編號不先結算獎勵。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C66-signed-three-equipped-input-fixture-and-native-slot-contract",
+        "取消與條件不足": "partial-C66-zero-fourth-and-duplicate-rejection",
+        "重試與中斷恢復": "partial-C66-native-http-duplicate-does-not-refund-again",
+        "冷重啟保存": "partial-C66-independent-process-signed-copy",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-incense-slots-C66-20261205.json"
+      ],
+      "note": "1300後端／87iOS及精確簽名副本換島、返還與獨立冷重啟通過。三槽裝配只是假設輸入，未宣稱裝配／卸下API或消耗與實際效果已完成；原版槽位UI及完整遊戲仍待。"
     }
   ],
   "routeInventory": {
