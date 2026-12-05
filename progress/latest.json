@@ -3372,13 +3372,54 @@
       "lateFailureRollbackVerified": true,
       "ambiguousCandyRefusesWholeWrite": true,
       "shardsMax": 999999999,
-      "totalDiamondsMax": 9999,
-      "sleepPointsMax": 50000,
+      "totalDiamondsMax": null,
+      "sleepPointsMax": null,
       "familyCandyMax": 9999,
       "potExpansionLevel": 25,
       "basePotCapacity": 87,
       "permanentCampTicketCancelled": true,
-      "rewardSaturationAndShopUseEdgesPending": true
+      "rewardSaturationAndShopUseEdgesPending": true,
+      "currentCorrection": {
+        "date": "2026-12-05",
+        "candidateUnderTest": 59,
+        "installedCandidate": 56,
+        "previousCombinedDiamond9999CeilingRetracted": true,
+        "previousSleepPoint50000GameplayCeilingRetracted": true,
+        "verification": "Executed the original bounded ARM64 resource-limit arithmetic in an isolated Mac harness; checked its original parameter names. No phone or gameplay state used.",
+        "nativeChecks": {
+          "dreamShards": 999999999,
+          "freeDiamondField": 2147483647,
+          "paidDiamondField": 50000,
+          "familyCandy": 9999
+        },
+        "combinedDiamondStorage": "Original getter adds the two signed32 fields in Int64; generic9999 fallback is not a combined diamond ceiling.",
+        "sleepPointGameplayCeilingVerified": false,
+        "requestedTargets": {
+          "dreamShards": 499999999,
+          "totalDiamonds": 49999,
+          "sleepPoints": 25000,
+          "familyCandy": 4999,
+          "basePotCapacity": 87
+        },
+        "sleepPointTargetMeaning": "configured numerical target; not claimed to be half a verified original gameplay ceiling",
+        "keepPaidDiamondBalance": true,
+        "recurringRefill": false,
+        "permanentGoodCampTicket": false,
+        "phonePresetApplied": false,
+        "uninstalledObsoleteCandidates": [
+          57,
+          58
+        ],
+        "fullGameAccepted": false
+      },
+      "incorrectHistoricalCeilingsRetracted": true,
+      "currentRequestedTargets": {
+        "dreamShards": 499999999,
+        "totalDiamonds": 49999,
+        "sleepPoints": 25000,
+        "familyCandy": 4999,
+        "basePotCapacity": 87
+      }
     }
   },
   "next": [
