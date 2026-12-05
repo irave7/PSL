@@ -1,24 +1,29 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C93r1",
+  "candidate": "C94r1",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
-    "backend": 1556,
-    "ios": 202,
-    "researchFocused": 49
+    "backend": 1557,
+    "ios": 206,
+    "shopFocused": 56,
+    "originalShopContract": 3,
+    "nativeEditorControls": 29
   },
-  "ordinaryShiny": {
-    "localProvisionalQ10000": 30,
-    "officialProbabilityVerified": false,
-    "medalAndEventMultipliersVerified": false
+  "editorShop": {
+    "enabled": true,
+    "localPriceEach": 100,
+    "quantityEach": 1,
+    "purchaseQuota": null,
+    "originalUiAndSprites": true,
+    "backendAndNativeCatalogueMatch": true,
+    "nativeProductObjectsAndNamesBound": 2,
+    "nativeNewProductVisualAndPurchasePending": true,
+    "signedPurchaseUseAndColdPassed": true,
+    "noColdStockRefill": true
   },
-  "frozenResearchPanelsRetained": true,
-  "signedThreeProcessResearchCaptureAndColdPassed": true,
-  "nativeColdCampPassed": true,
-  "observedBoxDetailTeamEnergyAgree": true,
-  "nativeCurrentResearchCapturePendingDailyReset": true,
+  "nativeOriginalPackCancelAndColdShopPassed": true,
   "originalCorePartnersPreserved": 514,
   "checklist": {
     "scenarios": 246,
