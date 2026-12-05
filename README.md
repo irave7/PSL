@@ -2,6 +2,7 @@
 
 PSLocal standalone project progress. Full gameplay has not been accepted.
 
+- [C64 premium point shop, local permission option and purchase-to-seed-use cold proof (Mac only)](progress/ios-premium-shop-C64-20261205.md)
 - [C63 Box energy projection and capacity expansion: Mac verified, phone C62 unchanged](progress/ios-energy-capacity-C63-20261205.md)
 - [C62 helper whistle, durable pending box, partial collection and mixed skill receipts](progress/ios-whistle-C62-20261205.md)
 - [C61 foreground listener recovery, native camp resume and paired cold-save proof](progress/ios-background-listener-C61-20261205.md)

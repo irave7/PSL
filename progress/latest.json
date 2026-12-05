@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-energy-capacity-C63-20261205.md",
+    "progressDocument": "progress/ios-premium-shop-C64-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": false,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 63,
+      "candidate": 64,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137215267,
-      "ipaSha256": "5b868520d52fb6f124ad1a91d7cb2c60168c498e0d8f39198f7e1d7658801d7f",
+      "ipaBytes": 137218312,
+      "ipaSha256": "f291b684dd4debf2333238040a4edc401bb45726038a7613bc8d88da348846f6",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 133,
+      "serviceModulesVerified": 134,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -174,7 +174,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C63 Mac-only signed build: Box list active-membership energy projection and four capacity expansions. HTTP and separate-process cold-copy checks pass; installed C62 remains unchanged. User disconnected iPhone; fixed native UI and full-gameplay acceptance pending.",
+      "currentBlock": "C64 Mac-only signed package includes premium point catalog, legacy-compatible route-bound receipts and explicit default-off local permission. Exact signed copy purchase->main-seed use->cold retry passes. Phone remains C62/disconnected; original UI, C63 energy fix and full-game acceptance pending.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -4126,7 +4126,7 @@
         "preview-original-style-ui-before-implementation"
       ]
     },
-    "candidateUnderVerification": 63,
+    "candidateUnderVerification": 64,
     "iphoneNativeValidationPaused": true,
     "sourceChangesNotYetOnPhone": true,
     "energyCapacityC63": {
@@ -4238,17 +4238,121 @@
     },
     "currentDetailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 231,
+      "scenarios": 232,
       "counts": {
-        "pending": 161,
-        "partial": 69,
+        "pending": 159,
+        "partial": 72,
         "failed-native-awaiting-fix-verification": 1
       },
       "fullGameAccepted": false
+    },
+    "premiumShopC64": {
+      "document": "progress/ios-premium-shop-C64-20261205.json",
+      "installed": false,
+      "tests": {
+        "sharedBackend": {
+          "passed": 1274,
+          "seconds": 122.94
+        },
+        "ios": {
+          "passed": 80,
+          "seconds": 24.454
+        },
+        "newBackendPremiumAndPermissionCases": 18,
+        "newNativeContractAndArithmeticCases": 3
+      },
+      "premiumShop": {
+        "path": "/api/sleep/point-premium-exchange",
+        "requestFields": [
+          "udVer",
+          "ecsid",
+          "ecIts"
+        ],
+        "originalMasterPremiumCatalogSeparateFromNormal": true,
+        "originalNativePremiumEnum": 2,
+        "unexpiredNativePermissionRequired": true,
+        "legacyOrdinaryReceiptHashesAndSchemaPreserved": true,
+        "newPremiumIntentBoundToRoute": true,
+        "atomicWalletItemsStockJournalAndReceipt": true,
+        "nativeBagAndItemLimitsRetained": true,
+        "oldReceiptStillRetryableAfterPermissionExpires": true,
+        "crossRouteReplayRejected": true,
+        "expiredStockResetWithoutRewindingOtherPeriods": true,
+        "nativeUiPurchaseAndMonthBoundaryVerified": false
+      },
+      "localPermission": {
+        "defaultEnabled": false,
+        "explicitInternalOptionAndCliPrepared": true,
+        "enabledOnlyInQaCopy": true,
+        "enabledOnPhone": false,
+        "billingOrStoreKitUsed": false,
+        "durableEnableDisableAndRefresh": true,
+        "newItemsPointsOrMonthlyGiftsGranted": false,
+        "exchangeLimitsResetByPermissionChange": false,
+        "policy": "local-permanent-permission-with-safe-rolling-native-expiry-v1",
+        "expiryHorizonDays": 365,
+        "renewWithinDays": 30,
+        "clientClockRange": "positive-signed-int32-Unix-seconds",
+        "originalLeftDaysMathUses32BitSecondDifference": true,
+        "farFutureYear9999WouldOverflowOriginalDisplay": true,
+        "unchangedOriginalArm64ArithmeticExecuted": true,
+        "allPremiumBenefitsOrEditorUiCompleted": false
+      },
+      "signedMacQa": {
+        "first": {
+          "candidate": 64,
+          "phase": "first",
+          "exactSignedRuntime": true,
+          "premiumCatalogPurchaseAndMainSeedUseHttpVerified": true,
+          "masterPriceAndOneItemDebitVerified": true,
+          "naturallyEligibleRetainedInactivePartnerUsed": true,
+          "panelWasNotLoweredToForceEligibility": true,
+          "activeTeamEnergyForecastsAndSkillBanksUnchanged": true,
+          "identityAndResearchHistoryRetained": true,
+          "localPermissionExplicitlyEnabledOnlyOnQaCopy": true,
+          "defaultStartupDidNotEnablePremium": true,
+          "permissionAndPurchaseAndPanelSurviveColdRestart": false,
+          "oldPurchaseAndSeedRetriesDoNotRepeatEffects": true,
+          "crossRouteReplayRejected": true,
+          "sourcePairedBackupUnchanged": true,
+          "phoneAccessed": false,
+          "remoteFetchForbidden": true,
+          "nativeResourceBridgeIsExplicitMacFixture": true,
+          "originalUiVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 64,
+          "phase": "cold",
+          "exactSignedRuntime": true,
+          "premiumCatalogPurchaseAndMainSeedUseHttpVerified": true,
+          "masterPriceAndOneItemDebitVerified": true,
+          "naturallyEligibleRetainedInactivePartnerUsed": true,
+          "panelWasNotLoweredToForceEligibility": true,
+          "activeTeamEnergyForecastsAndSkillBanksUnchanged": true,
+          "identityAndResearchHistoryRetained": true,
+          "localPermissionExplicitlyEnabledOnlyOnQaCopy": true,
+          "defaultStartupDidNotEnablePremium": true,
+          "permissionAndPurchaseAndPanelSurviveColdRestart": true,
+          "oldPurchaseAndSeedRetriesDoNotRepeatEffects": true,
+          "crossRouteReplayRejected": true,
+          "sourcePairedBackupUnchanged": true,
+          "phoneAccessed": false,
+          "remoteFetchForbidden": true,
+          "nativeResourceBridgeIsExplicitMacFixture": true,
+          "originalUiVerified": false,
+          "fullGameAccepted": false
+        }
+      }
     }
   },
   "next": [
-    "Mac: remaining premium point shop, items, weekly activities and ordinary gameplay coverage.",
+    "Mac: finite Good Camp item/expiry, incense/collection routes, manual pending research and weekly activities.",
+    "Original premium catalog/purchase/result UI, insufficient balance, full bag and actual monthly transition.",
+    "Original-style local permission control after ordinary gameplay stabilizes; remaining premium benefit rules.",
+    "C63 Box energy list and four capacity upgrades on iPhone.",
+    "Remaining ordinary gameplay, manual pending research, weekly event effects and same-IPA regression.",
+    "Original-save-copy import and later Pokemon/item editor interfaces.",
     "C63 native Box list energy versus team/detail after switch, recovery and cold restart; phone currently disconnected.",
     "C63 original bag, Box and pot expansion confirmation, cancellation and result UI.",
     "Original native whistle use/box/pickup animation and cross-skill UI operation.",

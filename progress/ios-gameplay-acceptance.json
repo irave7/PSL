@@ -6,11 +6,11 @@
   "fullGameAccepted": false,
   "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 63,
+  "candidateUnderVerification": 64,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 161,
-    "partial": 69,
+    "pending": 159,
+    "partial": 72,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -2200,10 +2200,10 @@
       "iosStatus": "partial",
       "checks": {
         "原版介面完成": "partial-native-C32-and-C33",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pass-observed-C33",
+        "數值與存檔正確": "partial-C64-premium-Master-catalog-signed-purchase-and-seed-use",
+        "取消與條件不足": "partial-C64-expiry-balance-capacity-native-limit-unit-tests",
+        "重試與中斷恢復": "partial-C64-legacy-receipts-cross-route-rollback-and-concurrent-retry",
+        "冷重啟保存": "partial-C64-independent-process-signed-copy",
         "素材與排版": "pending"
       },
       "apkReference": {
@@ -2212,9 +2212,10 @@
         "note": "3.9.1點數商店400點購薰香及冷啟動通過；3.10.0價目、限購、刷新與權益待重驗。"
       },
       "evidence": [
-        "ios-research-media-C33-20261205.json"
+        "ios-research-media-C33-20261205.json",
+        "ios-premium-shop-C64-20261205.json"
       ],
-      "note": "C33原版一般交換處150點換1份寶可莎布蕾；點數5499→5349、持有37→38、限購30→29，唯一收據及完整重啟保存；其餘商品／進階商店待驗。"
+      "note": "C33原版一般交換處150點換1份寶可莎布蕾；點數5499→5349、持有37→38、限購30→29，唯一收據及完整重啟保存；其餘商品／進階商店待驗。 C64進階兌換、購買種子使用及獨立冷重試已在簽名副本驗證。本地永久權限內部開關與安全到期顯示已準備，預設關閉，未在手機啟用；全部月卡福利、原版設定UI及月界仍待。"
     },
     {
       "id": "I093",
@@ -3839,17 +3840,20 @@
       "title": "商店不足與滿包",
       "operation": "點數不足／物品包滿→嘗試購買",
       "expected": "正常提示，沒有扣點後不發物",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C64-premium-Master-catalog-signed-purchase-and-seed-use",
+        "取消與條件不足": "partial-C64-expiry-balance-capacity-native-limit-unit-tests",
+        "重試與中斷恢復": "partial-C64-legacy-receipts-cross-route-rollback-and-concurrent-retry",
+        "冷重啟保存": "partial-C64-independent-process-signed-copy",
         "素材與排版": "pending"
       },
-      "evidence": [],
-      "phase": "normal-gameplay"
+      "evidence": [
+        "ios-premium-shop-C64-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": " C64進階兌換、購買種子使用及獨立冷重試已在簽名副本驗證。本地永久權限內部開關與安全到期顯示已準備，預設關閉，未在手機啟用；全部月卡福利、原版設定UI及月界仍待。"
     },
     {
       "id": "D061",
@@ -4145,17 +4149,20 @@
       "title": "永久本地月卡",
       "operation": "啟用本地資格→一般／進階商店→兌換",
       "expected": "不觸發官方付款；點數、限購、發物正確",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C64-premium-Master-catalog-signed-purchase-and-seed-use",
+        "取消與條件不足": "partial-C64-expiry-balance-capacity-native-limit-unit-tests",
+        "重試與中斷恢復": "partial-C64-legacy-receipts-cross-route-rollback-and-concurrent-retry",
+        "冷重啟保存": "partial-C64-independent-process-signed-copy",
         "素材與排版": "pending"
       },
-      "evidence": [],
-      "phase": "after-normal-gameplay"
+      "evidence": [
+        "ios-premium-shop-C64-20261205.json"
+      ],
+      "phase": "after-normal-gameplay",
+      "note": " C64進階兌換、購買種子使用及獨立冷重試已在簽名副本驗證。本地永久權限內部開關與安全到期顯示已準備，預設關閉，未在手機啟用；全部月卡福利、原版設定UI及月界仍待。"
     },
     {
       "id": "D078",
@@ -4986,6 +4993,26 @@
         "ios-energy-capacity-C63-20261205.json"
       ],
       "note": "C62真機已重現，C63修正列表快取上場標記；八組ARM64適配器執行及77項iOS檢查通過。手機斷線後只做Mac驗證，修正版UI仍待，不標示已修復完成。"
+    },
+    {
+      "id": "D117",
+      "group": "local_progression",
+      "title": "進階點數交換、種子使用與跨路由重試",
+      "operation": "原版進階交換處→選主技能種子→確認→給符合資格隊員使用→完整重啟→重試",
+      "expected": "按進階Master價格扣點、只發一份物品、使用只升一級；一般商店舊收據相容，跨路由不重複扣發。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C64-signed-http-native-price-purchase-use",
+        "取消與條件不足": "partial-C64-expired-permission-insufficient-and-full-bag-unit-tests",
+        "重試與中斷恢復": "partial-C64-route-bound-and-legacy-receipt-tests",
+        "冷重啟保存": "partial-C64-separate-process-purchase-and-use-old-replay",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-premium-shop-C64-20261205.json"
+      ],
+      "note": "1274後端／80iOS與精確簽名包副本HTTP及獨立重啟通過。沒有改低個體面板以強迫使用；原版進階商店及結果UI、實際月界仍待，手機C62保持。"
     }
   ],
   "routeInventory": {
