@@ -4,13 +4,13 @@
   "client": "3.10.0-1614",
   "updated": "2026-12-05",
   "fullGameAccepted": false,
-  "installedCandidate": 61,
+  "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 61,
+  "candidateUnderVerification": 62,
   "apkBaselineCases": 114,
   "counts": {
     "pending": 164,
-    "partial": 65
+    "partial": 66
   },
   "acceptanceGates": [
     "原版介面完成",
@@ -4939,6 +4939,26 @@
         "ios-ingredient-ticket-C60-20261205.json"
       ],
       "note": "1234服務/60iOS及精確簽名包購買/使用/獨立重啟通過；真機覆蓋及舊資料保存核對。原版食材券結果彈窗仍待實際點擊；抽選概率明列本機策略，非官方已核實值。"
+    },
+    {
+      "id": "D115",
+      "group": "local_progression",
+      "title": "幫手哨子使用、分批領取與技能複合領取",
+      "operation": "原版背包→使用一個哨子→營地物品箱→分批領取／技能時同步領取→冷重啟",
+      "expected": "保存來源與等級、食材容量安全、樹果能量只計一次；不改自然幫忙／技能銀行，舊重試不吞新箱。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C62-original-wire-and-signed-copy-local-production-policy",
+        "取消與條件不足": "partial-C62-empty-item-pending-box-capacity-unit-tests",
+        "重試與中斷恢復": "partial-C62-mixed-skill-whistle-atomic-unit-and-signed-cold-http",
+        "冷重啟保存": "partial-C62-signed-copy-pending-box-and-own-phone-old-state-preservation",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-whistle-C62-20261205.json"
+      ],
+      "note": "1247服務／70iOS及簽名包實際HTTP使用/分批領取/獨立冷重啟通過，真機更新與冷存檔核對。原版哨子動畫及領取UI尚待；三小時最大活力速度及完整次數向下取整為明示本機模型，官方隱藏抽選／小數處理、跨週及EX仍待核實。"
     }
   ],
   "routeInventory": {

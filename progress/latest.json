@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-background-listener-C61-20261205.md",
+    "progressDocument": "progress/ios-whistle-C62-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": true,
@@ -84,7 +84,7 @@
       "playableIpa": false
     },
     "originalUiCandidate": {
-      "candidate": 61,
+      "candidate": 62,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -97,13 +97,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137205561,
-      "ipaSha256": "75a92a2d01f982a201124056ada90b541d9e21f35093892c2ac0bc698bd73acd",
+      "ipaBytes": 137211275,
+      "ipaSha256": "68e4455795bc11049c353b8dc4590f21fd78e4d459178f25cc045c7cef268179",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 131,
+      "serviceModulesVerified": 132,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -173,7 +173,7 @@
       "parameterFixInstalled": true,
       "birthdayAndLoginHttp200": true,
       "previousError": "-000002",
-      "currentBlock": "C61 installed with paired save and full-process cold verification. Captured C60 foreground loopback refusal with live thread/open descriptor; managed listener closure/rebind now verified in same-process native title59s and camp72s, HTTP200 and game requests continue. Mirror coordinate control intermittent. Remaining full-gameplay ledger pending.",
+      "currentBlock": "C62 installed with existing paired save and completed cold-boot freshness proof. Whistle use/partial collection/mixed skill transaction and exact signed HTTP/cold copy verified. Native original title observed; whistle UI and remaining full-gameplay ledger pending; mirror clicking intermittent noWindowsAvailable.",
       "termsWebKitFixMacVerified": true,
       "termsFixInstalled": true,
       "fullNewGameVerified": false,
@@ -188,11 +188,18 @@
     },
     "officialSaveCopy": {
       "implemented": false,
-      "priority": "deferred-until-new-game-playable",
+      "priority": "prepare-complete-export-and-versioned-isolated-import-contract-in-parallel",
       "contract": "read-only-export-to-new-independent-local-save",
       "officialTransferCodesUsed": false,
       "sharedDocumentsReadOnlyInventory": true,
-      "officialSaveContentsRead": false
+      "officialSaveContentsRead": false,
+      "pendingRequirements": [
+        "complete-versioned-export-source",
+        "independent-world-import-validation",
+        "identity-remap-and-no-credential-copy",
+        "paired-world-help-and-media-consistency",
+        "cold-restart-and-isolation-proof"
+      ]
     },
     "combinedPreflight": {
       "schemaVersion": 1,
@@ -555,7 +562,7 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 61,
+      "candidate": 62,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -568,13 +575,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137205561,
-      "ipaSha256": "75a92a2d01f982a201124056ada90b541d9e21f35093892c2ac0bc698bd73acd",
+      "ipaBytes": 137211275,
+      "ipaSha256": "68e4455795bc11049c353b8dc4590f21fd78e4d459178f25cc045c7cef268179",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 131,
+      "serviceModulesVerified": 132,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -586,7 +593,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 61,
+      "candidate": 62,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -599,13 +606,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137205561,
-      "ipaSha256": "75a92a2d01f982a201124056ada90b541d9e21f35093892c2ac0bc698bd73acd",
+      "ipaBytes": 137211275,
+      "ipaSha256": "68e4455795bc11049c353b8dc4590f21fd78e4d459178f25cc045c7cef268179",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 131,
+      "serviceModulesVerified": 132,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -617,8 +624,8 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": true,
-    "latestSignedCandidate": 61,
-    "installedCandidate": 61,
+    "latestSignedCandidate": 62,
+    "installedCandidate": 62,
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -1225,43 +1232,46 @@
         "fullGameAccepted": false
       },
       "latestStorageAndUpdateEvidence": {
-        "candidate": 61,
+        "candidate": 62,
         "originalTitleObserved": true,
         "evidence": {
           "first": {
-            "candidate": 61,
+            "candidate": 62,
             "phase": "first",
             "ownBundleOnly": true,
             "originalAppAccessed": false,
             "everyExistingPartnerHistoryAndWorldTablePreserved": true,
-            "noSchemaChange": true,
+            "onlyTwoEmptyWhistleReceiptTablesAdded": true,
             "resourcePresetNotRepeated": true,
             "currentResourcesPreserved": true,
             "helpingExactlyMatchesNormalElapsedTimeProjection": true,
             "noNew400Or503": true,
             "freshRuntimeReportMatchesIncrementedBoot": true,
             "fullProcessColdRestart": false,
-            "nativeListenerBackgroundUiVerified": false,
-            "fullGameAccepted": false
+            "nativeWhistleUiVerified": false,
+            "fullGameAccepted": false,
+            "whistleReceiptTablesDurable": true
           },
           "cold": {
-            "candidate": 61,
-            "phase": "cold-2",
+            "candidate": 62,
+            "phase": "cold",
             "ownBundleOnly": true,
             "originalAppAccessed": false,
             "everyExistingPartnerHistoryAndWorldTablePreserved": true,
-            "noSchemaChange": true,
+            "onlyTwoEmptyWhistleReceiptTablesAdded": false,
             "resourcePresetNotRepeated": true,
             "currentResourcesPreserved": true,
             "helpingExactlyMatchesNormalElapsedTimeProjection": true,
             "noNew400Or503": true,
             "freshRuntimeReportMatchesIncrementedBoot": true,
             "fullProcessColdRestart": true,
-            "nativeListenerBackgroundUiVerified": false,
-            "fullGameAccepted": false
+            "nativeWhistleUiVerified": false,
+            "fullGameAccepted": false,
+            "whistleReceiptTablesDurable": true
           }
         },
-        "olderGameplayEvidenceRetainedAtOriginalCandidate": true
+        "olderGameplayEvidenceRetainedAtOriginalCandidate": true,
+        "nativeWhistleUiVerified": false
       },
       "latestBackgroundResumeEvidence": {
         "candidate": 61,
@@ -1323,11 +1333,11 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 229,
+      "scenarios": 230,
       "apkReferenceTopics": 114,
-      "additionalBranches": 115,
+      "additionalBranches": 116,
       "pending": 164,
-      "partial": 65,
+      "partial": 66,
       "fullGameAccepted": false
     },
     "lastNativeGameplayVerifiedCandidate": 53,
@@ -3960,13 +3970,169 @@
           "gameplayRequestsRetried": false
         }
       }
+    },
+    "whistleC62": {
+      "candidate": 62,
+      "document": "progress/ios-whistle-C62-20261205.json",
+      "nativeContract": {
+        "usePath": "/api/item/use-pickup-whistle",
+        "useFields": [
+          "udVer",
+          "tzof",
+          "stzof"
+        ],
+        "oneItemType23Id1": true,
+        "receivePath": "/api/field/receive-whistle-items",
+        "collectionUnitFields": [
+          "item",
+          "typ",
+          "num",
+          "pId"
+        ],
+        "pendingBoxField": "flditems.whist",
+        "pendingRowsRetainSourceLevel": true,
+        "useAndReceiveResponsesContainOnlyUd": true,
+        "originalNonemptyBoxUseGuardVerified": true,
+        "compoundSkillColwhAtomicOwner": true
+      },
+      "localProductionPolicy": {
+        "name": "local-native-whistle-three-hour-max-energy-whole-help-v1",
+        "hours": 3,
+        "maxEnergyIntervalFactor": "45/100",
+        "teamHelpingBonusIncluded": true,
+        "currentEnergyNotSpent": true,
+        "naturalClockForecastsSkillBankAndPityUnchanged": true,
+        "noSkillDraw": true,
+        "wholeHelpRounding": "floor",
+        "persistentDomainSeparatedHmacDraw": true,
+        "officialHiddenRandomnessOrFractionalRoundingVerified": false,
+        "goodCampAndEventProductionBonusesNotApplied": true
+      },
+      "atomicCollection": {
+        "nativePartialClaim": true,
+        "foodCapacityCheckedWithoutDroppingRemainder": true,
+        "berriesCreditSnorlaxEnergyUsingFrozenSourceLevel": true,
+        "noSecondOrdinaryBerryBox": true,
+        "itemDebitBoxHistoryAndWorldJournalShareTransaction": true,
+        "mixedSkillNaturalPickupWhistleShareOneWorldTransaction": true,
+        "committedSkillMirrorRecoveryDoesNotRegrantWhistle": true,
+        "checkpointBoundRetryAndCrossRouteRetry": true,
+        "oldRetryDoesNotConsumeLaterBox": true
+      },
+      "tests": {
+        "sharedBackend": {
+          "passed": 1247,
+          "seconds": 123.723
+        },
+        "ios": {
+          "passed": 70,
+          "seconds": 14.268
+        },
+        "newWhistleCases": 13,
+        "newOriginalIosContractCases": 2
+      },
+      "signedMacQa": {
+        "first": {
+          "candidate": 62,
+          "phase": "first",
+          "exactSignedRuntime": true,
+          "explicitMacResourceFixture": true,
+          "nativeUseOneItemAndSeparatePendingBox": true,
+          "nativePartialCollection": true,
+          "berriesCreditEnergyWithoutSecondOrdinaryBerryBox": true,
+          "sourceLevelsRetained": true,
+          "naturalForecastsSkillBanksAndPityUnchanged": true,
+          "all520Panels21HistoriesUnchanged": true,
+          "signedBackgroundListenerRebindKeepsPendingBox": true,
+          "pairedSourceUnchanged": true,
+          "oldRequestsNeverDuplicateCredit": true,
+          "independentProcessColdReplay": false,
+          "originalUiUseVerified": false,
+          "officialRngOrFractionalHelpRoundingVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 62,
+          "phase": "cold",
+          "exactSignedRuntime": true,
+          "explicitMacResourceFixture": true,
+          "nativeUseOneItemAndSeparatePendingBox": true,
+          "nativePartialCollection": true,
+          "berriesCreditEnergyWithoutSecondOrdinaryBerryBox": true,
+          "sourceLevelsRetained": true,
+          "naturalForecastsSkillBanksAndPityUnchanged": true,
+          "all520Panels21HistoriesUnchanged": true,
+          "signedBackgroundListenerRebindKeepsPendingBox": true,
+          "pairedSourceUnchanged": true,
+          "oldRequestsNeverDuplicateCredit": true,
+          "independentProcessColdReplay": true,
+          "originalUiUseVerified": false,
+          "officialRngOrFractionalHelpRoundingVerified": false,
+          "fullGameAccepted": false
+        }
+      },
+      "nativeStorage": {
+        "first": {
+          "candidate": 62,
+          "phase": "first",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+          "onlyTwoEmptyWhistleReceiptTablesAdded": true,
+          "resourcePresetNotRepeated": true,
+          "currentResourcesPreserved": true,
+          "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+          "noNew400Or503": true,
+          "freshRuntimeReportMatchesIncrementedBoot": true,
+          "fullProcessColdRestart": false,
+          "nativeWhistleUiVerified": false,
+          "fullGameAccepted": false,
+          "whistleReceiptTablesDurable": true
+        },
+        "cold": {
+          "candidate": 62,
+          "phase": "cold",
+          "ownBundleOnly": true,
+          "originalAppAccessed": false,
+          "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+          "onlyTwoEmptyWhistleReceiptTablesAdded": false,
+          "resourcePresetNotRepeated": true,
+          "currentResourcesPreserved": true,
+          "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+          "noNew400Or503": true,
+          "freshRuntimeReportMatchesIncrementedBoot": true,
+          "fullProcessColdRestart": true,
+          "nativeWhistleUiVerified": false,
+          "fullGameAccepted": false,
+          "whistleReceiptTablesDurable": true
+        }
+      },
+      "nativeWhistleUiVerified": false
+    },
+    "editorInterfacePlan": {
+      "officialSaveCopy": "not-implemented-contract-and-completeness-preparation-can-start",
+      "officialSaveCopyRequires": [
+        "complete-versioned-export-source",
+        "independent-world-import-validation",
+        "identity-remap-and-no-credential-copy",
+        "paired-world-help-and-media-consistency",
+        "cold-restart-and-isolation-proof"
+      ],
+      "editor": "deferred-until-ordinary-core-stable",
+      "editorRequires": [
+        "normal-rule-path-and-edit-path-separated",
+        "atomic-validation-and-backup",
+        "preview-original-style-ui-before-implementation"
+      ]
     }
   },
   "next": [
-    "Longer repeated camp background/foreground and all interrupted-operation UI branches.",
-    "Native manual first/second pending-camp research and all3 sleep-type/date controls.",
-    "First Settings blank notice, weekly event effects, remaining full-gameplay ledger, official-save-copy and later editing interfaces.",
-    "Native point-shop to ingredient-ticket reward-popup operation remains pending."
+    "Original native whistle use/box/pickup animation and cross-skill UI operation.",
+    "Whistle cross-week/field/EX interactions and exact original server fractional rounding.",
+    "Remaining ordinary skills/items/shops/manual research/weekly activities and same-IPA full regression.",
+    "Official-save-copy import and later Pokemon/item editor interfaces.",
+    "Manual first/second pending-camp research and three sleep-type/date controls.",
+    "First Settings blank notice and actual weekly event effects."
   ],
   "onlineResources": {
     "platform": "android",

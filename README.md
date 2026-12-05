@@ -2,6 +2,7 @@
 
 PSLocal standalone project progress. Full gameplay has not been accepted.
 
+- [C62 helper whistle, durable pending box, partial collection and mixed skill receipts](progress/ios-whistle-C62-20261205.md)
 - [C61 foreground listener recovery, native camp resume and paired cold-save proof](progress/ios-background-listener-C61-20261205.md)
 - [C60 ingredient-ticket purchase/use, native cold storage and title-only background observation](progress/ios-ingredient-ticket-C60-20261205.md)
 - [C59 requested resources, 49,999 diamonds and native cold storage proof](progress/ios-resource-preset-C59-20261205.md)

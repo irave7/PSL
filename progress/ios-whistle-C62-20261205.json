@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 62,
+  "installed": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137211275,
+    "ipaSha256": "68e4455795bc11049c353b8dc4590f21fd78e4d459178f25cc045c7cef268179",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 132,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1247,
+      "seconds": 123.723
+    },
+    "ios": {
+      "passed": 70,
+      "seconds": 14.268
+    },
+    "newWhistleCases": 13,
+    "newOriginalIosContractCases": 2
+  },
+  "sourcePins": {
+    "count": 327,
+    "unchangedAfterTestsAndBuild": true
+  },
+  "nativeContract": {
+    "usePath": "/api/item/use-pickup-whistle",
+    "useFields": [
+      "udVer",
+      "tzof",
+      "stzof"
+    ],
+    "oneItemType23Id1": true,
+    "receivePath": "/api/field/receive-whistle-items",
+    "collectionUnitFields": [
+      "item",
+      "typ",
+      "num",
+      "pId"
+    ],
+    "pendingBoxField": "flditems.whist",
+    "pendingRowsRetainSourceLevel": true,
+    "useAndReceiveResponsesContainOnlyUd": true,
+    "originalNonemptyBoxUseGuardVerified": true,
+    "compoundSkillColwhAtomicOwner": true
+  },
+  "localProductionPolicy": {
+    "name": "local-native-whistle-three-hour-max-energy-whole-help-v1",
+    "hours": 3,
+    "maxEnergyIntervalFactor": "45/100",
+    "teamHelpingBonusIncluded": true,
+    "currentEnergyNotSpent": true,
+    "naturalClockForecastsSkillBankAndPityUnchanged": true,
+    "noSkillDraw": true,
+    "wholeHelpRounding": "floor",
+    "persistentDomainSeparatedHmacDraw": true,
+    "officialHiddenRandomnessOrFractionalRoundingVerified": false,
+    "goodCampAndEventProductionBonusesNotApplied": true
+  },
+  "atomicCollection": {
+    "nativePartialClaim": true,
+    "foodCapacityCheckedWithoutDroppingRemainder": true,
+    "berriesCreditSnorlaxEnergyUsingFrozenSourceLevel": true,
+    "noSecondOrdinaryBerryBox": true,
+    "itemDebitBoxHistoryAndWorldJournalShareTransaction": true,
+    "mixedSkillNaturalPickupWhistleShareOneWorldTransaction": true,
+    "committedSkillMirrorRecoveryDoesNotRegrantWhistle": true,
+    "checkpointBoundRetryAndCrossRouteRetry": true,
+    "oldRetryDoesNotConsumeLaterBox": true
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 62,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "nativeUseOneItemAndSeparatePendingBox": true,
+      "nativePartialCollection": true,
+      "berriesCreditEnergyWithoutSecondOrdinaryBerryBox": true,
+      "sourceLevelsRetained": true,
+      "naturalForecastsSkillBanksAndPityUnchanged": true,
+      "all520Panels21HistoriesUnchanged": true,
+      "signedBackgroundListenerRebindKeepsPendingBox": true,
+      "pairedSourceUnchanged": true,
+      "oldRequestsNeverDuplicateCredit": true,
+      "independentProcessColdReplay": false,
+      "originalUiUseVerified": false,
+      "officialRngOrFractionalHelpRoundingVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 62,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "explicitMacResourceFixture": true,
+      "nativeUseOneItemAndSeparatePendingBox": true,
+      "nativePartialCollection": true,
+      "berriesCreditEnergyWithoutSecondOrdinaryBerryBox": true,
+      "sourceLevelsRetained": true,
+      "naturalForecastsSkillBanksAndPityUnchanged": true,
+      "all520Panels21HistoriesUnchanged": true,
+      "signedBackgroundListenerRebindKeepsPendingBox": true,
+      "pairedSourceUnchanged": true,
+      "oldRequestsNeverDuplicateCredit": true,
+      "independentProcessColdReplay": true,
+      "originalUiUseVerified": false,
+      "officialRngOrFractionalHelpRoundingVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "ownUpdate": {
+    "candidate": 62,
+    "installed": true,
+    "ownBundleOnly": true,
+    "backupPairedIntegrity": true,
+    "worldTablesAndIdentityPreservedExceptBootCounter": true,
+    "helpingTablesPreserved": true,
+    "originalAppLaunchedOrWritten": false,
+    "launched": true
+  },
+  "nativeStorage": {
+    "first": {
+      "candidate": 62,
+      "phase": "first",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+      "onlyTwoEmptyWhistleReceiptTablesAdded": true,
+      "resourcePresetNotRepeated": true,
+      "currentResourcesPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNew400Or503": true,
+      "freshRuntimeReportMatchesIncrementedBoot": true,
+      "fullProcessColdRestart": false,
+      "nativeWhistleUiVerified": false,
+      "fullGameAccepted": false,
+      "whistleReceiptTablesDurable": true
+    },
+    "cold": {
+      "candidate": 62,
+      "phase": "cold",
+      "ownBundleOnly": true,
+      "originalAppAccessed": false,
+      "everyExistingPartnerHistoryAndWorldTablePreserved": true,
+      "onlyTwoEmptyWhistleReceiptTablesAdded": false,
+      "resourcePresetNotRepeated": true,
+      "currentResourcesPreserved": true,
+      "helpingExactlyMatchesNormalElapsedTimeProjection": true,
+      "noNew400Or503": true,
+      "freshRuntimeReportMatchesIncrementedBoot": true,
+      "fullProcessColdRestart": true,
+      "nativeWhistleUiVerified": false,
+      "fullGameAccepted": false,
+      "whistleReceiptTablesDurable": true
+    }
+  },
+  "nativeOriginalTitleObserved": true,
+  "nativeWhistleUseAndPickupUiVerified": false,
+  "nativeCoordinateControlFailure": "intermittent-noWindowsAvailable",
+  "previousC61ListenerImplementationUnchanged": true,
+  "nextInterfaces": {
+    "officialSaveCopy": "not-implemented-contract-and-completeness-preparation-can-start",
+    "officialSaveCopyRequires": [
+      "complete-versioned-export-source",
+      "independent-world-import-validation",
+      "identity-remap-and-no-credential-copy",
+      "paired-world-help-and-media-consistency",
+      "cold-restart-and-isolation-proof"
+    ],
+    "editor": "deferred-until-ordinary-core-stable",
+    "editorRequires": [
+      "normal-rule-path-and-edit-path-separated",
+      "atomic-validation-and-backup",
+      "preview-original-style-ui-before-implementation"
+    ]
+  },
+  "pending": [
+    "Original native whistle use/box/pickup animation and cross-skill UI operation.",
+    "Whistle cross-week/field/EX interactions and exact original server fractional rounding.",
+    "Remaining ordinary skills/items/shops/manual research/weekly activities and same-IPA full regression.",
+    "Official-save-copy import and later Pokemon/item editor interfaces."
+  ],
+  "originalAppAccessed": false,
+  "saveOrOriginalBinariesPublished": false
+}
