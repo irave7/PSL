@@ -6,11 +6,11 @@
   "fullGameAccepted": false,
   "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 64,
+  "candidateUnderVerification": 65,
   "apkBaselineCases": 114,
   "counts": {
-    "pending": 159,
-    "partial": 72,
+    "pending": 157,
+    "partial": 75,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -3364,17 +3364,20 @@
       "title": "週日與露營券乘算",
       "operation": "星期日及露營券組合→料理預覽→實作",
       "expected": "鍋量、成功率及能量乘算順序與原版一致",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C65-finite-camp-integrated-help-capacity-pot-and-research",
+        "取消與條件不足": "partial-C65-item-count-native-strict-limit-and-expiry-tests",
+        "重試與中斷恢復": "partial-C65-atomic-rollback-concurrency-old-schema-and-receipt-tests",
+        "冷重啟保存": "partial-C65-signed-copy-independent-restart",
         "素材與排版": "pending"
       },
-      "evidence": [],
-      "phase": "normal-gameplay"
+      "evidence": [
+        "ios-good-camp-C65-20261205.json"
+      ],
+      "phase": "normal-gameplay",
+      "note": " C65正常168小時露營券已接入，600組原版ARM64料理算術與簽名副本購券、超出未加成鍋量料理、研究收服及冷重啟通過；原版操作和到期UI仍待。"
     },
     {
       "id": "D036",
@@ -4170,18 +4173,20 @@
       "title": "露營券有限期限使用與到期",
       "operation": "啟用→幫忙／容量／料理／研究→重開",
       "expected": "依正常露營券期限、容量和幫忙效果處理；永久常駐要求已由使用者取消。",
-      "iosStatus": "pending",
+      "iosStatus": "partial",
       "checks": {
         "原版介面完成": "pending",
-        "數值與存檔正確": "pending",
-        "取消與條件不足": "pending",
-        "重試與中斷恢復": "pending",
-        "冷重啟保存": "pending",
+        "數值與存檔正確": "partial-C65-finite-camp-integrated-help-capacity-pot-and-research",
+        "取消與條件不足": "partial-C65-item-count-native-strict-limit-and-expiry-tests",
+        "重試與中斷恢復": "partial-C65-atomic-rollback-concurrency-old-schema-and-receipt-tests",
+        "冷重啟保存": "partial-C65-signed-copy-independent-restart",
         "素材與排版": "pending"
       },
-      "evidence": [],
+      "evidence": [
+        "ios-good-camp-C65-20261205.json"
+      ],
       "phase": "after-normal-gameplay",
-      "note": "保留普通遊玩露營券驗收；不再以永久常駐為交付條件。"
+      "note": "保留普通遊玩露營券驗收；不再以永久常駐為交付條件。 C65正常168小時露營券已接入，600組原版ARM64料理算術與簽名副本購券、超出未加成鍋量料理、研究收服及冷重啟通過；原版操作和到期UI仍待。"
     },
     {
       "id": "D079",
@@ -5013,6 +5018,26 @@
         "ios-premium-shop-C64-20261205.json"
       ],
       "note": "1274後端／80iOS與精確簽名包副本HTTP及獨立重啟通過。沒有改低個體面板以強迫使用；原版進階商店及結果UI、實際月界仍待，手機C62保持。"
+    },
+    {
+      "id": "D118",
+      "group": "local_progression",
+      "title": "有限露營券使用、幫忙進度、料理與首輪研究",
+      "operation": "鑽石商店購券→使用→幫忙→料理→首輪／第二輪研究→到期／續期→重啟",
+      "expected": "168小時加成按時間區間套用；不重抽已保存結果、丟失物品、重複扣券或重複收服。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C65-signed-http-purchase-use-meal-research-recruitment",
+        "取消與條件不足": "partial-C65-unit-native-count-limit-expiry-and-second-sleep",
+        "重試與中斷恢復": "partial-C65-atomic-outbox-concurrent-and-old-request-replay",
+        "冷重啟保存": "partial-C65-independent-process-signed-copy",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-good-camp-C65-20261205.json"
+      ],
+      "note": "1297後端／84iOS通過；最新512伙伴副本完成原生形狀HTTP購券、118→177鍋量料理119份、7+1訪客研究、收服至513、獨立冷重啟。來源及手機未改。幫忙係數採已固定MIT社群模型，額外訪客採明示本機抽選；隱藏官方權重及原版UI未宣稱驗收。"
     }
   ],
   "routeInventory": {

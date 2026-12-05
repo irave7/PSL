@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "candidate": 65,
+  "installed": false,
+  "installedCandidate": 62,
+  "phoneValidationPaused": true,
+  "fullGameAccepted": false,
+  "signedAudit": {
+    "schemaVersion": 1,
+    "scope": "mac-static-independent-original-ui-audit",
+    "bundleIdentifier": "io.pokesleepsgp.psl",
+    "signedAndStrictlyVerified": true,
+    "machOBinaries": 73,
+    "resolvedDependencies": 228,
+    "allNativeBinariesArm64AndClear": true,
+    "zipMatchesSignedTree": true,
+    "independentKeychainEntitlements": true,
+    "sharedOfficialCapabilities": false,
+    "originalLicenseFilesIncluded": false,
+    "originalFilesCheckedBeforeSigning": 904,
+    "ipaBytes": 137225803,
+    "ipaSha256": "577c62009ad4aca1b0d8b158e14fd3c4116963b1bc3f5b7068c33ac116b627e0",
+    "originalUiExecutionVerified": false,
+    "playableGameVerified": false,
+    "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+    "fullWorldIntegration": true,
+    "serviceModulesVerified": 136,
+    "commonDataFilesVerified": 8,
+    "synchronousPreMainGatePrepared": true,
+    "nativeUnkeyedCachePrepared": true,
+    "approvedAppIconApplied": true,
+    "staticAssetMetadataFilesVerified": 16,
+    "originalDocumentFilesVerified": 10,
+    "privateInitialSaveMediaFilesVerified": 15,
+    "nativeResourceTransportLinked": true,
+    "downloadableResourceIndexConfigured": true
+  },
+  "tests": {
+    "sharedBackend": {
+      "passed": 1297,
+      "seconds": 122.73
+    },
+    "ios": {
+      "passed": 84,
+      "seconds": 24.878
+    },
+    "newCampBackendCases": 23,
+    "newNativeContractAndArithmeticCases": 4,
+    "nativePotArithmeticCombinations": 600
+  },
+  "sourcePins": {
+    "count": 342,
+    "unchangedAfterTestsBuildAndMacQa": true
+  },
+  "finiteCamp": {
+    "path": "/api/item/use-camp-set",
+    "nativeRequestFields": [
+      "udVer",
+      "uCnt"
+    ],
+    "nativeItemType": 21,
+    "nativeItemId": 1,
+    "durationHours": 168,
+    "permanentPreset": false,
+    "nativeMainField": "bo7i",
+    "nativeSpanFields": [
+      "sta",
+      "exp"
+    ],
+    "historyPreserved": true,
+    "startInclusiveAndExpiryExclusive": true,
+    "nativeRemainingTimeMaximumIsStrict": true,
+    "nativeMaximumSeconds": 5184000,
+    "atomicItemDebitTimelineJournalAndClockOutbox": true,
+    "oldReceiptsRemainIdempotentAfterRenewalOrExpiry": true,
+    "olderClockReceiptSchemaAndDigestUnchanged": true,
+    "newClockSnapshotCarriesCampTimeline": true
+  },
+  "helping": {
+    "partialWorkPreserved": true,
+    "immutableEarnedItemsAndBankedSkillsPreserved": true,
+    "futureDrawIdentityPreservedWhileDeadlinesMove": true,
+    "activationAndExpiryIntegratedWithEnergyTicks": true,
+    "carryCapacityUsesEventTime": true,
+    "heldItemsNotDiscardedWhenCapacityShrinks": true,
+    "speedMultiplier": "6/5",
+    "carryCapacity": "ceil(base*6/5)",
+    "coefficientSource": "nitoyon/pokesleep-tool@660dcbdcfe848bde02cd6ee1f7f162cc264401f3 (MIT)",
+    "officialHiddenServerRoundingVerified": false
+  },
+  "cooking": {
+    "originalUnchangedArm64FunctionExecuted": true,
+    "noEventOrder": "ceil((base*(2 if Sunday else 1)+flatSkill)*1.5) while camp active",
+    "expiredCampHasNoPotBonus": true,
+    "normalSkillBuffConsumptionRetained": true,
+    "mealDoesNotConsumeAnotherTicketOrEraseExpiry": true
+  },
+  "research": {
+    "eligibilityFrozenAtSleepStart": true,
+    "firstDailyResearchOnly": true,
+    "extraHungryVisitorCount": 1,
+    "extraDoesNotSpendOrdinaryDrowsyBudget": true,
+    "maximumOrdinary8PlusExtra1UnitTested": true,
+    "extraSelectionPolicy": "local_uniform_rank_sleep_type_extra_without_budget-v1",
+    "officialHiddenLotteryVerified": false,
+    "laterActivationDoesNotChangeEarlierSession": true,
+    "secondDailyResearchHasNoExtra": true,
+    "legacyStartedSessionsNotBackfilled": true
+  },
+  "signedMacQa": {
+    "first": {
+      "candidate": 65,
+      "phase": "first",
+      "exactSignedRuntime": true,
+      "initialPartners": 512,
+      "finalPartners": 513,
+      "nativeDiamondShop500Purchase": true,
+      "oneTicketDebitAnd168HourExpiry": true,
+      "earnedHelpItemsAndSkillsPreserved": true,
+      "mealExceedsNonCampCapacity": true,
+      "mealNormalCapacity": 118,
+      "mealCampCapacity": 177,
+      "firstManualResearchNaturalVisitors": 7,
+      "extraHungryVisitors": 1,
+      "explicitDeferredResearchAndNativeMasterBiscuitRecruitment": true,
+      "independentColdPreservesResearchAndRecruitedPartner": false,
+      "allHistoricalRequestsReplayWithoutRepeatedRewards": true,
+      "sourcePairUnchanged": true,
+      "explicitMacResourceBridgeFixture": true,
+      "remoteFetchForbidden": true,
+      "phoneAccessed": false,
+      "originalUiVerified": false,
+      "officialHiddenLotteryVerified": false,
+      "fullGameAccepted": false
+    },
+    "cold": {
+      "candidate": 65,
+      "phase": "cold",
+      "exactSignedRuntime": true,
+      "initialPartners": 512,
+      "finalPartners": 513,
+      "nativeDiamondShop500Purchase": true,
+      "oneTicketDebitAnd168HourExpiry": true,
+      "earnedHelpItemsAndSkillsPreserved": true,
+      "mealExceedsNonCampCapacity": true,
+      "mealNormalCapacity": 118,
+      "mealCampCapacity": 177,
+      "firstManualResearchNaturalVisitors": 7,
+      "extraHungryVisitors": 1,
+      "explicitDeferredResearchAndNativeMasterBiscuitRecruitment": true,
+      "independentColdPreservesResearchAndRecruitedPartner": true,
+      "allHistoricalRequestsReplayWithoutRepeatedRewards": true,
+      "sourcePairUnchanged": true,
+      "explicitMacResourceBridgeFixture": true,
+      "remoteFetchForbidden": true,
+      "phoneAccessed": false,
+      "originalUiVerified": false,
+      "officialHiddenLotteryVerified": false,
+      "fullGameAccepted": false
+    }
+  },
+  "harnessDiagnostics": {
+    "retainedPrivateFailedCopies": 2,
+    "reasons": [
+      "Harness assumed optional sleep history used all rather than its valid upd baseline.",
+      "Harness predicted visitor count before End reconciled already-earned automatic berry energy."
+    ],
+    "productChangesRequired": false,
+    "sourceOrPhoneReset": false
+  },
+  "c63EnergyFixAndC64PremiumIncluded": true,
+  "originalAppAccessed": false,
+  "phoneAccessed": false,
+  "sourceSaveOrOriginalBinariesPublished": false,
+  "pending": [
+    "Original Good Camp confirmation/result, active display and actual expiry UI on iPhone.",
+    "C63 Box energy-list correction and capacity expansion original UI.",
+    "Incense equip/unset, research effects and exact-once consumption.",
+    "Remaining ordinary gameplay, weekly-event effect owners, same-IPA full regression.",
+    "Original-save-copy import and later original-style Pokemon/item editor."
+  ]
+}
