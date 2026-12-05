@@ -58,5 +58,36 @@
     "noUiMutation": true,
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
-  }
+  },
+  "sourceWorkStage": "C106-Mac-EX-rule-preparation",
+  "latestMacRegression": {
+    "backend": 1586,
+    "backendSeconds": 178.865,
+    "ios": 241,
+    "iosSeconds": 72.834,
+    "focusedExRules": 7,
+    "focusedOriginalIosExContract": 5,
+    "exFieldBerryAndWeeklyEffectCombinations": 108,
+    "originalExScalingCases": 91
+  },
+  "exRulePreparation": {
+    "readOnlyNativeExRules": true,
+    "versionedDetachedContexts": true,
+    "mainSubAndMismatchedEffectsSeparated": true,
+    "nativeMainFavoritePoolValidated": true,
+    "originalIosMultiplierFunctionsExecuted": true,
+    "exAndEventSkillEffectsStackedInPureCalculator": true,
+    "rawIndividualPanelsUnchanged": true,
+    "unverifiedHiddenProbabilitiesNotInvented": true,
+    "unknownFutureSchemasRejected": true,
+    "exTravelEnabled": false,
+    "helpingClockAdapterComplete": false,
+    "exResearchAdapterComplete": false,
+    "exMissionSettlementComplete": false,
+    "ordinaryFieldGuardsRetained": true,
+    "newExModuleNotInInstalledRuntime": true
+  },
+  "newCandidateBuilt": false,
+  "newCandidateInstalled": false,
+  "exGameplayAccepted": false
 }
