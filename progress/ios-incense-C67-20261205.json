@@ -190,5 +190,14 @@
     "Weekly-event effect owners and field-travel event-availability alignment.",
     "C63 energy-list correction native UI and full same-IPA regression.",
     "Remaining ordinary gameplay, original-save-copy import and later original-style editor."
-  ]
+  ],
+  "c69Correction": {
+    "supersededBy": "ios-research-events-C69-20261205.json",
+    "earlierCaptureAndStyleCombinedScalingWasIncorrect": true,
+    "originalClientAddsCaptureRewardsSeparatelyWithoutMultiplying": true,
+    "originalClientRoundsEachStyleRewardUpwardsInSingle": true,
+    "newResearchUsesCorrectedRule": true,
+    "oldSessionsAndReceiptsRetainIssuedContract": true,
+    "oldPublishedQaRemainsHistoricalEvidenceNotCurrentRewardAccuracyProof": true
+  }
 }

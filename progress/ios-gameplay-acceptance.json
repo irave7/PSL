@@ -6,11 +6,11 @@
   "fullGameAccepted": false,
   "installedCandidate": 62,
   "lastNativeVerifiedCandidate": 54,
-  "candidateUnderVerification": 68,
+  "candidateUnderVerification": 69,
   "apkBaselineCases": 114,
   "counts": {
     "pending": 155,
-    "partial": 80,
+    "partial": 81,
     "failed-native-awaiting-fix-verification": 1
   },
   "acceptanceGates": [
@@ -4800,9 +4800,10 @@
         "素材與排版": "pending"
       },
       "evidence": [
-        "ios-pending-manual-C49-20261205.json"
+        "ios-pending-manual-C49-20261205.json",
+        "ios-research-events-C69-20261205.json"
       ],
-      "note": "已核對12月7日技能週及重疊新月原版資料與公告；完整技能、遭遇權重、任務、入口尚未接入，不因查得排程而冒稱活動正常。未知官方UP數值不捏造。"
+      "note": "已核對12月7日技能週及重疊新月原版資料與公告；完整技能、遭遇權重、任務、入口尚未接入，不因查得排程而冒稱活動正常。未知官方UP數值不捏造。 C69已接入六類活動研究結算。更正C67合計後乘倍：收服獎勵單獨加入、睡姿逐個Single向上取整；舊研究契約不追改。每周幫忙技能／特殊訪客與實機UI仍待。"
     },
     {
       "id": "D107",
@@ -5083,9 +5084,10 @@
       },
       "evidence": [
         "ios-incense-C67-20261205.json",
-        "ios-event-incense-C68-20261205.json"
+        "ios-event-incense-C68-20261205.json",
+        "ios-research-events-C69-20261205.json"
       ],
-      "note": "1315後端／90iOS、528寶可夢薰香組合及精確簽名包副本兩段研究／收服／重啟通過。缺少道具僅在副本補入，無面板或活力造值。原版UI、官方隱藏抽選／取整、盒內恢復交互及每周活動仍待。 C68已統一活動期間裝配／研究／換島的薰香島嶼判定；每周技能及研究結算仍待。"
+      "note": "1315後端／90iOS、528寶可夢薰香組合及精確簽名包副本兩段研究／收服／重啟通過。缺少道具僅在副本補入，無面板或活力造值。原版UI、官方隱藏抽選／取整、盒內恢復交互及每周活動仍待。 C68已統一活動期間裝配／研究／換島的薰香島嶼判定；每周技能及研究結算仍待。 C69已接入六類活動研究結算。更正C67合計後乘倍：收服獎勵單獨加入、睡姿逐個Single向上取整；舊研究契約不追改。每周幫忙技能／特殊訪客與實機UI仍待。"
     },
     {
       "id": "D121",
@@ -5106,6 +5108,26 @@
         "ios-event-incense-C68-20261205.json"
       ],
       "note": "1320後端／92iOS及精確簽名包副本HTTP通過；過去活動起訖僅在隔離記憶體測試中移動，缺少薰香僅補入副本。非今日官方活動；原版UI與完整每周活動仍待。"
+    },
+    {
+      "id": "D122",
+      "group": "sleep_research",
+      "title": "六類活動研究結算、薰香叠乘及獎勵精度",
+      "operation": "活動期間開始→活動外結算／重啟→薰香→收服→報告→獨立冷重啟與重送",
+      "expected": "開始資格固定；同類取最大、薰香叠乘；額外點數只首段；睡姿逐個向上取整、收服另加；舊收據不變。",
+      "iosStatus": "partial",
+      "checks": {
+        "原版介面完成": "pending",
+        "數值與存檔正確": "partial-C69-six-family-owners-and180-original-native-arithmetic-executions",
+        "取消與條件不足": "partial-C69-first-second-bonus-points-overlap-and-invalid-frame-tests",
+        "重試與中斷恢復": "partial-C69-research-commit-rollback-and-historical-request-replay",
+        "冷重啟保存": "partial-C69-three-independent-exact-signed-copy-processes",
+        "素材與排版": "pending"
+      },
+      "evidence": [
+        "ios-research-events-C69-20261205.json"
+      ],
+      "note": "1331後端／97iOS及未改Master活動735實際簽名副本研究／收服／冷重啟通過。僅副本補入集中薰香；無活動日期、面板或活力造值。睡意之力／糖果取整仍屬本地策略；研究副技能／條件／EX、特殊訪客、原版UI與完整活動尚待。"
     }
   ],
   "routeInventory": {

@@ -54,7 +54,7 @@
       "debuggerFreeRunVerified": true,
       "playableGame": false
     },
-    "progressDocument": "progress/ios-event-incense-C68-20261205.md",
+    "progressDocument": "progress/ios-research-events-C69-20261205.md",
     "decryptedExportQualified": true,
     "embeddedHostVerifiedOnPhone": true,
     "phoneCurrentlyRequired": false,
@@ -594,7 +594,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 68,
+      "candidate": 69,
       "schemaVersion": 1,
       "scope": "mac-static-independent-original-ui-audit",
       "bundleIdentifier": "io.pokesleepsgp.psl",
@@ -607,13 +607,13 @@
       "sharedOfficialCapabilities": false,
       "originalLicenseFilesIncluded": false,
       "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137235345,
-      "ipaSha256": "e3457c85755d0a3c00ca89734b9846966ee0584bac56ccda66210604a47f84d8",
+      "ipaBytes": 137237568,
+      "ipaSha256": "0b7c399104c3777edf98851f90dcc085ddeac2d2b83629d4ae129af0c2455f90",
       "originalUiExecutionVerified": false,
       "playableGameVerified": false,
       "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
       "fullWorldIntegration": true,
-      "serviceModulesVerified": 139,
+      "serviceModulesVerified": 140,
       "commonDataFilesVerified": 8,
       "synchronousPreMainGatePrepared": true,
       "nativeUnkeyedCachePrepared": true,
@@ -625,7 +625,7 @@
       "downloadableResourceIndexConfigured": true
     },
     "latestSignedCandidateInstalled": false,
-    "latestSignedCandidate": 68,
+    "latestSignedCandidate": 69,
     "installedCandidate": 62,
     "packagedChain": {
       "schemaVersion": 1,
@@ -1334,11 +1334,11 @@
     "detailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.md",
       "machineDocument": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 236,
+      "scenarios": 237,
       "apkReferenceTopics": 114,
-      "additionalBranches": 122,
+      "additionalBranches": 123,
       "pending": 155,
-      "partial": 80,
+      "partial": 81,
       "fullGameAccepted": false,
       "failedNativeAwaitingFixVerification": 1
     },
@@ -3436,12 +3436,15 @@
       "indiscriminatePopupSuppression": false
     },
     "weeklyActivities": {
-      "status": "official-and-master-contracts-reviewed-not-enabled",
+      "status": "partial-frozen-research-owners-and-incense-island-overrides",
       "skillWeekStartLocal": "2026-12-07T04:00:00",
       "skillWeekEndLocalInclusive": "2026-12-14T03:59:59",
       "officialSource": "https://www.pokemonsleep.net/zh/news/343537393639393336363036363931333333/",
       "overlapAndSleepStartSnapshotRequired": true,
-      "unknownOfficialEncounterOddsInvented": false
+      "unknownOfficialEncounterOddsInvented": false,
+      "researchEffectsEnabledForNewSessions": true,
+      "helpingSkillModifiersEnabled": false,
+      "specialEncounterOddsVerified": false
     },
     "coreClaimsShopSocial": {
       "candidate": 53,
@@ -4127,7 +4130,7 @@
         "preview-original-style-ui-before-implementation"
       ]
     },
-    "candidateUnderVerification": 68,
+    "candidateUnderVerification": 69,
     "iphoneNativeValidationPaused": true,
     "sourceChangesNotYetOnPhone": true,
     "energyCapacityC63": {
@@ -4239,10 +4242,10 @@
     },
     "currentDetailedAcceptance": {
       "document": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 236,
+      "scenarios": 237,
       "counts": {
         "pending": 155,
-        "partial": 80,
+        "partial": 81,
         "failed-native-awaiting-fix-verification": 1
       },
       "fullGameAccepted": false
@@ -4711,6 +4714,15 @@
           "officialHiddenLotteryOrRoundingVerified": false,
           "fullGameAccepted": false
         }
+      },
+      "c69Correction": {
+        "supersededBy": "ios-research-events-C69-20261205.json",
+        "earlierCaptureAndStyleCombinedScalingWasIncorrect": true,
+        "originalClientAddsCaptureRewardsSeparatelyWithoutMultiplying": true,
+        "originalClientRoundsEachStyleRewardUpwardsInSingle": true,
+        "newResearchUsesCorrectedRule": true,
+        "oldSessionsAndReceiptsRetainIssuedContract": true,
+        "oldPublishedQaRemainsHistoricalEvidenceNotCurrentRewardAccuracyProof": true
       }
     },
     "incenseEventC68": {
@@ -4806,10 +4818,175 @@
         "A simulated QA process clock was used; neither host clock nor iPhone was changed.",
         "Original device UI has not been checked."
       ]
+    },
+    "researchEventsC69": {
+      "document": "progress/ios-research-events-C69-20261205.json",
+      "installed": false,
+      "tests": {
+        "sharedBackend": {
+          "passed": 1331,
+          "seconds": 128.415
+        },
+        "ios": {
+          "passed": 97,
+          "seconds": 27.422
+        },
+        "newBackendCases": 11,
+        "newIosNativeCases": 5,
+        "unchangedFullResearchExpFunctionExecutions": 90,
+        "unchangedCoinTerminalExecutions": 90
+      },
+      "researchEvents": {
+        "families": [
+          "sleep_power",
+          "pokemon_exp",
+          "sleep_points",
+          "candy",
+          "coin",
+          "research_exp"
+        ],
+        "eligibilityFrozenAtSleepStart": true,
+        "neverRebuiltFromCurrentCalendarAtReport": true,
+        "sameKindUsesLargestValue": true,
+        "incenseStacksMultiplicatively": true,
+        "onlyFirstSleepGetsEventExtraPoints": true,
+        "secondSleepKeepsOtherBonuses": true,
+        "nativeEventBuffTypes": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          10
+        ],
+        "nativeBuffValuesArePercentages": true,
+        "originalMasterCalendarRetained": true,
+        "powerUsedConsistentlyForVisitorBudgetAndIncense": true,
+        "reportIncludesUnmultipliedCapturePlusSumOfRoundedStyles": true,
+        "rankCapExpConversionHappensAfterRewardCalculation": true,
+        "recordDoesNotCreditPendingPointsTwice": true,
+        "atomicIncenseGrowthPowerOverflowCandyAndResearchCommit": true,
+        "legacyWithoutNewPolicyNeverBackfilled": true
+      },
+      "c67Correction": {
+        "supersededBy": "ios-research-events-C69-20261205.json",
+        "earlierCaptureAndStyleCombinedScalingWasIncorrect": true,
+        "originalClientAddsCaptureRewardsSeparatelyWithoutMultiplying": true,
+        "originalClientRoundsEachStyleRewardUpwardsInSingle": true,
+        "newResearchUsesCorrectedRule": true,
+        "oldSessionsAndReceiptsRetainIssuedContract": true,
+        "oldPublishedQaRemainsHistoricalEvidenceNotCurrentRewardAccuracyProof": true
+      },
+      "signedMacQa": {
+        "first": {
+          "candidate": 69,
+          "phase": "first",
+          "exactSignedRuntime": true,
+          "initialPartners": 512,
+          "finalPartners": 512,
+          "actualUnmodifiedMasterEvent": 735,
+          "eventDateFixture": false,
+          "explicitMissingIncenseStockKeys": [
+            "17_4"
+          ],
+          "noPanelOrEnergyFixtures": true,
+          "firstSleepBonusPoints": 1000,
+          "pokemonExpEventPercent": 300,
+          "growthIncenseCombinedExpPer1000": 6000,
+          "drowsyPowerEventPercent": 200,
+          "nativeEventBuffRowsRetained": true,
+          "perStyleSingleCeilRewardsVerified": true,
+          "captureRewardsSeparatelyUnmultiplied": false,
+          "firstEndIndependentSecondProcessResume": false,
+          "capturedPartnerAndNewHistorySaved": false,
+          "finalIndependentColdVerified": false,
+          "allHistoricalRequestsIdempotent": true,
+          "original512CorePanelsTeamsAndHistoriesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "hostClockUnchanged": true,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "originalUiVerified": false,
+          "officialHiddenLotteriesAndPowerCandyRoundingVerified": false,
+          "fullGameAccepted": false
+        },
+        "second": {
+          "candidate": 69,
+          "phase": "second",
+          "exactSignedRuntime": true,
+          "initialPartners": 512,
+          "finalPartners": 513,
+          "actualUnmodifiedMasterEvent": 735,
+          "eventDateFixture": false,
+          "explicitMissingIncenseStockKeys": [
+            "17_4"
+          ],
+          "noPanelOrEnergyFixtures": true,
+          "firstSleepBonusPoints": 1000,
+          "pokemonExpEventPercent": 300,
+          "growthIncenseCombinedExpPer1000": 6000,
+          "drowsyPowerEventPercent": 200,
+          "nativeEventBuffRowsRetained": true,
+          "perStyleSingleCeilRewardsVerified": true,
+          "captureRewardsSeparatelyUnmultiplied": true,
+          "firstEndIndependentSecondProcessResume": true,
+          "capturedPartnerAndNewHistorySaved": true,
+          "finalIndependentColdVerified": false,
+          "allHistoricalRequestsIdempotent": true,
+          "original512CorePanelsTeamsAndHistoriesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "hostClockUnchanged": true,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "originalUiVerified": false,
+          "officialHiddenLotteriesAndPowerCandyRoundingVerified": false,
+          "fullGameAccepted": false
+        },
+        "cold": {
+          "candidate": 69,
+          "phase": "cold",
+          "exactSignedRuntime": true,
+          "initialPartners": 512,
+          "finalPartners": 513,
+          "actualUnmodifiedMasterEvent": 735,
+          "eventDateFixture": false,
+          "explicitMissingIncenseStockKeys": [
+            "17_4"
+          ],
+          "noPanelOrEnergyFixtures": true,
+          "firstSleepBonusPoints": 1000,
+          "pokemonExpEventPercent": 300,
+          "growthIncenseCombinedExpPer1000": 6000,
+          "drowsyPowerEventPercent": 200,
+          "nativeEventBuffRowsRetained": true,
+          "perStyleSingleCeilRewardsVerified": true,
+          "captureRewardsSeparatelyUnmultiplied": true,
+          "firstEndIndependentSecondProcessResume": true,
+          "capturedPartnerAndNewHistorySaved": true,
+          "finalIndependentColdVerified": true,
+          "allHistoricalRequestsIdempotent": true,
+          "original512CorePanelsTeamsAndHistoriesRetained": true,
+          "sourcePairUnchanged": true,
+          "phoneAccessed": false,
+          "hostClockUnchanged": true,
+          "nativeResourceBridgeExplicitDenyFixture": true,
+          "originalUiVerified": false,
+          "officialHiddenLotteriesAndPowerCandyRoundingVerified": false,
+          "fullGameAccepted": false
+        }
+      },
+      "remainingUnknowns": [
+        "Sleep-power integer floor and candy Single-ceil remain independent policies, not proven closed-server rounding.",
+        "Research EXP/Dream Shard Bonus subskill owners, conditional/HF/MSP/EX modifiers are not covered here.",
+        "Official hidden UP weights, shiny/hunger/style lottery and special event visitors remain unverified."
+      ]
     }
   },
   "next": [
-    "Weekly skill probability/activation-level and research effect owners remain unimplemented.",
+    "Actual weekly helping skill probability and level modifiers, keeping earned outcomes and old clock receipts stable.",
+    "Mini Candy Boost and research subskill/conditional/EX rule owners.",
+    "Original C63-C69 energy, capacity, premium, camp, incense and research bonus UI on reconnected iPhone.",
+    "Remaining ordinary gameplay and same-IPA full regression; original-save-copy import and later original-style editor.",
     "Unchanged official hidden activity appearance weights and lottery timing remain unverified.",
     "Native C63 energy list and C64-C68 shop/camp/incense UI; full same-IPA gameplay regression.",
     "Remaining ordinary gameplay, official-save-copy import and later original-style editor.",
