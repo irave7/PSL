@@ -1,28 +1,38 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-05",
-  "candidate": "C87r2",
+  "candidate": "C89r1",
   "installed": true,
   "fullGameAccepted": false,
   "macTests": {
-    "backend": 1513,
-    "ios": 196
+    "backend": 1527,
+    "ios": 197
   },
   "nativeObserved": [
-    "seed-food-and-subskill-effects-and-repeat-use",
-    "no-second-subskill-confirmation",
-    "original-nature-font-and-first-row-layout",
-    "mint-result-real-selected-nature-and-original-mark",
-    "inventory-count-refresh",
-    "notes-food-berry-dish-details-and-return"
+    "research-notes-100-percent",
+    "notes-cold-reopen",
+    "dish-and-tip-detail-return",
+    "notes-read-flags-cold-persist",
+    "camp-and-background-help-after-update"
   ],
+  "actualSaveAudited": {
+    "all81RecipesNativeLevel70": true,
+    "nativeLevelInCookingSelectionVisualVerified": false,
+    "historyWalletInventoryTeamAndPanelsPreserved": true,
+    "oneTimePresetReceipt": true
+  },
+  "medalRead": {
+    "nativeWireContractVerified": true,
+    "explicitQaFirstAndColdPassed": true,
+    "fullNativeGameplayVerified": false
+  },
   "pending": [
     "detail-entry-all-field-live-refresh",
-    "native-final-read-marker-cold-reopen",
-    "notes-full-unlock-and-recipe-levels",
-    "medal-followup",
+    "recipe-level-in-cooking-ui-visual-check",
+    "friendship-medals-and-toggles",
     "tool-shop",
-    "whole-game-regression"
+    "whole-game-regression",
+    "universal-unlocked-save-code"
   ],
   "publishedContent": "sanitized-progress-only"
 }
