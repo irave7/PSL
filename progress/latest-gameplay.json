@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C119r2",
+  "candidate": "C126r2",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
@@ -75,21 +75,12 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C123r1-Mac-qualified-health-eligibility-not-installed",
+  "sourceWorkStage": "C126r2 installed; real Health sleep settlement and original-save conversion remain pending",
   "latestMacRegression": {
-    "sourceBackend": 1699,
-    "sourceBackendSeconds": 185.668,
-    "ios": 296,
-    "iosSeconds": 91.317,
-    "iosRegressionCandidate": "C122-unchanged-native-sources",
-    "exactSignedHealthSyncAndBedtime": 35,
-    "exactSignedSeconds": 4.455,
-    "focusedHealth": 26,
-    "focusedHealthSeconds": 3.286,
-    "signedCurrentSaveCopyHttpFirstAndCold": true,
-    "signedHealthPreflightRecordPremiumFourRecruitAndCold": true,
-    "signedBedtimeHttpFirstAndCold": true,
-    "macInstallGatesPassedWithoutDeviceAccess": true
+    "source": 1708,
+    "ios": 323,
+    "exactSignedHealthAndBedtime": 87,
+    "candidate": "C126r2"
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -109,22 +100,17 @@
     "newExModuleNotInInstalledRuntime": true
   },
   "newCandidateBuilt": true,
-  "newCandidateInstalled": false,
+  "newCandidateInstalled": true,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C123r1",
-    "bytes": 137413585,
-    "sha256": "2bd8fa9503faab9111d3e04d331abd23b454e572f248f147569fe3e2fd12554a",
+    "candidate": "C126r2",
+    "bytes": 137414088,
+    "sha256": "6c81ce354ee1811ab5a578890e16100fa8f0414d142b480e11814167063331b0",
     "engineModules": 161,
     "strictAuditPassed": true,
-    "installed": false,
+    "installed": true,
     "virtualPlusIncluded": false,
-    "originalSaveImportIncluded": false,
-    "changedHealthModules": 2,
-    "nativeChangedSources": [
-      "managedUISourceSha256"
-    ],
-    "nativeBooleanSetterHasNoPlusCallersInCandidate": true
+    "originalSaveImportIncluded": false
   },
   "fix": {
     "nativeMewExecutionSkillOwnsEventProfile": true,
@@ -148,9 +134,9 @@
     "remoteResourcesDenied": true,
     "qaRestoredToPhone": false
   },
-  "revision": 1,
-  "installedCandidate": "C119r2",
-  "preparedCandidate": "C123r1",
+  "revision": 2,
+  "installedCandidate": "C126r2",
+  "preparedCandidate": null,
   "c107ExHelping": {
     "schemaVersion": 1,
     "date": "2026-12-06",
@@ -753,7 +739,7 @@
     "premiumRecordedSleepPointTypeFixed": true,
     "healthMenuActuallyVisible": true,
     "nativeHealthLinkDurablyRecorded": true,
-    "historicalHealthSleepAllowedWithinOriginalLookback": true,
+    "historicalHealthSleepAllowedWithinOriginalLookback": false,
     "actualHealthSleepSettlementVerified": false,
     "bedtime": {
       "error": "000002",
@@ -808,7 +794,9 @@
       "deviceClockChanged": false
     },
     "formalDeliveryMustDisableInternalViewportQA": true,
-    "macInstallGatesPassedWithoutDeviceAccess": true
+    "macInstallGatesPassedWithoutDeviceAccess": true,
+    "supersededBy": "C126r2",
+    "priorPreLinkAllowanceClaimIncomplete": true
   },
   "c121HealthSync": {
     "schemaVersion": 1,
@@ -829,7 +817,7 @@
     "localHealthSync": {
       "checkAndExcludeOperationsImplemented": true,
       "originalRequestAndResponseConsumerExecuted": true,
-      "preLinkCutoffStillRemoved": true,
+      "preLinkCutoffStillRemoved": false,
       "originalLookbackPreserved": true,
       "durableIdempotentLocalExclusions": true,
       "healthKitDataWritten": false
@@ -893,7 +881,9 @@
     ],
     "formalDeliveryMustDisableInternalViewportQA": true,
     "macInstallGatesPassedWithoutDeviceAccess": true,
-    "signedAppStillSealedAfterFinalTests": true
+    "signedAppStillSealedAfterFinalTests": true,
+    "supersededBy": "C126r2",
+    "priorPreLinkAllowanceClaimIncomplete": true
   },
   "c123HealthEligibility": {
     "schemaVersion": 1,
@@ -909,7 +899,7 @@
       "unsupportedIosSourcesRejected": true,
       "originalMinimumAndLookbackEnforced": true,
       "manualDurationCannotWeakenHealthRules": true,
-      "preLinkSleepStillAllowed": true,
+      "preLinkSleepStillAllowed": false,
       "lateCommittedRetryStillIdempotent": true,
       "healthPermissionsBypassed": false
     },
@@ -980,6 +970,100 @@
       "虛擬Plus原生設定UI、連線回呼與睡帽皮幫忙",
       "公告活動同步與官方存檔完整唯讀複製"
     ],
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "supersededBy": "C126r2",
+    "priorPreLinkAllowanceClaimIncomplete": true
+  },
+  "c126HealthAndCopy": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "installedCandidate": "C126r2",
+    "newCandidateInstalled": true,
+    "fullGameAccepted": false,
+    "bedtime": {
+      "clockOperationImplemented": true,
+      "nativeStampCursorResetFixed": true,
+      "legacyRepairLimitedToReceiptedTimeResets": true,
+      "earnedRewardsPreserved": true,
+      "atomicAndColdVerified": true,
+      "phoneCampRecoveredWithoutStuckCard": true,
+      "changedTimeThenFullColdPhoneTestPending": true
+    },
+    "health": {
+      "bothNativeLinkTimeClampsRemoved": true,
+      "originalRollingLookbackAndAuthorizationKept": true,
+      "actualSourceSelectionVerified": true,
+      "phoneSyncAttempted": true,
+      "actualHealthSleepSettlementVerified": false,
+      "currentResult": "No new sleep data; source matching and native reader still under investigation",
+      "backendUsesIndependentSaveOverlapOnly": true,
+      "officialSettlementStatusQueried": false
+    },
+    "researchCount": {
+      "hungryFlagNoLongerMisclassifiedAsCampExtra": true,
+      "originalNativeCountPredicateExecuted": true,
+      "ordinaryAndCampAndIncenseCountSeparated": true,
+      "actualNewPhoneResearchCountPending": true
+    },
+    "tests": {
+      "sourceBackend": 1708,
+      "sourceBackendSeconds": 201.922,
+      "ios": 323,
+      "iosSeconds": 101.139,
+      "exactSignedHealthResearchAndBedtime": 87,
+      "exactSignedSeconds": 11.433,
+      "sourcePromiseFocused": 14,
+      "originalNativePromiseCursor": 2,
+      "signedCurrentSaveCopyFirstAndCold": true,
+      "signedHealthPreflightResearchPremiumFourRecruitAndCold": true,
+      "phoneHealthSettlement": false
+    },
+    "package": {
+      "candidate": "C126r2",
+      "bytes": 137414088,
+      "sha256": "6c81ce354ee1811ab5a578890e16100fa8f0414d142b480e11814167063331b0",
+      "engineModules": 161,
+      "strictAuditPassed": true,
+      "installed": true,
+      "virtualPlusIncluded": false,
+      "originalSaveImportIncluded": false
+    },
+    "originalSaveCopy": {
+      "readOnlyCopiesInspected": true,
+      "accountDatabaseCopyStillEncrypted": true,
+      "matchingDecryptionMaterialRequired": true,
+      "decoded": false,
+      "converted": false,
+      "imported": false,
+      "sourceOnlyPolicyUpdated": true,
+      "readOnlyCopySyntheticTests": 4,
+      "sourcePolicyTests": 6,
+      "requestedLocalExtras": [
+        "restore_diamonds_88888",
+        "purchasable_panel_editor_items",
+        "preserve_existing_plus_locally_or_add_max_sleep_hat_if_absent",
+        "permanent_premium"
+      ],
+      "existingProgressMustBePreserved": true,
+      "officialCredentialsMustNotBeImported": true,
+      "officialGameServiceForbiddenAfterImport": true
+    },
+    "virtualPlusSourceOnly": {
+      "nativeAdapterPrepared": true,
+      "includedInSignedCandidate": false,
+      "nativeSettingsAndHelpingAccepted": false
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "pending": 136,
+      "partial": 115
+    },
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
+      "qaRestoredToPhone": false,
+      "deviceClockChanged": false,
+      "healthSamplesSavesCredentialsAssetsSourceAndBinariesPublished": false
+    },
     "formalDeliveryMustDisableInternalViewportQA": true
   }
 }
