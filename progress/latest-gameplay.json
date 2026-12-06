@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C179",
+  "candidate": "C180",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -314,14 +314,7 @@
       "seconds": 26.224
     },
     "currentPickupWorkSourcePins": 4,
-    "changedProjectSourceFilesThisRound": [
-      "ios-runtime/test_research_team_power_contract.py",
-      "local-service/event_calendar.py",
-      "local-service/research_event_rules.py",
-      "local-service/research_protocol.py",
-      "local-service/research_team_power.py",
-      "local-service/test_research_team_power.py"
-    ],
+    "changedProjectSourceFilesThisRound": [],
     "nativeRootsFocused": {
       "passed": 16,
       "seconds": 16.907
@@ -337,7 +330,7 @@
       "seconds": 12.361
     },
     "currentCoordinatorWorkSourcePins": 3,
-    "unchangedProductSourceFiles": 1147,
+    "unchangedProductSourceFiles": 1153,
     "priorC174FullBaseline": {
       "productSourcePins": 1150,
       "fullBackend": {
@@ -369,7 +362,17 @@
     "priorC175EventRegression": {
       "passed": 66,
       "seconds": 7.548
-    }
+    },
+    "fullSuitesReusedFromC179With1153UnchangedProjectPins": true,
+    "nativeDefaultsFocused": {
+      "passed": 11,
+      "seconds": 11.281
+    },
+    "nativeSparseSleepFocused": {
+      "passed": 3,
+      "seconds": 20.765
+    },
+    "currentDefaultsWorkSourcePins": 6
   },
   "acceptance": {
     "cases": 273,
@@ -422,7 +425,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C179",
+    "latestMacCandidate": "C180",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -484,7 +487,9 @@
     "nativeMainAndRemainingRootsMacPrepared": true,
     "authoritativeWorldHelpCoveredCommitFamiliesMacQualified": true,
     "nativeRootCoordinatorMacPrepared": true,
-    "teamCompositionResearchPowerMacVerified": true
+    "teamCompositionResearchPowerMacVerified": true,
+    "nativeJsonDefaultMacPrepared": true,
+    "authoritativeSparseSleepConvertMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1411,6 +1416,34 @@
       "frozenSleepTeam": true,
       "largestWithGoodSleepPower": true,
       "fullActivityGameplayQualified": false
+    },
+    "latestOfficialSourceReview": {
+      "candidate": "C180",
+      "date": "2026-12-07",
+      "references": [
+        {
+          "url": "https://www.pokemonsleep.net/en/news/343532363635313734343935353932343536/",
+          "announcementNumber": 40,
+          "sha256": "c102fcb9a0a058aba22a5e9157514b350d1c6c63ce14bf87fd20753f3bf11d27",
+          "acquiredAtUtc": "2026-12-06T21:00:23.684024+00:00"
+        },
+        {
+          "url": "https://www.pokemonsleep.net/en/news/343639393334323635343830353131343936/",
+          "announcementNumber": 20,
+          "sha256": "0460c0f10c3dc4bd025345c49e6f0acd4061f509a84b91b993201d3737f854c6",
+          "acquiredAtUtc": "2026-12-06T21:00:23.977761+00:00"
+        }
+      ],
+      "firstAndSecondResearchMustBeDistinct": true,
+      "originalDailyRolloverLocalHour": 4,
+      "deferredReportUsesTrackedSleepEvent": true,
+      "sameKindUsesLargestEffect": true,
+      "incenseStacksWithGoodSleep": true,
+      "fullnessExactNumericRateStillUnqualified": true,
+      "userNormalAndExShinyRateExceptionPreserved": true,
+      "productLunarRulesChangedThisRound": false,
+      "fullGoodSleepDayGameplayQualified": false,
+      "fullNewMoonDayGameplayQualified": false
     }
   },
   "conditionalResearchRewards": {
@@ -2512,5 +2545,63 @@
     "phoneAccessed": false,
     "newIpaBuilt": false,
     "fullActivityGameplayQualified": false
+  },
+  "nativeJsonDefaults": {
+    "schemaVersion": 1,
+    "candidate": "C180",
+    "client": "3.10.0-1614",
+    "analysisOnly": true,
+    "source": "pinned-original-ios-generated-formatters-and-constructors",
+    "originalDefaultUnitClasses": 85,
+    "actualTypedObjects": 6048,
+    "actualMissingFields": 9857,
+    "missingNativeNull": 9802,
+    "missingNativeIntegerZero": 55,
+    "actualUnknownFieldsPreserved": 834,
+    "knownValueTypeIssues": 0,
+    "originalGeneratedDeserializeControlFlowExecuted": true,
+    "originalConstructorsExecuted": true,
+    "tokenReaderAndAliasIndexExplicitLeaves": true,
+    "utf8ByteGrammarOrLookupTrieExecuted": false,
+    "nullable32AndInt64PrecisionVerified": true,
+    "unknownNestedPropertiesSkippedByOriginalSwitch": true,
+    "missingMainProgressUsesOriginalDefaultSubclass": true,
+    "missingPokedexFlagsUsesOriginalEnumLength": true,
+    "originalPurchaseAndExchangeConvertInjectDictionaryKeys": true,
+    "actualPurchaseRowsVerified": 4,
+    "actualExchangeRowsVerified": 5,
+    "sparseSleepSourceRows": 24,
+    "missingSleepPowerRows": 17,
+    "missingEventConditionTypeRows": 24,
+    "originalWholeSleepConvertExecuted": true,
+    "originalGetFixSleepPowerExecuted": true,
+    "largestType2EventMultiplierVerified": true,
+    "sleepChildrenCountsPreserved": {
+      "joined": 24,
+      "visitors": 84
+    },
+    "sparseSleepPhotoEnvironment": "explicit-master-unavailable-native-constructor-minus-one-default",
+    "sparseSleepMasterReadyPhotoOrFullActivityQualified": false,
+    "legacySleepPowerUnknownAliasRowsRetained": 14,
+    "legacySleepPowerAliasInferred": false,
+    "authoritativeSourceOrPresenceRewritten": false,
+    "productionGraphMaterializerImplemented": false,
+    "originalFullJsonParserExecuted": false,
+    "nativeSqliteSynced": false,
+    "nativeCacheRebuilt": false,
+    "nativeActivationQualified": false,
+    "productSourceFilesChanged": 0,
+    "unchangedProductSourcePins": 1153,
+    "defaultsFocused": {
+      "passed": 11,
+      "seconds": 11.281
+    },
+    "sparseSleepFocused": {
+      "passed": 3,
+      "seconds": 20.765
+    },
+    "phoneAccessed": false,
+    "officialAppAccessed": false,
+    "newIpaBuilt": false
   }
 }
