@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C129r1",
+  "candidate": "C130r2",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
@@ -57,9 +57,10 @@
     "partial": 115
   },
   "remaining": [
-    "虛擬 Plus 原生設定流程與睡帽皮實際幫忙未完成，未啟用半成品。",
-    "新捕獲寶可夢初始等級仍需修正；官方完整隱藏映射尚未核實。",
-    "官方存檔完整唯讀複製、公告活動同步及其他完整玩法仍待驗。"
+    "原版帳號主庫仍加密，需匹配的解密材料；Mac 測試尚未等同原版存檔完整匯入。",
+    "Plus 原生設定與睡帽皮實際幫忙仍未完整接入。",
+    "新捕獲初始等級、公告活動及其餘完整遊玩細節仍待完成。",
+    "真人社群依使用者指示延後。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -74,12 +75,12 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C129r1 installed; Health user-confirmed working; Plus and capture level pending",
+  "sourceWorkStage": "C130r2 user-accepted bonus fix and Parallel Sleep rename; Mac original-account DB still encrypted",
   "latestMacRegression": {
-    "source": 1712,
-    "ios": 325,
-    "exactSignedFocused": 146,
-    "candidate": "C129r1"
+    "source": 1717,
+    "ios": 326,
+    "exactSignedFocused": 151,
+    "candidate": "C130r2"
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -102,10 +103,11 @@
   "newCandidateInstalled": true,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C129r1",
-    "bytes": 137414956,
-    "sha256": "1499e4c75c56e5d3b600e425558fc78fa049417cdab1ddc3e98996f3c6cfe0ca",
-    "engineModules": 161,
+    "candidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "bytes": 137416855,
+    "sha256": "44d44187ad98e85b60ce6b3dcc815e8411d7c54721d793d8dea5ccafad2e9269",
+    "engineModules": 162,
     "strictAuditPassed": true,
     "installed": true,
     "virtualPlusIncluded": false,
@@ -133,8 +135,8 @@
     "remoteResourcesDenied": true,
     "qaRestoredToPhone": false
   },
-  "revision": 1,
-  "installedCandidate": "C129r1",
+  "revision": 2,
+  "installedCandidate": "C130r2",
   "preparedCandidate": null,
   "c107ExHelping": {
     "schemaVersion": 1,
@@ -1088,7 +1090,10 @@
       "legacyRepairRequiresMatchingLocalReceiptAndVisitors": true,
       "nativeArm64ConsumerExecuted": true,
       "phoneVisualVerificationPending": true,
-      "premiumFourPointBasePreserved": true
+      "premiumFourPointBasePreserved": true,
+      "phoneVisualAccepted": false,
+      "userConfirmedStillOneOfTwo": true,
+      "supersededBy": "C130r2"
     },
     "researchShop": {
       "trialPackBalloonHiddenOnBothTabs": true,
@@ -1098,7 +1103,8 @@
       "normalAndPremiumPointExchangeInActiveResearchCopyPassed": true,
       "retriesAndIndependentColdPassed": true,
       "phoneVisualVerificationPending": true,
-      "researchIapWalletPopupStillUnverified": true
+      "researchIapWalletPopupStillUnverified": true,
+      "userConfirmedTrialBalloonRemoved": true
     },
     "health": {
       "userConfirmedWorking": true,
@@ -1150,6 +1156,101 @@
       "qaRestoredToPhone": false,
       "deviceClockChanged": false,
       "savesHealthDataCredentialsOriginalAssetsCodeOrIpaPublished": false
+    },
+    "formalDeliveryMustDisableInternalViewportQA": true
+  },
+  "displayName": "Parallel Sleep",
+  "c130DailyBonusAndRename": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "candidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "installed": true,
+    "fullGameAccepted": false,
+    "bonus": {
+      "c129NullableOnlyFixInsufficient": true,
+      "c129PhoneOneOfTwoReproduced": true,
+      "firstDailySleepGrant": 1,
+      "secondDailySleepGrant": 0,
+      "normalMaximumUsesOriginalMasterBase": true,
+      "obsoleteRewardOnlyManualExtraOmitted": true,
+      "paidStockPreferenceCannotCreateMoreBonusBiscuits": true,
+      "legacyCurrentSecondSleepRepairRequiresLocalReceiptAndVisitorProof": true,
+      "noPastBitesOrRewardsRewritten": true,
+      "userAccepted": true,
+      "agentObservedSecondSleepZeroOfOne": true,
+      "agentObservedNewFirstSleepOneOfOne": false,
+      "premiumBaseFourPointsPreserved": true
+    },
+    "rename": {
+      "allLocalizedDisplayNamesVerified": true,
+      "bundleIdentifierAndContainerUnchanged": true,
+      "approvedIconUnchanged": true
+    },
+    "tests": {
+      "sourceBackend": 1717,
+      "sourceSeconds": 196.901,
+      "ios": 326,
+      "iosSeconds": 104.067,
+      "exactSignedFocused": 151,
+      "exactSignedSeconds": 12.61,
+      "actualStoppedCurrentSaveCopyFirstAndCold": true,
+      "healthFirstAndSecondSleepAndShopFirstAndCold": true
+    },
+    "package": {
+      "candidate": "C130r2",
+      "displayName": "Parallel Sleep",
+      "bytes": 137416855,
+      "sha256": "44d44187ad98e85b60ce6b3dcc815e8411d7c54721d793d8dea5ccafad2e9269",
+      "engineModules": 162,
+      "strictAuditPassed": true,
+      "installed": true,
+      "virtualPlusIncluded": false,
+      "originalSaveImportIncluded": false
+    },
+    "update": {
+      "freshStoppedFullBackup": true,
+      "allWorldHelpingAndNativeDataPreservedBeforeLaunch": true,
+      "usbLaunchSucceeded": true,
+      "originalResearchResumed": true
+    },
+    "originalCopyMac": {
+      "source": "existing-private-stable-two-pass-copy",
+      "databaseCount": 8,
+      "newUsbCopyResult": "device-not-connected",
+      "allInputHashesVerified": true,
+      "originalSystemExportTables": 11,
+      "originalSystemExportRows": 17369,
+      "ownedNativeServerFormatProofTables": 83,
+      "ownedNativeServerFormatProofRows": 6448,
+      "syntheticExportTests": 10,
+      "matchingAccountKeyObtained": false,
+      "originalAccountExported": false,
+      "gameWorldConverted": false,
+      "phoneSaveSwitched": false,
+      "noEmptyFallback": true,
+      "sourceUnchanged": true
+    },
+    "health": {
+      "userConfirmedWorking": true,
+      "currentChainKept": true
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "partial": 115,
+      "pending": 136
+    },
+    "remaining": [
+      "原版帳號主庫仍加密，需匹配的解密材料；Mac 測試尚未等同原版存檔完整匯入。",
+      "Plus 原生設定與睡帽皮實際幫忙仍未完整接入。",
+      "新捕獲初始等級、公告活動及其餘完整遊玩細節仍待完成。",
+      "真人社群依使用者指示延後。"
+    ],
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
+      "qaRestoredToPhone": false,
+      "phoneOrMacClockChanged": false,
+      "savesHealthDataCredentialsCodeAssetsAndIpaPublished": false
     },
     "formalDeliveryMustDisableInternalViewportQA": true
   }
