@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C177",
+  "candidate": "C178",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -329,7 +329,13 @@
       "passed": 13,
       "seconds": 2.148
     },
-    "currentPairWorkSourcePins": 6
+    "currentPairWorkSourcePins": 6,
+    "nativeCoordinatorFocused": {
+      "passed": 8,
+      "seconds": 12.361
+    },
+    "currentCoordinatorWorkSourcePins": 3,
+    "unchangedProductSourceFiles": 1150
   },
   "acceptance": {
     "cases": 273,
@@ -382,7 +388,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C177",
+    "latestMacCandidate": "C178",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -442,7 +448,8 @@
     "atomicPhotoSelectionWriterMacVerified": true,
     "nativePickupCacheMacPrepared": true,
     "nativeMainAndRemainingRootsMacPrepared": true,
-    "authoritativeWorldHelpCoveredCommitFamiliesMacQualified": true
+    "authoritativeWorldHelpCoveredCommitFamiliesMacQualified": true,
+    "nativeRootCoordinatorMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -2354,6 +2361,39 @@
     "nativeUnityExecuted": false,
     "completeWorldActivationQualified": false,
     "originalAccountDbDecrypted": false,
+    "phoneAccessed": false,
+    "newIpaBuilt": false
+  },
+  "nativeRootCoordinator": {
+    "candidate": "C178",
+    "client": "3.10.0-1614",
+    "sourceScope": "actual-current-independent-http-get-all-frame",
+    "originalRootScalarAndFormatterAliasesReviewed": true,
+    "rootCoordinatorOriginalBodyExecuted": true,
+    "rootRoutesAvailable": 29,
+    "actualFramePresentRootRoutes": 27,
+    "absentNullRootsNotSynthesized": true,
+    "originalTransactionOrderObserved": true,
+    "versionWriteRoutingObserved": true,
+    "originalStickyServerDiffAndLatestFrameDiffDistinguished": true,
+    "dirtyBerryCacheResetBranchExecuted": true,
+    "nestedValuesForwardedAsOpaqueObjectsWithoutChangingSource": true,
+    "actualFrameValuesShapeChecked": 99679,
+    "actualTypedObjects": 6048,
+    "actualTypedUnitClasses": 85,
+    "knownPresentValueTypeIssues": 0,
+    "missingSerializedFields": 9857,
+    "unrecognizedFields": 834,
+    "missingFieldDefaultsOrLegacyAliasesRepaired": false,
+    "allUnknownFieldsClassified": false,
+    "rootSyncPartitionCallsAreObservingLeaves": true,
+    "terminalSqliteIsObservingLeaf": true,
+    "singletonAndServerDataAccessAreExplicitLeaves": true,
+    "originalNestedJsonParserExecuted": false,
+    "nestedPartitionConvertersFullyExecutedForActualFrame": false,
+    "nativeSqliteWritten": false,
+    "nativeCacheRebuilt": false,
+    "nativeActivationQualified": false,
     "phoneAccessed": false,
     "newIpaBuilt": false
   }
