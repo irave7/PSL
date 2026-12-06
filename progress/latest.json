@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C153",
+  "candidate": "C154",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -55,7 +55,10 @@
     "noAutomaticResourcesNotesOrFriendshipPreset": true,
     "noAutomaticEditorStockGrant": true,
     "nonMaxWalletToolsRecipesAndFriendshipSurviveTwoColdProcesses": true,
-    "currentSourcePairedExportImportAndBackupReverified": true
+    "currentSourcePairedExportImportAndBackupReverified": true,
+    "coldCacheStageAndNativeAuthIdentityMacVerified": true,
+    "nativeCacheResourcesPreserved": true,
+    "secondColdProcessDoesNotResetNativeCaches": true
   },
   "maxSave": {
     "definitionApproved": true,
@@ -83,8 +86,8 @@
       "seconds": 201.113
     },
     "fullIosMac": {
-      "passed": 393,
-      "seconds": 125.79
+      "passed": 406,
+      "seconds": 124.309
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -96,11 +99,16 @@
     },
     "strictIosArm64LinkSources": 13,
     "unsignedLinkOnly": true,
-    "sourcePins": 1115,
+    "sourcePins": 1118,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
-    }
+    },
+    "nativeCacheFocused": {
+      "passed": 13,
+      "seconds": 1.082
+    },
+    "backendReusedFromC153WithUnchangedLocalServiceSourceHashes": true
   },
   "acceptance": {
     "cases": 265,
@@ -153,7 +161,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C153",
+    "latestMacCandidate": "C154",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -168,7 +176,12 @@
       "0.1.0-display-version-and-3.10.0-protocol-separation",
       "native-file-menu-and-picker-acceptance",
       "distribution-signing-and-internal-testflight-after-save-gates"
-    ]
+    ],
+    "nativeCacheColdStageImplemented": true,
+    "nativeCacheStageMacQualified": true,
+    "nativeCacheProductionFlag": false,
+    "nativeFailurePreventsUnityOpeningPartialCacheQualified": false,
+    "completePortablePreferencesQualified": false
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -296,5 +309,27 @@
     "noShinyWithoutAssets": true,
     "legacySessionsRetained": true,
     "eventBonusesQualified": false
+  },
+  "nativeCache": {
+    "pinnedNative310Schemas": 4,
+    "actualSystemTables": 11,
+    "actualServerTables": 83,
+    "actualLocalTables": 27,
+    "actualHealthTables": 2,
+    "originalAssetsAndStaticMasterPreserved": true,
+    "sourceCacheSnapshotNotChanged": true,
+    "localIdentityMatchesAuthAndSelectedSave": true,
+    "archiveNativeFileBridgeStillDisabled": true,
+    "atomicPreparedManifest": true,
+    "coldMultiFileInstallJournalImplemented": true,
+    "interruptedInstallReplayMacVerified": true,
+    "finalBindingCleanupFailureDoesNotReplayOverNewWrites": true,
+    "kernelStorageLeaseRequired": true,
+    "coldManagedDomainGateSourceExecuted": true,
+    "nativeStageRuntimeIntegratedAsDisabledOptIn": true,
+    "productionBuildFlag": false,
+    "portablePreferencesQualified": false,
+    "nativeUiQualified": false,
+    "failedInstallPreventsUnityFromOpeningPartialCachesQualified": false
   }
 }
