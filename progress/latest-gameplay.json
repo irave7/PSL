@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C162",
+  "candidate": "C163",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -62,7 +62,9 @@
     "atomicDirectoryRouteReturnedByCurrentBoot": true,
     "nativeHostConsumesCurrentBootRouteOnly": true,
     "ordinaryLegacyWorldHasExplicitRoute": true,
-    "importedOrTemplateWorldRequiresDirectoryRoute": true
+    "importedOrTemplateWorldRequiresDirectoryRoute": true,
+    "deferredUnityCacheRegistrationMacVerified": true,
+    "coldAdmissionDoesNotAllocateDomain": true
   },
   "maxSave": {
     "definitionApproved": true,
@@ -90,8 +92,8 @@
       "seconds": 199.057
     },
     "fullIosMac": {
-      "passed": 436,
-      "seconds": 138.552
+      "passed": 447,
+      "seconds": 138.563
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -103,7 +105,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1144,
+    "sourcePins": 1146,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -118,7 +120,6 @@
     "cachePathCasesIncluded": 7,
     "packagedNativeCachePythonModulesVerified": true,
     "nativePathContractAndExceptionExportsPinned": true,
-    "nativeHostLinkReusedFromC156With14UnchangedSourcePins": true,
     "portablePreferenceBackendCases": 8,
     "cachePreferenceCases": 2,
     "originalPreferenceGetterTypes": 68,
@@ -184,7 +185,18 @@
     "originalConditionalMultiplierGetterCases": 12,
     "originalConditionalCoinMathCases": 96,
     "conditionalNewBackendCases": 12,
-    "preexistingResourceWarningsPresent": true
+    "preexistingResourceWarningsPresent": true,
+    "backendReusedFromC162WithUnchangedLocalServiceSourcePins": true,
+    "unchangedLocalServiceSourcePins": 388,
+    "nativeBootstrapFocused": {
+      "passed": 19,
+      "seconds": 3.705
+    },
+    "currentHostStrictArm64LinkSources": 14,
+    "nativeHostLinkRebuiltFromCurrentC163Sources": true,
+    "originalDomainGetterBranches": 2,
+    "originalRuntimeInitCounterCases": 3,
+    "realDlopenInitializerOrderFixture": true
   },
   "acceptance": {
     "cases": 273,
@@ -237,7 +249,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C162",
+    "latestMacCandidate": "C163",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -276,7 +288,10 @@
     "expertNewShinyPolicyMacVerified": true,
     "lunarAndActivityOriginalMechanicsRequired": true,
     "lunarGameplayQualified": false,
-    "conditionalResearchRewardMacVerified": true
+    "conditionalResearchRewardMacVerified": true,
+    "preMainAdmissionFailureMacVerified": true,
+    "deferredUnityCacheRegistrationMacVerified": true,
+    "nativeColdPredicateSideEffectsRemoved": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -443,7 +458,8 @@
     "productionBuildFlag": false,
     "portablePreferencesQualified": false,
     "nativeUiQualified": false,
-    "failedInstallPreventsUnityFromOpeningPartialCachesQualified": false
+    "failedInstallPreventsUnityFromOpeningPartialCachesQualified": false,
+    "bootstrapAdmissionMacVerified": true
   },
   "atomicNativeCacheDirectory": {
     "implemented": true,
@@ -472,7 +488,8 @@
     "staticStringPointerAndReadbackVerified": true,
     "stalePersistedReadyStateNotReused": true,
     "initializerFailureBranchMacExecuted": true,
-    "nativeClassInitializationRuntimeVerified": false
+    "nativeClassInitializationRuntimeVerified": false,
+    "deferredUnityRegistrationMacVerified": true
   },
   "cleanup": {
     "schemaVersion": 1,
@@ -912,5 +929,34 @@
     "nativeEmulationScope": "original multiplier getters; unchanged max and terminal coin arithmetic windows",
     "fullLunarGameplayQualified": false,
     "iphoneUiQualified": false
+  },
+  "nativeBootstrapAdmission": {
+    "originalMainDoesNotDyldLinkUnity": true,
+    "deferredImageRegistrationImplemented": true,
+    "currentBootRouteCanPrecedeUnityImage": true,
+    "preloadedImageAlsoSupported": true,
+    "registrationAndPointerReplacementAreIdempotent": true,
+    "originalDomainGetterAllocatingBranchExecuted": true,
+    "originalRuntimeInitCounterWindowExecuted": true,
+    "coldAdmissionReadsPinnedSingletonAndInitCounter": true,
+    "coldAdmissionInvokesNoNativeDomainGetter": true,
+    "initializedOrUnknownOrUnreadableOrBackgroundStateRejected": true,
+    "failedPreMainBootstrapDoesNotEnterOriginalMain": true,
+    "failedImageRegistrationDoesNotEnterImageInitializer": true,
+    "processFailureRetainsNativeFixtureAndRetryWorks": true,
+    "realMacDyldCallbackBeforeDlopenInitializerVerified": true,
+    "typedDyldAndIl2cppLeavesUsedForProductionAdapter": true,
+    "originalGetterAllocationNameAndBarrierAreExplicitLeaves": true,
+    "completeRuntimeInitializerExecuted": false,
+    "nativeUnityImageInitializationOnIphoneQualified": false,
+    "nativeSaveFilePickerQualified": false,
+    "productionNativeImportEnabled": false,
+    "productionCacheFlag": false,
+    "appleReference": {
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/dyld/main/include/mach-o/dyld.h",
+      "sha256": "7aff76984e97a5313c44ad818920aea7d42b3a40f72bb7091b2e9ea82d0ac7e3",
+      "acquiredAtUtc": "2026-12-06T15:54:33.019274+00:00",
+      "nativeMacDlopenOrderAlsoExecuted": true
+    }
   }
 }
