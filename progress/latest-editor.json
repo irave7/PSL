@@ -57,10 +57,10 @@
     "partial": 115
   },
   "remaining": [
-    "原版帳號主庫仍加密，需匹配的解密材料；Mac 測試尚未等同原版存檔完整匯入。",
-    "Plus 原生設定與睡帽皮實際幫忙仍未完整接入。",
-    "新捕獲初始等級、公告活動及其餘完整遊玩細節仍待完成。",
-    "真人社群依使用者指示延後。"
+    "原版帳號主庫仍需匹配解密材料或已解密副本，尚未完成完整存檔匯入。",
+    "新捕獲等級已定位固定 1 的缺口，當前原版完整機率表尚未核實。",
+    "Plus 原生設定與睡帽皮實際幫忙仍未接入完整流程。",
+    "其餘遊戲畫面與完整玩法仍需按清單驗收；真人社群暫緩。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -75,12 +75,25 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C130r2 user-accepted bonus fix and Parallel Sleep rename; Mac original-account DB still encrypted",
+  "sourceWorkStage": "C132 Mac-only regression and original DB-copy readiness; no phone change",
   "latestMacRegression": {
-    "source": 1717,
-    "ios": 326,
-    "exactSignedFocused": 151,
-    "candidate": "C130r2"
+    "backend": {
+      "passed": 1717,
+      "seconds": 190.274
+    },
+    "iosFull": {
+      "passed": 326,
+      "seconds": 102.31
+    },
+    "additionalPlusNativeContracts": 2,
+    "plusContractFile": {
+      "passed": 6,
+      "seconds": 1.43
+    },
+    "copyReaderExportAndWholeSnapshot": {
+      "passed": 21,
+      "seconds": 3.156
+    }
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -1253,5 +1266,96 @@
       "savesHealthDataCredentialsCodeAssetsAndIpaPublished": false
     },
     "formalDeliveryMustDisableInternalViewportQA": true
+  },
+  "c132MacVerification": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "stage": "C132-mac-only-verification",
+    "installedCandidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "newCandidateBuilt": false,
+    "phoneAccessed": false,
+    "fullGameAccepted": false,
+    "tests": {
+      "backend": {
+        "passed": 1717,
+        "seconds": 190.274
+      },
+      "iosFull": {
+        "passed": 326,
+        "seconds": 102.31
+      },
+      "additionalPlusNativeContracts": 2,
+      "plusContractFile": {
+        "passed": 6,
+        "seconds": 1.43
+      },
+      "copyReaderExportAndWholeSnapshot": {
+        "passed": 21,
+        "seconds": 3.156
+      }
+    },
+    "originalCopy": {
+      "sourceDatabaseCount": 8,
+      "allSourceAndStagingHashesMatch": true,
+      "systemAndSystemBackupIntegrityPassed": true,
+      "systemTables": 11,
+      "systemRows": 17369,
+      "systemBackupTables": 11,
+      "systemBackupRows": 16801,
+      "requiredAccountDatabasesReadable": false,
+      "matchingAccountKeyObtained": false,
+      "gameWorldConverted": false,
+      "phoneSaveSwitched": false,
+      "typedExportsRechecked": [
+        {
+          "kind": "original-system",
+          "tables": 11,
+          "rows": 17369
+        },
+        {
+          "kind": "owned-native-format-proof-only",
+          "tables": 83,
+          "rows": 6448
+        }
+      ],
+      "wrongKeyAndPartialSnapshotNeverBecomeEmptySave": true,
+      "sidecarsAndSourceSymlinksRejected": true,
+      "attachAndDetachRefused": true,
+      "exportConnectionsClosedBeforePublication": true
+    },
+    "captureLevels": {
+      "fixedOneIdentified": true,
+      "originalCurrentCompleteMappingVerified": false,
+      "repairEnabled": false,
+      "oldPublishedTableNotUsedAsCurrentOfficialRule": true,
+      "existingVisitorsAndPartnersUnchanged": true,
+      "approximationChoicePending": true,
+      "default": "verify-original-before-using-an-approximation"
+    },
+    "plus": {
+      "originalLinkageAndReportFieldContractsVerified": true,
+      "actualOriginalSpecialPikachuConsumerExecutedWithSyntheticData": true,
+      "secondsAndBonusDateConsumersVerified": true,
+      "nullResponseDoesNotCreateProgress": true,
+      "sourceOnly": true,
+      "nativeUiAndActualHelpingAccepted": false
+    },
+    "health": {
+      "userConfirmedWorking": true,
+      "currentImplementationKept": true,
+      "newDeviceHealthSamplesRead": false
+    },
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
+      "currentPhoneSaveChanged": false,
+      "publicSaveHealthCredentialsSourceAssetsAndBinaries": false
+    },
+    "remaining": [
+      "原版帳號主庫仍需匹配解密材料或已解密副本，尚未完成完整存檔匯入。",
+      "新捕獲等級已定位固定 1 的缺口，當前原版完整機率表尚未核實。",
+      "Plus 原生設定與睡帽皮實際幫忙仍未接入完整流程。",
+      "其餘遊戲畫面與完整玩法仍需按清單驗收；真人社群暫緩。"
+    ]
   }
 }
