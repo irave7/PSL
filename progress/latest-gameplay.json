@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C176",
+  "candidate": "C177",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -247,8 +247,8 @@
     },
     "originalKvWriterCases": 15,
     "eventCalendarAndRewardsFocused": {
-      "passed": 38,
-      "seconds": 2.882
+      "passed": 66,
+      "seconds": 7.417
     },
     "currentKvWorkSourcePins": 4,
     "nativeArrayRelationsFocused": {
@@ -324,7 +324,12 @@
       "passed": 16,
       "seconds": 16.907
     },
-    "currentRootWorkSourcePins": 5
+    "currentRootWorkSourcePins": 5,
+    "worldPairFocused": {
+      "passed": 13,
+      "seconds": 2.148
+    },
+    "currentPairWorkSourcePins": 6
   },
   "acceptance": {
     "cases": 273,
@@ -377,7 +382,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C176",
+    "latestMacCandidate": "C177",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -436,7 +441,8 @@
     "referencedSleepMediaMacPrepared": true,
     "atomicPhotoSelectionWriterMacVerified": true,
     "nativePickupCacheMacPrepared": true,
-    "nativeMainAndRemainingRootsMacPrepared": true
+    "nativeMainAndRemainingRootsMacPrepared": true,
+    "authoritativeWorldHelpCoveredCommitFamiliesMacQualified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1331,11 +1337,11 @@
       }
     },
     "latestMacVerification": {
-      "candidate": "C175",
+      "candidate": "C177",
       "date": "2026-12-07",
       "regression": {
         "passed": 66,
-        "seconds": 7.548
+        "seconds": 7.417
       },
       "scope": [
         "event-calendar",
@@ -2253,5 +2259,102 @@
       "typed-CLR-boxing",
       "reviewed-two-argument-String.Format"
     ]
+  },
+  "authoritativeWorldHelpPair": {
+    "candidate": "C177",
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-world-help-pair",
+    "sourceWorldVersion": 2076,
+    "sourcePartners": 518,
+    "sourceResearches": 24,
+    "sourceHelpTables": 22,
+    "sourceHelpRows": 5436,
+    "checks": {
+      "journalRows": 1246,
+      "journalHashFailures": 0,
+      "collectionProjections": {
+        "collections": 125,
+        "plans": 125,
+        "verified": 125,
+        "pending": 0,
+        "conflicts": 0
+      },
+      "skillMirrors": {
+        "world": 32,
+        "help": 27,
+        "verified": 27,
+        "archivedBeforeSession": 5,
+        "pending": 0,
+        "conflicts": 0
+      },
+      "clockMirrors": {
+        "world": 134,
+        "help": 123,
+        "verified": 123,
+        "archivedBeforeSession": 11,
+        "pending": 0,
+        "conflicts": 0
+      },
+      "pendingProtocol": {
+        "help_protocol_batches": 0,
+        "help_protocol_berry_eats": 0,
+        "help_protocol_auto_receipts": 0
+      },
+      "berrySettlements": {
+        "help_protocol_berry_eats": {
+          "rows": 126,
+          "verified": 126,
+          "pending": 0,
+          "conflicts": 0
+        },
+        "help_protocol_auto_receipts": {
+          "rows": 110,
+          "verified": 110,
+          "pending": 0,
+          "conflicts": 0
+        }
+      },
+      "automaticProduction": {
+        "productionRows": 454,
+        "verifiedReferences": 454,
+        "unreserved": 0,
+        "conflicts": 0
+      },
+      "bonusResetMirrors": {
+        "world": 12,
+        "help": 11,
+        "verified": 11,
+        "archivedBeforeSession": 1,
+        "pending": 0,
+        "conflicts": 0
+      },
+      "sourceVersion": 2076,
+      "helpTables": 22
+    },
+    "coveredCommitFamiliesConsistent": true,
+    "coveredCommitFamiliesQuiescent": true,
+    "originalBeforeOwnerUdIdentityAndAllHelpRowsExact": true,
+    "currentServiceBooted": true,
+    "realExportAndStagePassed": true,
+    "exportedMediaFiles": 17,
+    "exactAll22HelpTableRowsAndRowidsPreservedOnCold": true,
+    "frozenClockColdStarts": 3,
+    "originalSourcesUnchanged": true,
+    "networkGuardExternalAttempts": 0,
+    "actualHttpGetAllFrameCapturedPrivately": true,
+    "actualHttpFrameMatchesReviewedNativeWireProjection": true,
+    "realEarnedBerryCollectionAndLostResponseRetryPassed": true,
+    "coldCollectionRetryPassed": true,
+    "historicalAcknowledgedReceiptsPreservedWithoutReplay": true,
+    "nativeCacheIsNotAuthoritativeHelpingLedger": true,
+    "rawNativeWorldDifferencesFullyNormalized": false,
+    "helperIsPublicArchiveValidator": false,
+    "allHelpingConsistencyFamiliesQualified": false,
+    "advancingTimeGameplayQualified": false,
+    "nativeUnityExecuted": false,
+    "completeWorldActivationQualified": false,
+    "originalAccountDbDecrypted": false,
+    "phoneAccessed": false,
+    "newIpaBuilt": false
   }
 }
