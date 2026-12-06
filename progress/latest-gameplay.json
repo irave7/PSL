@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "stage": "C139-phone-repair-C140-copy-template-scope",
+  "stage": "C141-C145-mac-original-save-compatibility",
   "installedCandidate": "C139r1",
   "displayName": "Parallel Sleep",
   "phoneAccessed": true,
-  "newIpaBuilt": true,
+  "newIpaBuilt": false,
   "fullGameAccepted": false,
   "repair": {
     "sameSecondCollectionCollision": true,
@@ -18,17 +18,34 @@
   },
   "tests": {
     "sourceBackend": {
-      "passed": 1766,
-      "seconds": 194.126
+      "passed": 1790,
+      "seconds": 198.576
     },
     "iosContracts": {
-      "passed": 362,
-      "seconds": 115.614
+      "passed": 366,
+      "seconds": 120.38
     },
-    "exactSignedPackageFocused": {
-      "passed": 74,
-      "seconds": 3.54
-    }
+    "originalMintFocused": {
+      "passed": 8,
+      "seconds": 1.052
+    },
+    "nativeMintBranches": {
+      "passed": 2,
+      "seconds": 1.613
+    },
+    "nativeCoreCopy": {
+      "passed": 8,
+      "seconds": 1.632
+    },
+    "nativeListCodecs": {
+      "passed": 5,
+      "seconds": 0.004
+    },
+    "copyTools": {
+      "passed": 21,
+      "seconds": 3.085
+    },
+    "currentSourceSignedPackageQualified": false
   },
   "phone": {
     "installedPreservingCurrentSave": true,
@@ -38,7 +55,17 @@
     "newCollectionBatchObserved": true,
     "newOperationFailuresObserved": false,
     "specificAltariaRetriggerQualified": false,
-    "originalAppLaunchedOrWritten": false
+    "originalAppLaunchedOrWritten": false,
+    "currentErrorDeferredAtUserRequest": true,
+    "currentErrorRootCauseConfirmed": false,
+    "currentErrorClaimedFixed": false,
+    "latestRoundSuccessfulRequests": 66,
+    "latestRoundNewHttpFailures": 0,
+    "latestRoundSkillRequests": 1,
+    "latestRoundNewOperationFailures": 0,
+    "newBackupCompleted": true,
+    "currentSaveReplaced": false,
+    "newAppInstalledThisRound": false
   },
   "scope": {
     "baseline": "3.10.0-original-gameplay",
@@ -59,7 +86,9 @@
     "systemIntegrityPassed": true,
     "matchingAccountKeyAvailable": false,
     "completeWorldConverted": false,
-    "phoneSaveSwitched": false
+    "phoneSaveSwitched": false,
+    "allEightSourceHashesRechecked": true,
+    "sgpObserverDoesNotRetainDatabaseKey": true
   },
   "publicTemplate": {
     "userExplicitlyAuthorized": true,
@@ -72,13 +101,16 @@
     "publicRelease": "https://github.com/irave7/PSL/releases/tag/ios-template-3.10.0-c139-20261206",
     "unauthenticatedArchiveReadbackVerified": true,
     "archiveSha256": "bd3623da5baa3b8d77aa23e315fe4440802475b004fdf3fcc8d11c69b7dc374c",
-    "codeInputUiQualified": false
+    "codeInputUiQualified": false,
+    "pinnedPublicDownloadStagingQualified": true,
+    "existingPlayersRejectedBeforeDownload": true,
+    "activationImplemented": false
   },
   "remaining": [
-    "universal-code-native-entry",
     "original-account-key-and-complete-world-conversion",
-    "original-mint-effect-adapter",
+    "original-mint-adapter-real-import-and-native-acceptance",
     "plus-native-connected-gameplay",
+    "universal-code-native-entry-and-safe-activation",
     "original-capture-initial-level",
     "complete-gameplay-acceptance"
   ],
@@ -87,5 +119,21 @@
     "healthOrCredentialsPublished": false,
     "sourceAssetsOrIpaPublished": false,
     "onlyExplicitlyAuthorizedSanitizedTemplatePublished": true
+  },
+  "developmentSourceStage": "C145",
+  "sourceCompatibility": {
+    "nativeMintEffectAdapter": true,
+    "nativeMintKeepsStoredNatureAndMarker": true,
+    "all25NaturesComparedAgainstNeutral": true,
+    "helpProbabilitySpEnergyAndGrowthUseSameResolver": true,
+    "sleepSnapshotFreezesMintEffect": true,
+    "seedPreservesOriginalMintLocalNatureMintReplacesEffect": true,
+    "nonemptyNativeStringAndInt32Arrays": true,
+    "exactOriginalIosArrayReaderGuards": true,
+    "nullEmptyOrderingUnicodeAndInt32Preserved": true,
+    "permissionSchema": 2,
+    "legacyPermissionUpgradeOnlyChangesMetadata": true,
+    "allAvatarsWithoutMaxingSourceProgress": true,
+    "installedOnPhone": false
   }
 }
