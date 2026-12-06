@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C159",
+  "candidate": "C160",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -86,12 +86,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1916,
-      "seconds": 197.583
+      "passed": 1935,
+      "seconds": 198.269
     },
     "fullIosMac": {
-      "passed": 428,
-      "seconds": 130.174
+      "passed": 433,
+      "seconds": 135.279
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -103,7 +103,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1133,
+    "sourcePins": 1138,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -145,12 +145,22 @@
     },
     "originalExMissionPresenceCases": 32,
     "exResearchNewBackendCases": 7,
-    "exMissionNewBackendCases": 6
+    "exMissionNewBackendCases": 6,
+    "exMissionsAndWeeklyFocused": {
+      "passed": 59,
+      "seconds": 3.804
+    },
+    "originalExRewardAndWeeklyContract": {
+      "passed": 5,
+      "seconds": 4.982
+    },
+    "exWeeklyNewBackendCases": 9,
+    "exAssignedMissionRewardNewBackendCases": 10
   },
   "acceptance": {
     "cases": 273,
-    "partial": 124,
-    "pending": 149,
+    "partial": 125,
+    "pending": 148,
     "fullGameAccepted": false
   },
   "release": {
@@ -198,7 +208,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C159",
+    "latestMacCandidate": "C160",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -229,7 +239,10 @@
     "expertIslandSaveAndGameplayQualified": false,
     "expertBerrySettlementMacVerified": true,
     "expertResearchDataAdapterMacVerified": true,
-    "expertMissionPersistenceMacVerified": true
+    "expertMissionPersistenceMacVerified": true,
+    "expertAssignedMissionRewardsMacVerified": true,
+    "expertWeeklyAreaPreviewOptInMacVerified": true,
+    "expertExArchiveThreeProcessesMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -471,7 +484,10 @@
       "nullableAreaDefaultMatchesOriginal": true,
       "exResearchPerFieldPublicDataAdapterMacVerified": true,
       "exMissionNullableDeltaMaterializationMacVerified": true,
-      "localExArchiveAndBackupColdOwnersVerified": true
+      "localExArchiveAndBackupColdOwnersVerified": true,
+      "exMissionRewardsRegisteredAndAtomicMacVerified": true,
+      "exWeeklyAreaPreviewOptInMacVerified": true,
+      "exArchiveThreeIndependentProcessesVerified": true
     },
     "currentMissingProductionPaths": {
       "researchStart": {
@@ -487,8 +503,8 @@
         "reason": "ordinary-field-only-owner"
       },
       "weeklySettlement": {
-        "source": "local-service/weekly_field_rules.py",
-        "reason": "ordinary-field-only-owner"
+        "source": "local-service/weekly_field_settlement.py",
+        "reason": "expert-area-policy-prepared-but-bootstrap-unconfigured-and-mission-reset-unqualified"
       }
     },
     "sourceEvidence": [
@@ -506,6 +522,14 @@
         "source": "local-service/help_protocol.py",
         "usesConfiguredVersionedExOwner": true,
         "sharedByManualAndAutomatic": true,
+        "nativeUiQualified": false
+      },
+      "missionRewards": {
+        "source": "local-service/field_mission_protocol.py",
+        "path": "/api/field/receive-field-mission",
+        "registeredWithOriginalMaster": true,
+        "normalAndExpertAtomic": true,
+        "savedRewardIndexRespected": true,
         "nativeUiQualified": false
       }
     },
@@ -529,7 +553,19 @@
       "nullUpdateColumnsOmitted": true,
       "zeroPreserved": true,
       "fullMissionSettlementQualified": false,
-      "historicalUnmaterializedDeltaRepairQualified": false
+      "historicalUnmaterializedDeltaRepairQualified": false,
+      "assignedMissionRewardSettlementMacQualified": true
+    },
+    "weeklyAreaPreview": {
+      "source": "local-service/weekly_field_rules.py",
+      "expertOwnerOptIn": true,
+      "rawIncrement": 500,
+      "noExpertBeginnerBonus": true,
+      "overflowToSameModeOnly": true,
+      "nativeContract": "reference/ex-weekly-mission-native-contract310.json",
+      "productionWeeklySettlementEnabled": false,
+      "fullMissionResetQualified": false,
+      "nativeUiQualified": false
     }
   },
   "exBerrySettlement": {
@@ -597,6 +633,38 @@
     "originalDatabaseConversionQualified": false,
     "historicalUnsupportedJournalRepairQualified": false,
     "fullMissionProgressionAndRewardsQualified": false,
+    "nativeUiQualified": false,
+    "threeIndependentProcessModesVerified": true,
+    "syntheticExWorlds": 2,
+    "committedHelpReceiptPreserved": true,
+    "assignedMissionRewardsRegistered": true,
+    "assignmentCounterAndFullWeeklySettlementQualified": false
+  },
+  "exAssignedMissionRewards": {
+    "originalMasterDefinitions": 18,
+    "originalRewardVariants": 54,
+    "productionPathRegistered": true,
+    "savedAssignmentIndexAndRewardIndexRespected": true,
+    "explicitAssignmentIndexZeroSupported": true,
+    "missingRewardIndexDefaultsToZero": true,
+    "normalAndExpertOneTransaction": true,
+    "replayConcurrencyAndColdOwnerQualified": true,
+    "oldOrdinaryReceiptsPreserved": true,
+    "invalidLateWriteAndOverflowRollBack": true,
+    "staleUnmaterializedExMissionStateRejected": true,
+    "nativeContract": "reference/ex-weekly-mission-native-contract310.json",
+    "assignmentAndCounterRulesQualified": false,
+    "nativeUiQualified": false
+  },
+  "exWeeklyAreaPreview": {
+    "source": "local-service/weekly_field_rules.py",
+    "expertOwnerOptIn": true,
+    "rawIncrement": 500,
+    "noExpertBeginnerBonus": true,
+    "overflowToSameModeOnly": true,
+    "nativeContract": "reference/ex-weekly-mission-native-contract310.json",
+    "productionWeeklySettlementEnabled": false,
+    "fullMissionResetQualified": false,
     "nativeUiQualified": false
   }
 }
