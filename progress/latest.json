@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C180",
+  "candidate": "C181",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -38,7 +38,8 @@
     "productionNativeImportEnabled": false,
     "nativeCacheAndIdentityHandoffQualified": false,
     "completeNativePreferencesQualified": false,
-    "signedSchemaMigrationCatalogueShipped": false
+    "signedSchemaMigrationCatalogueShipped": false,
+    "stagedLegacyPhotoRepairBeforeReceipt": true
   },
   "runtime": {
     "optInLocalOnlyCoordinatorImplemented": true,
@@ -90,12 +91,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1989,
-      "seconds": 203.027
+      "passed": 2005,
+      "seconds": 203.545
     },
     "fullIosMac": {
       "passed": 458,
-      "seconds": 143.852
+      "seconds": 143.501
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -107,7 +108,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1153,
+    "sourcePins": 1156,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -299,7 +300,7 @@
       "seconds": 1.239
     },
     "currentPhotoMediaWorkSourcePins": 5,
-    "currentSourcePins": 1153,
+    "currentSourcePins": 1156,
     "changedProjectSourceFiles": [
       "ios-runtime/test_research_team_power_contract.py",
       "local-service/event_calendar.py",
@@ -314,7 +315,12 @@
       "seconds": 26.224
     },
     "currentPickupWorkSourcePins": 4,
-    "changedProjectSourceFilesThisRound": [],
+    "changedProjectSourceFilesThisRound": [
+      "local-service/local_save_activation.py",
+      "local-service/sleep_photo_migration.py",
+      "local-service/test_local_save_photo_migration.py",
+      "local-service/test_sleep_photo_migration.py"
+    ],
     "nativeRootsFocused": {
       "passed": 16,
       "seconds": 16.907
@@ -330,7 +336,7 @@
       "seconds": 12.361
     },
     "currentCoordinatorWorkSourcePins": 3,
-    "unchangedProductSourceFiles": 1153,
+    "unchangedProductSourceFiles": 1152,
     "priorC174FullBaseline": {
       "productSourcePins": 1150,
       "fullBackend": {
@@ -363,7 +369,7 @@
       "passed": 66,
       "seconds": 7.548
     },
-    "fullSuitesReusedFromC179With1153UnchangedProjectPins": true,
+    "fullSuitesReusedFromC179With1153UnchangedProjectPins": false,
     "nativeDefaultsFocused": {
       "passed": 11,
       "seconds": 11.281
@@ -372,7 +378,13 @@
       "passed": 3,
       "seconds": 20.765
     },
-    "currentDefaultsWorkSourcePins": 6
+    "currentDefaultsWorkSourcePins": 6,
+    "photoSaveMigrationFocused": {
+      "passed": 52,
+      "seconds": 3.332
+    },
+    "currentPhotoMigrationWorkSourcePins": 3,
+    "actualLegacyPhotoColdHttpBoots": 3
   },
   "acceptance": {
     "cases": 273,
@@ -425,7 +437,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C180",
+    "latestMacCandidate": "C181",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -489,7 +501,8 @@
     "nativeRootCoordinatorMacPrepared": true,
     "teamCompositionResearchPowerMacVerified": true,
     "nativeJsonDefaultMacPrepared": true,
-    "authoritativeSparseSleepConvertMacVerified": true
+    "authoritativeSparseSleepConvertMacVerified": true,
+    "legacyPhotoSelectionStagedRepairMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -2222,7 +2235,8 @@
       "data-source-readiness-and-tutorial-environment",
       "obfuscation-key-source",
       "reviewed-pure-linq-and-list-primitives-with-original-delegates-in-isolated-cpu"
-    ]
+    ],
+    "legacyStagedSelectionRepairCandidate": "C181"
   },
   "nativePickupCache": {
     "candidate": "C175",
@@ -2602,6 +2616,80 @@
     },
     "phoneAccessed": false,
     "officialAppAccessed": false,
+    "newIpaBuilt": false
+  },
+  "legacyPhotoSelectionStagedRepair": {
+    "schemaVersion": 1,
+    "candidate": "C181",
+    "client": "3.10.0-1614",
+    "policy": "local-photo-selection-flags-310-v1",
+    "productModule": "local-service/sleep_photo_migration.py",
+    "callSite": "local-service/local_save_activation.py:prepare_generation",
+    "privateVerifiedCandidateOnly": true,
+    "notBootHookOrHttpRoute": true,
+    "sourceArchiveAndPreviousPlayerWorldPreserved": true,
+    "repairBeforeInitialUdAndFileReceiptBinding": true,
+    "exactCanonicalLocalKeyLinkAndBlobRequired": true,
+    "firstPhotoJournalHashAndVersionRequired": true,
+    "combinedResearchReceiptResponseAndSequenceRequired": true,
+    "laterPositiveSelectionPreventsRepair": true,
+    "missingAndNullAndReviewedAllZeroSelectionFlagsSupported": true,
+    "unknownProvenanceNotGuessed": true,
+    "explicitConflictingSelectionNotOverwritten": true,
+    "noNativeRankingUsedToInferUserChoice": true,
+    "singleJournalTransactionAndVersionCas": true,
+    "noRewardOrHelpingClockOutbox": true,
+    "sourceOldWriterSha256": "47362a60b29780a181a0dea65f0c321a0db32f6a7f105063503acfe9ec32898a",
+    "actualRepairedSleeps": 3,
+    "priorNativeEffectiveMismatches": 1,
+    "afterNativeEffectiveMismatches": 0,
+    "originalMasterReadyDefaultAndSelectedGettersExecuted": true,
+    "originalDefaultChoiceUnchanged": true,
+    "actualCurrentServiceColdHttpBoots": 3,
+    "frozenClockOnly": true,
+    "committedImportRetriesAreNoop": true,
+    "exactIdentityAndAllUnchangedUdFieldsVerified": true,
+    "retention": {
+      "candidate": "C181",
+      "allNonMigrationWorldTablesAndRowidsExact": true,
+      "untouchedWorldTables": 49,
+      "allWorldPhotoBlobBytesAndRowidsExact": true,
+      "allWorldPhotoLinksAndRowidsExact": true,
+      "worldPhotoBlobs": 8,
+      "worldPhotoLinks": 8,
+      "oldJournalPrefixExact": true,
+      "appendedMigrationJournalRows": 1,
+      "changedSleepRowsOnly": 3,
+      "allOtherUdRowsExact": true,
+      "metadataOnlyVersionAndNewGenerationBindingChanged": true,
+      "allHelpTablesAndRowidsExact": true,
+      "helpTables": 22,
+      "sourcePairUnchanged": true
+    },
+    "referencedMediaRetained": 17,
+    "generatedPictures": 0,
+    "externalGameConnections": 0,
+    "standardEnginePackagingIncludesModule": true,
+    "newBackendTestCases": 16,
+    "focused": {
+      "passed": 52,
+      "seconds": 3.332
+    },
+    "fullBackend": {
+      "passed": 2005,
+      "seconds": 203.545
+    },
+    "fullIosMac": {
+      "passed": 458,
+      "seconds": 143.501
+    },
+    "productSourcePins": 1156,
+    "newProductFiles": 3,
+    "modifiedProductFiles": 1,
+    "nativeFilesOrUnityCacheActivationQualified": false,
+    "productionNativeImportEnabled": false,
+    "originalAccountSaveDecrypted": false,
+    "phoneAccessed": false,
     "newIpaBuilt": false
   }
 }
