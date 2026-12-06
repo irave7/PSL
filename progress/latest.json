@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C171",
+  "candidate": "C172",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -279,7 +279,12 @@
       "seconds": 46.741
     },
     "currentHistoryWorkSourcePins": 5,
-    "originalCatalogueForwardSpeciesCases": 249
+    "originalCatalogueForwardSpeciesCases": 249,
+    "nativeSleepMedalFocused": {
+      "passed": 15,
+      "seconds": 41.06
+    },
+    "currentSleepWorkSourcePins": 4
   },
   "acceptance": {
     "cases": 273,
@@ -332,7 +337,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C171",
+    "latestMacCandidate": "C172",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -384,7 +389,8 @@
     "nativeArrayRelationsMacPrepared": true,
     "nativeStructuredRelationsMacPrepared": true,
     "nativePartialSnapshotMacPrepared": true,
-    "nativeHistoryCatalogueMacPrepared": true
+    "nativeHistoryCatalogueMacPrepared": true,
+    "nativeSleepMedalRawRelationsMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1557,5 +1563,109 @@
     "nativeImportUiEnabled": false,
     "phoneAccessed": false,
     "worldCreated": false
+  },
+  "nativeSleepMedalRelations": {
+    "candidate": "C172",
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "trustedOriginalRowCreators": true,
+    "sourceRowsExecutedInAdditionalCreators": 583,
+    "additionalTables": 10,
+    "sourceTransitionRows": 177,
+    "sourceJoinedPokemonRows": 24,
+    "sourceLotteryRows": 84,
+    "sourceBuffPokemonRows": 27,
+    "sourceBuffEventRows": 24,
+    "sourceMedalOwners": 247,
+    "sourceSleepParents": 24,
+    "matchedBiscuitRows": 26,
+    "allSourceTimelineRowsForwardParsed": true,
+    "allSourceLotteryRowsAndBiscuitChildrenForwardConverted": true,
+    "allSourceJoinedAndBuffCallbacksForwardConverted": true,
+    "allSourceMedalOwnersForwardConverted": true,
+    "emptySourceTableNonemptyCasesQualified": true,
+    "rawSleepChildRelationsAssembled": true,
+    "transitionsAreCumulativeDeltaMinutes": true,
+    "invalidIntervalArithmeticUsesNativeInt32BeforeInt64Storage": true,
+    "actualSignedAndUnsignedEnumReaderBranchesExecuted": true,
+    "enumMemberChecksFromPinnedMetadata": true,
+    "enumDomains": [
+      "SleepState",
+      "PokemonGenderTypes",
+      "PS.API.UD.SleepInvalidTransitionType"
+    ],
+    "medalRanksAndAcquisitionKeysVerifiedFromOriginalLiterals": true,
+    "nullableSeenFlagsPreserved": true,
+    "nativeOnlySleepPhotoIndexPreserved": true,
+    "sourceTables": 83,
+    "sourceRows": 6376,
+    "accountedTables": 71,
+    "accountedRows": 5991,
+    "remainingTables": 12,
+    "remainingRows": 385,
+    "rootSectionsPresent": [
+      "achieve",
+      "aspow",
+      "efmission",
+      "exmission",
+      "flditems",
+      "fmission",
+      "fpokedex",
+      "invent",
+      "main",
+      "medal",
+      "nid",
+      "pfriend",
+      "pokemon",
+      "prf",
+      "recipe",
+      "sleep",
+      "stcollect",
+      "team",
+      "uinicontimes",
+      "wild"
+    ],
+    "missingRootFields": [
+      "bestene",
+      "collect",
+      "etiexchgs",
+      "prt",
+      "purcntlist",
+      "seennewicsp",
+      "spexchgs",
+      "sresearch",
+      "udDif",
+      "udVer",
+      "wreport"
+    ],
+    "executionLeaves": [
+      "metadata",
+      "allocation",
+      "GC",
+      "typed-DataRow-IO",
+      "canonical-decimal-TryParse",
+      "enum-reflection-boxing-membership-unboxing",
+      "Int32-boxing-and-lottery-String.Format",
+      "generic-dictionary-list-enumerator"
+    ],
+    "originalRawDictionaryTextAndNullableContainerPresenceNotFullyRecoverable": true,
+    "completeSleepDataConvertQualified": false,
+    "mediaAttachmentsQualified": false,
+    "activeResearchConsistencyQualified": false,
+    "originalAccountProven": false,
+    "originalAccountDbDecrypted": false,
+    "partialUdIsImportable": false,
+    "completeGameWorldConverted": false,
+    "conversionShippedInApp": false,
+    "phoneAccessed": false,
+    "worldCreated": false
+  },
+  "latestSnapshotCoverage": {
+    "candidate": "C172",
+    "accountedTables": 71,
+    "accountedRows": 5991,
+    "remainingTables": 12,
+    "remainingRows": 385,
+    "partialUdIsImportable": false
   }
 }
