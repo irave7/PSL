@@ -1,97 +1,142 @@
 {
   "schemaVersion": 1,
-  "candidate": "C150",
+  "candidate": "C151",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
-  "currentPhoneCandidate": "C139r1",
+  "lastKnownPhoneCandidate": "C139r1",
+  "phoneAccessedThisRound": false,
   "goalStatus": "active",
   "fullOriginalGameplayVerified": false,
-  "controlPlane": {
-    "implemented": true,
-    "enabledInProductionNativeRuntime": false,
-    "separateFromDataWorker": true,
-    "drainsBeforeSwitch": true,
-    "acceptsNoOfficialTransferCode": true,
-    "durableRetryTicket": true,
-    "retryNeverReappliesPlayedTemplate": true,
-    "oldAcceptedUnscheduledRequestsRejected": true,
-    "noGlobalPortPatch": true,
-    "selectedOwnerFailureNeverFallsBackToLegacy": true,
-    "beforePublicationFailureCanRecoverOldOwner": true,
-    "nativeLoginAndNewGameCloseAdmission": true,
-    "productionNewInstallAdmissionGrantEnabled": false,
-    "initialFactoryMigrationsMustPrecedeAdmission": true
+  "privateImport": {
+    "platformOperationImplemented": true,
+    "productionNativeRuntimeEnabled": false,
+    "storageKernelLeaseSurvivesGenerationChanges": true,
+    "autoBackupBeforePublication": true,
+    "constructsAndChecksNewOwnerBeforeSwitch": true,
+    "oldWorldNeverOverwritten": true,
+    "snapshotAndRequiredMediaPreserved": true,
+    "privateSelectorSupersedesPublicAndLegacy": true,
+    "corruptedSelectorNeverFallsBack": true,
+    "committedRetryNeverReappliesBackup": true,
+    "staleOperationCannotReselectOldWorld": true,
+    "interruptedUncommittedRequestNeedsNewExplicitSelection": true,
+    "selectorReplaceThenFsyncFailureRecognizedAsCommitted": true,
+    "blocksDataUntilRuntimeRestart": true,
+    "nativeCacheHandoffQualified": false,
+    "normalLazyTablesDoNotFreezeColdSelection": true,
+    "publicCodeCannotReplacePrivateImport": true,
+    "signedSchemaCompatibilityCatalogueShipped": false,
+    "completeNativePreferencesQualified": false
   },
-  "publicTemplate": {
-    "actualArchiveAndFullWorldFactoryPassed": true,
+  "realRuntime": {
+    "source": "current-project-runtime-with-immutable-C139-static-inputs",
     "partners": 518,
     "mintMarks": 8,
-    "firstColdIndependentProcessesPassed": true,
-    "httpCheckApplyLoginPickupPassed": true,
-    "sourceAndFrozenPairsUnchanged": true,
-    "phoneCanUseReservedCode": false,
-    "nativeTransferUiQualified": false
+    "autoBackupRetainsLatestProgress": true,
+    "selectedBackupProgressRestored": true,
+    "independentColdProcessesPassed": 2,
+    "actualHttpLoginAndPickupPassed": true,
+    "panelsTeamsItemsProgressWalletPreserved": true,
+    "oldPairAndOriginalFixtureUnchanged": true,
+    "originalUnityUiQualified": false,
+    "newSignedIpaQualified": false
   },
-  "localSaveMenu": {
-    "requestedTitle": "存檔",
-    "requestedEntries": [
+  "saveMenu": {
+    "title": "存檔",
+    "entries": [
       "存檔匯出",
-      "存檔匯入"
+      "存檔匯入",
+      "原版存檔匯入"
     ],
-    "originalAccountMenuAndButtonsInspected": true,
-    "originalUiRedrawn": false,
-    "pairedSQLiteBackupAndWalPreserved": true,
-    "resolvableSleepMediaPreserved": true,
-    "versionSchemaDigestMediaAndArchiveBoundariesChecked": true,
-    "importStagingNeverChangesCurrentWorld": true,
-    "personalBackupIsNotPublicTemplate": true,
-    "personalBackupsUploaded": false,
+    "originalImportIsSeparateSiblingEntry": true,
+    "additionalImportSourceSubmenu": false,
+    "originalAccountSecondLevelLayout": true,
+    "originalImportReplacesIssueTransferCodeButton": true,
+    "allHeadingsDescriptionsAndConfirmationsMustChange": true,
+    "originalUiReusedInImplementation": false,
     "nativeMenuImplemented": false,
-    "nativeFilePickerImplemented": false,
-    "nativePreferencesComplete": false,
-    "runtimeImportActivationImplemented": false,
-    "automaticPreImportBackupWired": false,
-    "nativeCacheAndIdentityHandoffQualified": false
+    "systemFilePickerImplemented": false,
+    "originalAccountConversionComplete": false
+  },
+  "release": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "appDisplayName": "Parallel Sleep",
+    "independentApplicationId": "io.pokesleepsgp.psl",
+    "requestedMarketingVersion": "0.1.0",
+    "gameClientVersion": "3.10.0",
+    "gameClientBuild": "1614",
+    "internalTestFlightAuthorized": true,
+    "uploadCondition": "all-three-save-functions-and-native-acceptance-passed",
+    "releasePreparationDeferredUntilSaveAcceptance": true,
+    "externalBetaReviewAuthorized": false,
+    "newAppStoreConnectProjectRequested": true,
+    "defaultExistingPlayerSave": false,
+    "defaultPublicTemplate": false,
+    "newGameRequired": true,
+    "preserveExistingPhoneSave": true,
+    "originalSaveImportSeparateSiblingEntry": true,
+    "originalEncryptedDbConversionEnabled": false,
+    "currentKnownProfile": "development-device-restricted",
+    "distributionIdentityAvailable": false,
+    "appStoreProvisioningReady": false,
+    "versionAndGameProtocolSeparationQualified": false,
+    "blankNewGameQualified": false,
+    "nativeSaveMenuQualified": false,
+    "newIpaBuilt": false,
+    "uploaded": false,
+    "internallyDistributed": false,
+    "officialReferences": [
+      "https://developer.apple.com/help/account/provisioning-profiles/create-an-app-store-provisioning-profile/",
+      "https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds",
+      "https://developer.apple.com/help/glossary/version-number/"
+    ]
+  },
+  "acceptance": {
+    "cases": 260,
+    "partial": 119,
+    "pending": 141,
+    "fullGameAccepted": false,
+    "addedSaveAndReleaseCases": 9,
+    "duplicateCaseIdCorrected": true,
+    "pastPresetRequirementsArchived": true
   },
   "tests": {
-    "backendFull": {
-      "passed": 1850,
-      "seconds": 196.134
+    "fullBackend": {
+      "passed": 1866,
+      "seconds": 194.88
     },
-    "iosFull": {
+    "fullIosMac": {
       "passed": 376,
-      "seconds": 122.679
+      "seconds": 121.306
     },
-    "focusedSaveAndTransfer": {
-      "passed": 25,
-      "seconds": 1.442
+    "newPrivateImport": {
+      "passed": 16,
+      "seconds": 1.178
     },
-    "newTransferCases": 19,
-    "newArchiveCases": 6,
-    "sourcePins": 1100,
-    "originalNativeModulesUnchanged": true,
-    "newNativeBuildOrIpa": false
-  },
-  "originalCopy": {
-    "matchingAccountKeyAvailable": false,
-    "completeWorldConverted": false,
-    "plusSourceConverterComplete": false,
-    "phoneSaveSwitched": false
+    "sharedSaveTransferActivationOwnership": {
+      "passed": 51,
+      "seconds": 4.416
+    },
+    "sourcePins": 1102,
+    "nativeSourcesUnchanged": true
   },
   "remaining": [
-    "native-save-menu-file-picker-and-auto-backup",
-    "private-save-runtime-activation-and-cache-handoff",
-    "native-template-runtime-install-admission-and-ui",
-    "original-account-key-and-complete-world-conversion",
+    "native-save-menu-file-picker-and-share",
+    "native-cache-and-identity-reload",
+    "signed-save-schema-and-native-preferences-compatibility",
+    "blank-new-game-and-0.1.0-version-separation",
+    "app-store-distribution-signing-and-internal-testflight",
+    "original-account-key-and-complete-conversion",
     "plus-source-settings-audio-lottery-and-native-ui",
     "original-capture-initial-level",
     "full-gameplay-acceptance"
   ],
   "privacy": {
-    "phoneAccessed": false,
+    "phoneOrHealthSamplesAccessed": false,
     "officialAppLaunchedOrWritten": false,
-    "healthSamplesAccessed": false,
-    "sourceDatabasesCredentialsAssetsOrIpaPublished": false,
+    "personalBackupPublished": false,
+    "credentialsOriginalCodeAssetsOrIpaPublished": false,
     "sanitizedProgressOnly": true
   }
 }
