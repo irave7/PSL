@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C111r1",
+  "candidate": "C113r1",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
     "qualifiedPackagedBackend": 1619,
     "qualifiedPackagedBackendCandidate": "C109r1",
-    "ios": 253,
-    "iosSeconds": 72.364
+    "ios": 260,
+    "iosSeconds": 78.239
   },
   "nativeEvidence": {
     "twoManualResearchLoopsCompleted": true,
@@ -51,7 +51,7 @@
     "partial": 113
   },
   "remaining": [
-    "C111 道具按鈕、返回重選、首次文字、性格前後動效及候選副技能外觀仍待真機；鏡像連線逾時。",
+    "C113 已更新；種子頭像、原生勾選／OK、返回重選與商店＋10仍待真機畫面。重連及重新啟動鏡像均逾時。",
     "薰香實際研究消耗需下一個自然可研究日補真機；今天兩次已用完。",
     "兩位既有隊員58樹果、13食材、進食提交與最終冷啟動已逐筆通過；實際技能發動仍待。",
     "EX完整入場、旅行、料理、研究、任務及週結算尚未完成；C107尚未安裝。",
@@ -71,13 +71,17 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C111r1-installed-native-editor-recheck-pending",
+  "sourceWorkStage": "C113r1-installed-native-selection-and-shop-check-pending",
   "latestMacRegression": {
-    "ios": 253,
-    "iosSeconds": 72.364,
-    "sourceBackend": 1625,
-    "sourceBackendSeconds": 176.556,
-    "focusedEditor": 65
+    "ios": 260,
+    "iosSeconds": 78.239,
+    "exactSignedEditorBackend": 82,
+    "exactSignedEditorBackendSeconds": 18.954,
+    "nativeSelectionState": 44,
+    "decisionAdapters": 5,
+    "decisionArgumentCombinations": 228,
+    "lockedLevelOneFoodAndSubskillColdPassed": true,
+    "tenItemPurchaseReplayAndColdPassed": true
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -100,11 +104,13 @@
   "newCandidateInstalled": true,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C111r1",
-    "bytes": 137402243,
-    "sha256": "f668143f4e4626ac69c2f73b98049e57ade154ea260a8fbb6834df13213a4eea",
-    "engineModules": 157,
+    "candidate": "C113r1",
+    "bytes": 137403719,
+    "sha256": "aad533240a0a64c3df1d3cb0169d811bf9d3b873da06e7805ec2e467bf08b174",
     "strictAuditPassed": true,
+    "engineModules": 157,
+    "backendExactlyRetainedFrom": "C109r1",
+    "unqualifiedSourceWorkExcluded": true,
     "installed": true
   },
   "fix": {
@@ -130,7 +136,7 @@
     "qaRestoredToPhone": false
   },
   "revision": 1,
-  "installedCandidate": "C111r1",
+  "installedCandidate": "C113r1",
   "preparedCandidate": "C107r1",
   "c107ExHelping": {
     "schemaVersion": 1,
@@ -406,5 +412,65 @@
       "visualAcceptanceStillPending": true
     }
   },
-  "acceptanceScopeSelectionApplied": false
+  "acceptanceScopeSelectionApplied": false,
+  "c113EditorRepair": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "candidate": "C113r1",
+    "installed": true,
+    "fullGameAccepted": false,
+    "nativeUiAccepted": false,
+    "userConfirmedPredecessorDefects": [
+      "種子在兩個道具列表仍出現達克萊伊頭像",
+      "未解鎖欄位已勾選但OK不可用",
+      "偶發不能重開選項"
+    ],
+    "changes": [
+      "將原生Toggle狀態同步至選取及OK，確認前再次驗證；拒絕未選、重複、目前值及舊選取",
+      "返回時即時釋放子視窗；點擊前核對關閉狀態並恢復上一層控制項",
+      "簽名前調整原生圖示判斷，僅種子34/1不建立人物頭像；其他道具執行原版流程",
+      "僅兩個保留商品開啟原版數量控制，使用原版＋10／－10、價格、背包與購買驗證"
+    ],
+    "tests": {
+      "ios": 260,
+      "iosSeconds": 78.239,
+      "exactSignedEditorBackend": 82,
+      "exactSignedEditorBackendSeconds": 18.954,
+      "nativeSelectionState": 44,
+      "decisionAdapters": 5,
+      "decisionArgumentCombinations": 228,
+      "lockedLevelOneFoodAndSubskillColdPassed": true,
+      "tenItemPurchaseReplayAndColdPassed": true
+    },
+    "package": {
+      "bytes": 137403719,
+      "sha256": "aad533240a0a64c3df1d3cb0169d811bf9d3b873da06e7805ec2e467bf08b174",
+      "strictAuditPassed": true,
+      "engineModules": 157,
+      "backendExactlyRetainedFrom": "C109r1",
+      "unqualifiedSourceWorkExcluded": true
+    },
+    "preservedUpdate": {
+      "freshStoppedFullBackup": true,
+      "worldHelpingNativeSystemLocalPreferencesMasterPreserved": true
+    },
+    "signedSaveCopy": {
+      "firstAndIndependentColdPassed": true,
+      "sourceUnchanged": true,
+      "remoteResourcesDenied": true,
+      "qaRestoredToPhone": false
+    },
+    "pendingNative": [
+      "兩個入口與排序重建時的第一幀頭像",
+      "已解鎖與未解鎖食材／副技能的原生勾選與OK",
+      "取消、返回及連續重選",
+      "原版商店＋10／－10與實際購買",
+      "性格前後動效及即時資料顯示"
+    ],
+    "mirrorState": "reconnect-and-restart-attempts-timeout",
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "officialAppTouched": false,
+    "phoneOrMacClockChanged": false,
+    "qaSaveRestoredToPhone": false
+  }
 }
