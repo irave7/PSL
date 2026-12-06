@@ -1,58 +1,72 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "stage": "C148-mac-public-template-cold-activation",
-  "developmentSourceStage": "C148",
+  "stage": "C149-mac-world-owner-drain-and-transfer-consumer",
+  "developmentSourceStage": "C149",
   "installedCandidate": "C139r1",
   "displayName": "Parallel Sleep",
   "phoneAccessed": false,
   "newIpaBuilt": false,
   "fullGameAccepted": false,
+  "ownership": {
+    "kernelExclusiveLeaseBeforeFactoryMutation": true,
+    "privateZeroByteFileNotPidPresence": true,
+    "aliasesSharePhysicalOwner": true,
+    "separateHelpDirectoryAlsoLeased": true,
+    "failedGroupAcquisitionRolledBack": true,
+    "staleFileWithoutKernelLockDoesNotBlock": true,
+    "processExitReleasesKernelOwnership": true,
+    "backgroundSocketSuspensionKeepsOwner": true,
+    "acceptedWorkersCountedBeforeThreadStart": true,
+    "finalShutdownWaitsRetiredListenerWorkers": true,
+    "timeoutKeepsOwnerAndResources": true,
+    "closedLifecycleCannotResumeDisposedProtocol": true,
+    "activeOrBackgroundServiceBlocksTemplateBeforeNetwork": true
+  },
+  "originalTransferConsumer": {
+    "originalArm64ConsumersExecuted": true,
+    "syntheticReferenceCases": 8,
+    "checkResponseDoesNotRegister": true,
+    "nullUdDoesNotRunWorldSync": true,
+    "applySetsTemporaryIdentityTokenRegistrationInOrder": true,
+    "nativeCallerUiQualified": false
+  },
   "publicTemplate": {
     "publicRelease": "https://github.com/irave7/PSL/releases/tag/ios-template-3.10.0-c139-20261206",
-    "actualGithubArchiveDownloaded": true,
-    "archiveAndPairPinsVerified": true,
     "partners": 518,
     "mintMarks": 8,
+    "actualPublicDownloadAndPairVerified": true,
     "coldActivationImplemented": true,
-    "newGenerationPairThenAtomicSelector": true,
-    "legacyWorldNeverReplaced": true,
-    "quiescentPlatformWindowRequired": true,
-    "interruptedPreparationAndPostPublicationRetryPassed": true,
-    "unpublishedChangedGenerationRejected": true,
-    "retryAfterGameplayDoesNotResetProgress": true,
-    "corruptSelectedWorldCannotFallBackToSeed": true,
-    "independentLocalIdentitiesAndFutureHelpRng": true,
-    "existingPlayedPairCopyRefusedBeforeNetwork": true,
-    "helpProgressWithoutUdVersionChangeProtected": true,
-    "currentRuntimeFirstColdIndependentMacBoots": true,
-    "currentRuntimeHttpLoginAndPickupPassed": true,
-    "immutableStaticInputsFromCandidate": "C139r1",
+    "actualKernelOwnerAdmission": true,
+    "currentRuntimeFirstColdIndependentBoots": true,
+    "actualHttpLoginAndPickupPassed": true,
+    "liveAndBackgroundKernelLeaseAsserted": true,
+    "finalStopReleasesKernelLease": true,
+    "sourcePairedDatabasesUnchanged": true,
+    "frozenTemplateUnchanged": true,
+    "currentRuntimeStaticInputs": "C139r1",
     "currentSourceSignedPackageQualified": false,
-    "liveServiceActivationImplemented": false,
     "nativeCodeInputUiQualified": false,
+    "liveServiceActivationImplemented": false,
     "currentPhoneCanUseReservedCode": false
   },
   "tests": {
     "sourceBackend": {
-      "passed": 1814,
-      "seconds": 192.755
+      "passed": 1825,
+      "seconds": 191.992
     },
-    "newActivationCases": 15,
-    "combinedTemplateCasesPassed": 29,
-    "combinedTemplateSeconds": 0.676,
-    "iosStartupAndLifecycle": {
-      "passed": 13,
-      "seconds": 1.101
-    },
-    "retainedIosNativeContracts": {
-      "stage": "C147",
+    "iosFull": {
       "passed": 376,
-      "seconds": 121.534,
-      "rerunThisRound": false
+      "seconds": 122.62
     },
-    "sourcePins": 1094,
-    "previousNativeCompiledSourcesUnchanged": true
+    "newOwnershipCases": 11,
+    "ownershipActivationAndFactoryFocused": {
+      "passed": 28,
+      "seconds": 4.031
+    },
+    "originalNativeReferenceCases": 8,
+    "sourcePins": 1096,
+    "nativeCompiledSourcesUnchanged": true
   },
   "originalCopy": {
     "matchingAccountKeyAvailable": false,
@@ -80,7 +94,7 @@
     "incrementalVersionUpdatesPlanned": true
   },
   "remaining": [
-    "universal-code-native-entry-and-live-owner-activation",
+    "native-template-control-entry-and-live-owner-handoff",
     "original-account-key-and-complete-world-conversion",
     "original-plus-cache-converter",
     "plus-other-device-commands-audio-lottery-and-native-ui",
