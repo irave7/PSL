@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C156",
+  "candidate": "C157",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -86,12 +86,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1885,
-      "seconds": 196.319
+      "passed": 1893,
+      "seconds": 197.007
     },
     "fullIosMac": {
-      "passed": 421,
-      "seconds": 126.089
+      "passed": 423,
+      "seconds": 127.97
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -103,7 +103,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1123,
+    "sourcePins": 1125,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -114,16 +114,19 @@
     },
     "atomicCacheDirectoryCasesIncluded": 7,
     "cleanupDidNotIntroduceSkippedTests": true,
-    "backendReusedFromC155WithUnchangedLocalServiceSourceHashes": true,
     "typedStaticStringAndCachePathCases": 16,
     "cachePathCasesIncluded": 7,
     "packagedNativeCachePythonModulesVerified": true,
-    "nativePathContractAndExceptionExportsPinned": true
+    "nativePathContractAndExceptionExportsPinned": true,
+    "nativeHostLinkReusedFromC156With14UnchangedSourcePins": true,
+    "portablePreferenceBackendCases": 8,
+    "cachePreferenceCases": 2,
+    "originalPreferenceGetterTypes": 68
   },
   "acceptance": {
-    "cases": 265,
+    "cases": 273,
     "partial": 122,
-    "pending": 143,
+    "pending": 151,
     "fullGameAccepted": false
   },
   "release": {
@@ -171,7 +174,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C156",
+    "latestMacCandidate": "C157",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -194,19 +197,25 @@
     "completePortablePreferencesQualified": false,
     "atomicNativeCacheDirectoryMacVerified": true,
     "nativeDataManagerPathAdapterImplemented": true,
-    "nativeCacheRouteHostAndRuntimeMacVerified": true
+    "nativeCacheRouteHostAndRuntimeMacVerified": true,
+    "portableNativePreferencesCatalogueImplemented": true,
+    "portableNativePreferenceKeys": 68,
+    "portableNativePreferencesMacTransferVerified": true,
+    "expertIslandsRequired": true,
+    "expertIslandSaveAndGameplayQualified": false
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
     "unity-cache-identity-restart-handoff",
-    "complete-portable-preferences-and-signed-schema-catalogue",
     "original-account-db-key-and-full-conversion",
     "canonical-Parallel-max-template-build-download-and-native-activation",
     "blank-new-game-and-0.1.0-version-separation",
     "full-Plus-settings-and-native-capabilities",
     "native-capture-initial-level",
     "full-normal-gameplay-acceptance",
-    "distribution-signing-and-internal-testflight-after-save-gates"
+    "distribution-signing-and-internal-testflight-after-save-gates",
+    "remaining-dynamic-flags-and-manual-type-portability-and-save-schema-catalogue",
+    "expert-imported-save-and-complete-gameplay-acceptance"
   ],
   "privacy": {
     "officialAppLaunchedOrWritten": false,
@@ -387,5 +396,81 @@
     "avdsStoppedOrDeleted": false,
     "phoneAccessed": false,
     "freeBytesIncrease": 36273467392
+  },
+  "portablePreferences": {
+    "playerKeys": 68,
+    "userKeys": 63,
+    "systemKeys": 5,
+    "catalogueMatchesPinnedIosConstructorAndGetterTypes": true,
+    "versionAndCatalogueHashRequired": true,
+    "optionalArchiveMemberBackwardReadCompatible": true,
+    "sourceAndReceiverBackupChoicesDistinct": true,
+    "readonlySqliteSnapshotIncludesCommittedWal": true,
+    "appliedOnlyToUnpublishedNativeCache": true,
+    "absenceRestoresOriginalGetterDefault": true,
+    "laterNativeChangesSurviveColdBoot": true,
+    "accountsAndPermissionsNotPortable": true,
+    "completeDynamicGameplayFlagsPortable": false,
+    "manualSleepTypePortable": false,
+    "completeNativePreferencesQualified": false,
+    "nativeUiQualified": false
+  },
+  "expertIslands": {
+    "schemaVersion": 1,
+    "client": "3.10.0-1614",
+    "userExplicitlyRequired": true,
+    "fields": [
+      10001,
+      10002
+    ],
+    "fullExpertGameplayQualified": false,
+    "expertImportedSaveQualified": false,
+    "cases": [
+      "EX001",
+      "EX002",
+      "EX003",
+      "EX004",
+      "EX005",
+      "EX006",
+      "EX007",
+      "EX008"
+    ],
+    "implementedEvidence": {
+      "exDefinitionsAndFrozenHelperProfiles": true,
+      "helperRuntimeReceivesExRules": true,
+      "exReleaseTransactionRegistered": true
+    },
+    "currentMissingProductionPaths": {
+      "researchStart": {
+        "source": "local-service/research_protocol.py",
+        "reason": "ex_research_bonus_adapter_required"
+      },
+      "researchDraw": {
+        "source": "local-service/research_encounters.py",
+        "reason": "ex_research_draw_requires_adapter"
+      },
+      "berryEnergy": {
+        "source": "local-service/help_protocol.py",
+        "reason": "berry_ex_field_not_implemented"
+      },
+      "travel": {
+        "source": "local-service/field_change_protocol.py",
+        "reason": "ordinary-field-only-owner"
+      },
+      "weeklySettlement": {
+        "source": "local-service/weekly_field_rules.py",
+        "reason": "ordinary-field-only-owner"
+      }
+    },
+    "sourceEvidence": [
+      "reference/ios-ex-C106-20261206.json",
+      "reference/ios-ex-C106-source-crosscheck-20261206.json",
+      "local-service/test_ex_field_rules.py",
+      "local-service/test_ex_help_rules.py",
+      "local-service/test_ex_release_protocol.py"
+    ],
+    "importInvariant": "preserve-ex-content-and-actual-mode-never-reset-or-convert-to-ordinary",
+    "originalAccountConversionStillPending": true,
+    "iphoneAccessed": false
   }
 }
