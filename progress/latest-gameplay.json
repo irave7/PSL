@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C154",
+  "candidate": "C155",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -83,11 +83,11 @@
   "tests": {
     "fullBackend": {
       "passed": 1885,
-      "seconds": 201.113
+      "seconds": 196.319
     },
     "fullIosMac": {
-      "passed": 406,
-      "seconds": 124.309
+      "passed": 413,
+      "seconds": 127.465
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -99,7 +99,7 @@
     },
     "strictIosArm64LinkSources": 13,
     "unsignedLinkOnly": true,
-    "sourcePins": 1118,
+    "sourcePins": 1120,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -108,7 +108,10 @@
       "passed": 13,
       "seconds": 1.082
     },
-    "backendReusedFromC153WithUnchangedLocalServiceSourceHashes": true
+    "backendReusedFromC153WithUnchangedLocalServiceSourceHashes": true,
+    "atomicCacheDirectoryCasesIncluded": 7,
+    "cleanupDidNotIntroduceSkippedTests": true,
+    "nativeStrictLinkReusedWith13UnchangedHostSourcePins": true
   },
   "acceptance": {
     "cases": 265,
@@ -161,7 +164,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C154",
+    "latestMacCandidate": "C155",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -181,7 +184,9 @@
     "nativeCacheStageMacQualified": true,
     "nativeCacheProductionFlag": false,
     "nativeFailurePreventsUnityOpeningPartialCacheQualified": false,
-    "completePortablePreferencesQualified": false
+    "completePortablePreferencesQualified": false,
+    "atomicNativeCacheDirectoryMacVerified": true,
+    "nativeDataManagerPathAdapterImplemented": false
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -331,5 +336,40 @@
     "portablePreferencesQualified": false,
     "nativeUiQualified": false,
     "failedInstallPreventsUnityFromOpeningPartialCachesQualified": false
+  },
+  "atomicNativeCacheDirectory": {
+    "implemented": true,
+    "preparedFourDbGeneration": true,
+    "noDocumentsDbOrSidecarReplacement": true,
+    "singleAtomicDirectoryPointer": true,
+    "beforePublicationFailureKeepsLegacyDirectory": true,
+    "afterPublicationFailureSelectsCompleteNewDirectory": true,
+    "laterNativeWritesAreNotOverwritten": true,
+    "nextImportUsesLatestNativeResourceIndexAndPreferences": true,
+    "wrongIdentityOrMissingSelectedDbNeverFallsBack": true,
+    "oldMultiFilePrototypeMigrationRefused": true,
+    "nativePathContractFieldsVerified": 8,
+    "originalSqliteCtorPathCombineVerified": true,
+    "nativePathAdapterImplemented": false,
+    "productionRuntimeUsesDirectorySelection": false,
+    "nativeFailureBeforeDatabaseOpenQualified": false,
+    "portablePreferencesQualified": false,
+    "nativeUiQualified": false
+  },
+  "cleanup": {
+    "schemaVersion": 1,
+    "scope": "obsolete-ios-integration-build-Payload-and-ipa-only",
+    "retiredDirectories": 151,
+    "deletedTargets": 298,
+    "estimatedAllocatedBytes": 72477347840,
+    "freeBytesBefore": 421951602688,
+    "freeBytesAfter": 458225070080,
+    "protectedPinsVerified": 15,
+    "allCurrentSourceReferencesRetained": true,
+    "allDeviceSaveSnapshotsRetained": true,
+    "originalExportsResourcesAndSdkRetained": true,
+    "avdsStoppedOrDeleted": false,
+    "phoneAccessed": false,
+    "freeBytesIncrease": 36273467392
   }
 }
