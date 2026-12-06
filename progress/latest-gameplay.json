@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C183",
+  "candidate": "C184",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -390,7 +390,12 @@
       "passed": 11,
       "seconds": 15.176
     },
-    "nativePartitionWorkSourcePins": 5
+    "nativePartitionWorkSourcePins": 5,
+    "nativeRelatedFocused": {
+      "passed": 12,
+      "seconds": 29.316
+    },
+    "nativeRelatedWorkSourcePins": 4
   },
   "acceptance": {
     "cases": 273,
@@ -443,7 +448,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C183",
+    "latestMacCandidate": "C184",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -510,7 +515,8 @@
     "authoritativeSparseSleepConvertMacVerified": true,
     "legacyPhotoSelectionStagedRepairMacVerified": true,
     "nativeNestedFormatterGraphMacPrepared": true,
-    "nativeEightPartitionSqliteRoundtripMacVerified": true
+    "nativeEightPartitionSqliteRoundtripMacVerified": true,
+    "nativeMainProfileRelatedSqliteMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1465,6 +1471,15 @@
       "productLunarRulesChangedThisRound": false,
       "fullGoodSleepDayGameplayQualified": false,
       "fullNewMoonDayGameplayQualified": false
+    },
+    "latestNativeStorageEvidence": {
+      "candidate": "C184",
+      "contract": "reference/native-main-profile-sqlite-contract310.json",
+      "syntheticNonemptyHfParentAndDateChild": true,
+      "syntheticMspProgress": true,
+      "exEffectCsvPreserved": true,
+      "actualLunarEncounterPityAndRewardGameplayQualified": false,
+      "originalNativeHierarchyAssemblyQualified": false
     }
   },
   "conditionalResearchRewards": {
@@ -2907,5 +2922,89 @@
     "iphoneAccessed": false,
     "officialAppAccessed": false,
     "newIpaBuilt": false
+  },
+  "nativeMainProfileSqliteRoundtrip": {
+    "schemaVersion": 1,
+    "candidate": "C184",
+    "client": "3.10.0-1614",
+    "macOnly": true,
+    "sourceFrameSha256": "61d579b0c085ddaf776bcf67c4299adc0d9bbc870657acc7127af3bf4fe1531d",
+    "sourceSchemaSha256": "154c466072de59cd9d8436329cfd3a28cf43af083e09a8f12ac890a5e1b90a86",
+    "sourceUnchanged": true,
+    "originalTypedDeserializersConstructorsAndGeneratedRootWritersExecuted": true,
+    "originalMainRelatedWritersExecuted": true,
+    "rootSections": [
+      "profile",
+      "main"
+    ],
+    "independentRootKvValuesChecked": 79,
+    "userDataVersionResetChecked": true,
+    "rootKvRows": 80,
+    "relatedKvRows": 5,
+    "relatedObjectRows": 19,
+    "totalPhysicalRows": 104,
+    "actualSqliteClosedAndReopened": true,
+    "originalScalarGettersRead": 77,
+    "originalRowCreatorsRead": 19,
+    "originalScalarOrArrayGettersStillUnqualified": [
+      {
+        "table": "user_main_research_progress",
+        "keys": [
+          "BaitBallOrder",
+          "SleepIds",
+          "States"
+        ]
+      },
+      {
+        "table": "user_main",
+        "keys": [
+          "AddedFieldBonusHistory",
+          "FieldNewIcons",
+          "IgnoreIngredients",
+          "SnorlaxFavoriteFoods",
+          "TutorialFlags"
+        ]
+      }
+    ],
+    "all104RowsReadByOriginalGetters": false,
+    "rootMainChangedTables": 10,
+    "rootProfileChangedTables": 1,
+    "oneTransactionPerRoot": true,
+    "lateRelatedFailureRollsBackWholeMainAndOtherTablesUnchanged": true,
+    "sparseCoinAndProfileDeltasPreserveOtherRows": true,
+    "exactInt64UnicodeApostropheNullAndEmptyArraysVerified": true,
+    "originalInsertRowIsNotUpsert": true,
+    "originalIntAffinityTimezoneColumnsPreserved": true,
+    "nonemptySyntheticHfParentDateChildMspAndExEffectStorageVerified": true,
+    "fullEventHierarchyLoaderQualified": false,
+    "actualLunarGameplayQualified": false,
+    "explicitLeaves": [
+      "C182-token-resolver-container-runtime",
+      "precreated-schema-database-initialization-and-typed-singletons",
+      "SQLiteBase-typed-terminal-setters-and-getters",
+      "generic-ResetTable-SetRow-InsertRow-parameterized-SQLite-driver",
+      "reviewed-Int32-enum-conversion",
+      "String.Join<Int32>-and-String.Empty-fixture",
+      "typed-DataRow-accessors"
+    ],
+    "runtimeGenericContextEmulated": false,
+    "originalSqlBuilderExecuted": false,
+    "originalSqliteImplementationExecuted": false,
+    "wholeFrameAtomicityQualified": false,
+    "completeNativeCacheMaterialized": false,
+    "nativeFilesOrUnityAcceptanceQualified": false,
+    "originalAccountSaveDecrypted": false,
+    "productionImportEnabled": false,
+    "productCodeChanged": false,
+    "newIpaBuilt": false,
+    "iphoneAccessed": false,
+    "officialAppAccessed": false,
+    "productPins": 1156,
+    "fullSuitesReusedFromC181": true,
+    "focused": {
+      "passed": 12,
+      "seconds": 29.316
+    },
+    "qualificationSeconds": 4.529420708073303
   }
 }
