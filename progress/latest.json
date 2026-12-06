@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "candidate": "C163",
-  "date": "2026-12-06",
+  "candidate": "C164",
+  "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
   "lastKnownPhoneCandidate": "C139r1",
@@ -64,7 +64,8 @@
     "ordinaryLegacyWorldHasExplicitRoute": true,
     "importedOrTemplateWorldRequiresDirectoryRoute": true,
     "deferredUnityCacheRegistrationMacVerified": true,
-    "coldAdmissionDoesNotAllocateDomain": true
+    "coldAdmissionDoesNotAllocateDomain": true,
+    "manualSleepTypePortablePerWorldMacVerified": true
   },
   "maxSave": {
     "definitionApproved": true,
@@ -88,12 +89,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1961,
-      "seconds": 199.057
+      "passed": 1970,
+      "seconds": 202.055
     },
     "fullIosMac": {
-      "passed": 447,
-      "seconds": 138.563
+      "passed": 451,
+      "seconds": 139.253
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -105,7 +106,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1146,
+    "sourcePins": 1148,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -186,17 +187,26 @@
     "originalConditionalCoinMathCases": 96,
     "conditionalNewBackendCases": 12,
     "preexistingResourceWarningsPresent": true,
-    "backendReusedFromC162WithUnchangedLocalServiceSourcePins": true,
-    "unchangedLocalServiceSourcePins": 388,
     "nativeBootstrapFocused": {
       "passed": 19,
       "seconds": 3.705
     },
     "currentHostStrictArm64LinkSources": 14,
-    "nativeHostLinkRebuiltFromCurrentC163Sources": true,
     "originalDomainGetterBranches": 2,
     "originalRuntimeInitCounterCases": 3,
-    "realDlopenInitializerOrderFixture": true
+    "realDlopenInitializerOrderFixture": true,
+    "manualWorldSaveFocused": {
+      "passed": 52,
+      "seconds": 3.804
+    },
+    "manualNativeChoiceFocused": {
+      "passed": 18,
+      "seconds": 1.586
+    },
+    "manualWorldNewBackendCases": 9,
+    "manualNativeNewCases": 4,
+    "manualRuntimeIndependentProcesses": 3,
+    "nativeHostLinkRebuiltFromCurrentC164Sources": true
   },
   "acceptance": {
     "cases": 273,
@@ -206,7 +216,7 @@
   },
   "release": {
     "schemaVersion": 1,
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "appDisplayName": "Parallel Sleep",
     "independentApplicationId": "io.pokesleepsgp.psl",
     "requestedMarketingVersion": "0.1.0",
@@ -249,7 +259,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C163",
+    "latestMacCandidate": "C164",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -291,7 +301,8 @@
     "conditionalResearchRewardMacVerified": true,
     "preMainAdmissionFailureMacVerified": true,
     "deferredUnityCacheRegistrationMacVerified": true,
-    "nativeColdPredicateSideEffectsRemoved": true
+    "nativeColdPredicateSideEffectsRemoved": true,
+    "manualSleepTypePortablePerWorldMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -303,7 +314,7 @@
     "native-capture-initial-level",
     "full-normal-gameplay-acceptance",
     "distribution-signing-and-internal-testflight-after-save-gates",
-    "remaining-dynamic-flags-and-manual-type-portability-and-save-schema-catalogue",
+    "remaining-dynamic-gameplay-flags-and-save-schema-catalogue",
     "expert-imported-save-and-complete-gameplay-acceptance"
   ],
   "privacy": {
@@ -958,5 +969,30 @@
       "acquiredAtUtc": "2026-12-06T15:54:33.019274+00:00",
       "nativeMacDlopenOrderAlsoExecuted": true
     }
+  },
+  "manualSleepPreference": {
+    "policy": "parallel-sleep-world-manual-type-v1",
+    "sourceModule": "local-service/manual_sleep_preferences.py",
+    "perAuthoritativeWorld": true,
+    "uiAndResearchUseSamePath": true,
+    "runtimeReplyBindsThisBootRoute": true,
+    "legacyRootMigrationOnlyForLegacyWorld": true,
+    "missingImportedPreferenceDefaultsWithoutBorrowingReceiver": true,
+    "archiveImportExportAndAutomaticBackupPreserveChoice": true,
+    "oldArchivesRemainReadable": true,
+    "mutableSelectionDoesNotRevertToImportReceipt": true,
+    "existingResearchTypeDoesNotChangeWithFutureSelection": true,
+    "strictJsonTypesDuplicateKeysAndPrivateFileChecks": true,
+    "atomicNativeAndPythonWriters": true,
+    "renameFailureKeepsPreviousChoice": true,
+    "temporaryReadFailureDoesNotPublishDefault": true,
+    "currentEmbeddedRuntimeThreeIndependentProcesses": true,
+    "productionFoundationResolverAndWriterExecuted": true,
+    "originalDevelopmentSourceAndNativeDocumentsUnchanged": true,
+    "partnersPreserved": 518,
+    "resourceFetches": 0,
+    "nativeUnityUiQualified": false,
+    "completeNativePreferencesQualified": false,
+    "productionNativeImportEnabled": false
   }
 }
