@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C152",
+  "candidate": "C153",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -51,7 +51,11 @@
     "realHttpLoginAndPickupStatus": true,
     "originalDevelopmentSourceUnchanged": true,
     "oldPublicTransferCodeRoutesDisabledByDefault": true,
-    "networkFetchesInQualification": 0
+    "networkFetchesInQualification": 0,
+    "noAutomaticResourcesNotesOrFriendshipPreset": true,
+    "noAutomaticEditorStockGrant": true,
+    "nonMaxWalletToolsRecipesAndFriendshipSurviveTwoColdProcesses": true,
+    "currentSourcePairedExportImportAndBackupReverified": true
   },
   "maxSave": {
     "definitionApproved": true,
@@ -75,12 +79,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1870,
-      "seconds": 199.29
+      "passed": 1885,
+      "seconds": 201.113
     },
     "fullIosMac": {
       "passed": 393,
-      "seconds": 122.553
+      "seconds": 125.79
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -92,11 +96,15 @@
     },
     "strictIosArm64LinkSources": 13,
     "unsignedLinkOnly": true,
-    "sourcePins": 1112
+    "sourcePins": 1115,
+    "researchAndStockFocused": {
+      "passed": 23,
+      "seconds": 5.274
+    }
   },
   "acceptance": {
-    "cases": 263,
-    "partial": 120,
+    "cases": 265,
+    "partial": 122,
     "pending": 143,
     "fullGameAccepted": false
   },
@@ -144,7 +152,23 @@
     "maxSaveTemplateQualified": false,
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
-    "nativeCacheHandoffQualified": false
+    "nativeCacheHandoffQualified": false,
+    "latestMacCandidate": "C153",
+    "baselineConfirmed": true,
+    "manualRecordedSleepResearchRetained": true,
+    "normalNewAndImportedWorldsHaveNoBootPreset": true,
+    "developmentEditorGrantDisabledByDefault": true,
+    "bundledDevelopmentWorldIsNotBlank": true,
+    "remainingSaveAndReleaseGates": [
+      "native-cache-and-identity-handoff",
+      "portable-preferences-and-schema-catalogue",
+      "original-db-matching-key-and-full-conversion",
+      "canonical-max-template-and-download",
+      "true-new-game-registration-and-native-acceptance",
+      "0.1.0-display-version-and-3.10.0-protocol-separation",
+      "native-file-menu-and-picker-acceptance",
+      "distribution-signing-and-internal-testflight-after-save-gates"
+    ]
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -164,5 +188,113 @@
     "personalSaveUploaded": false,
     "originalGameCodeAssetsCredentialsOrIpaPublished": false,
     "sanitizedProgressOnly": true
+  },
+  "baseline": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "userConfirmed": true,
+    "app": "Parallel Sleep",
+    "marketingVersion": "0.1.0",
+    "gameClient": "3.10.0-1614",
+    "officialGameServerRequired": false,
+    "originalUiAndAssets": true,
+    "allOriginalGameplayQualified": false,
+    "extensions": [
+      {
+        "id": "inspiration-seed",
+        "name": "靈感種子",
+        "rule": "商店購買、正常消耗；所有伙伴可選合法食材與不重複副技能；夢幻另選原版合法主技能。"
+      },
+      {
+        "id": "nature-mint",
+        "name": "性格薄荷",
+        "rule": "商店購買、正常消耗；選擇性格並套用實際數值；原版薄荷標識只作修改記號。"
+      },
+      {
+        "id": "restore-diamonds",
+        "name": "還原購買88,888鑽",
+        "rule": "覆蓋目前本機餘額，不累加、不進行真實支付。"
+      },
+      {
+        "id": "local-premium",
+        "name": "常駐月卡",
+        "rule": "保留進階會員權益；每日第一場一個四點獎勵莎布蕾，第二場無該獎勵。"
+      },
+      {
+        "id": "local-plus",
+        "name": "本地Plus＋與滿級睡帽皮",
+        "rule": "既有設定本地化；無設定也提供本地Plus及滿級全解鎖睡帽皮，不偽造官方外設記錄。"
+      },
+      {
+        "id": "all-avatars",
+        "name": "全部頭像",
+        "rule": "獨立解鎖選用與保存，不灌友情、成就或伙伴睡眠時數。"
+      },
+      {
+        "id": "local-shiny-rates",
+        "name": "本地異色率",
+        "rule": "單隻訪客基礎1%、銅1.5%、銀2%、金3%，均為最終率；無原版異色素材者普通色。"
+      },
+      {
+        "id": "manual-research",
+        "name": "手動資料睡眠研究",
+        "rule": "沿用原版登錄UI與睡眠類型選擇；第一、第二次均可研究；保留Apple健康同步入口。"
+      }
+    ],
+    "captureLevels": {
+      "model": "community-observed-capture-level-ranges-310-v1",
+      "source": "native-research-rank-cap-and-species-groups-plus-observed-ranges",
+      "provisionalInterpolationAndUniformDraw": true,
+      "exactOfficialDistributionVerified": false,
+      "frozenAtResearchGeneration": true,
+      "existingPartnersAndOldResearchRewritten": false
+    },
+    "saveChoices": [
+      "全新開始",
+      "存檔匯出",
+      "存檔匯入",
+      "原版存檔匯入",
+      "滿級存檔"
+    ],
+    "publicSaveCodes": false,
+    "optionalMaxTemplateOnly": true,
+    "usernameForMaxTemplateOnly": "Parallel",
+    "maxTemplateSpec": "max-save-definition-310.json",
+    "maxTemplateGenerated": false,
+    "normalNewAndImportedSavePreservation": {
+      "noBootResourcePreset": true,
+      "noAutomaticNotesOrFriendshipUnlock": true,
+      "noAutomatic99ToolGrant": true,
+      "noForcedShiny": true,
+      "noForcedCritical": true,
+      "noPermanentCampTicket": true
+    },
+    "outstandingRuleEvidence": [
+      "precise-original-capture-level-distribution",
+      "event-shiny-rate-adapter",
+      "complete-original-skill-trigger-distribution-including-310-daily-count-adjustment"
+    ]
+  },
+  "captureLevels": {
+    "model": "community-observed-capture-level-ranges-310-v1",
+    "source": "native-research-rank-cap-and-species-groups-plus-observed-ranges",
+    "provisionalInterpolationAndUniformDraw": true,
+    "exactOfficialDistributionVerified": false,
+    "frozenAtResearchGeneration": true,
+    "existingPartnersAndOldResearchRewritten": false
+  },
+  "shinyRates": {
+    "localUserChoice": true,
+    "finalQ10000": [
+      100,
+      150,
+      200,
+      300
+    ],
+    "originalMedalThresholds": true,
+    "allFourDrawBoundariesVerified": true,
+    "noShinyWithoutAssets": true,
+    "legacySessionsRetained": true,
+    "eventBonusesQualified": false
   }
 }
