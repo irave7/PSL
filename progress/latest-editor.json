@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C115r1",
+  "candidate": "C117r1",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
@@ -30,7 +30,10 @@
     "nativeSkillActivationStillPending": true,
     "c115MintSeedSelectionGreenOk": true,
     "c115ActualColdSave": true,
-    "c115DescriptionStableBagSorting": true
+    "c115DescriptionStableBagSorting": true,
+    "c117MintBeforeAfterVisible": true,
+    "c117ResultWaitsForManualGreenOk": true,
+    "c117ActualColdSave": true
   },
   "fixes": [
     "Original ReportLater mode 2 and camp Report mode 3 now preserve and resume the same research.",
@@ -74,7 +77,7 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C115r1-native-selections-green-ok-committed-and-cold-save-verified",
+  "sourceWorkStage": "C117r1-native-mint-result-and-cold-save-verified-description-visual-partial",
   "latestMacRegression": {
     "ios": 262,
     "iosSeconds": 80.758,
@@ -136,7 +139,7 @@
     "qaRestoredToPhone": false
   },
   "revision": 1,
-  "installedCandidate": "C115r1",
+  "installedCandidate": "C117r1",
   "preparedCandidate": "C107r1",
   "c107ExHelping": {
     "schemaVersion": 1,
@@ -644,6 +647,93 @@
       "noColdRefill": true,
       "noRepeatedEditorCommit": true,
       "pairedIntegrity": true,
+      "restoredToPhone": false
+    }
+  },
+  "c117EditorRepair": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "candidate": "C117r1",
+    "installed": true,
+    "fullGameAccepted": false,
+    "nativeUiAccepted": false,
+    "changes": [
+      "提交後立即退役舊選擇監聽，薄荷結果不會被已關閉的上一層視窗誤關閉",
+      "個體道具列保留原版高度與排版，移除觀察器延遲加入的尺寸覆寫"
+    ],
+    "descriptions": {
+      "seed": "自選副技能與原有食材配置。",
+      "mint": "自選性格並套用能力變化。"
+    },
+    "regressionReproducedBeforeFix": {
+      "mintResultDismissedByOldChoiceWatcher": true,
+      "individualItemGeometryRewrittenOnRefresh": true
+    },
+    "tests": {
+      "ios": 264,
+      "iosSeconds": 78.2,
+      "nativeFocused": 70,
+      "nativeFocusedSeconds": 6.301,
+      "exactUnchangedBackendEditor": 82
+    },
+    "package": {
+      "bytes": 137403252,
+      "sha256": "88c2e139504e665535c64cc7d313087c26f7d0ed42f98086022b5f305ad5ce11",
+      "strictAuditPassed": true,
+      "engineModules": 157,
+      "qualifiedBackendUnchanged": true,
+      "exSourceWorkExcluded": true
+    },
+    "exactSignedSaveCopy": {
+      "firstAndIndependentColdPassed": true,
+      "sourceUnchanged": true,
+      "remoteResourcesDenied": true,
+      "qaRestoredToPhone": false
+    },
+    "remainingNative": [
+      "個體入口下方描述首次顯示及重開無位移的目視驗證"
+    ],
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "officialAppTouched": false,
+    "phoneOrMacClockChanged": false,
+    "qaSaveRestoredToPhone": false,
+    "nativeEvidence": {
+      "originalNatureBeforeAndAfterObserved": true,
+      "mintResultRemainsUntilManualOk": true,
+      "normalGreenResultOkWorks": true,
+      "mintDebit": 1,
+      "mintBefore": 115,
+      "mintAfter": 114,
+      "bagCanonicalDescriptionsRetained": true,
+      "individualItemPopupOpened": true,
+      "individualItemLowerRowsVisualPendingBecauseScrollNoEffect": true,
+      "runtimeApplied": 1,
+      "runtimeFailures": 0
+    },
+    "actualPhoneAudit": {
+      "candidate": "C117r1",
+      "actualStoppedPhoneAudit": true,
+      "partners": 515,
+      "oneNatureChanged": true,
+      "oneMintConsumed": true,
+      "seedStockAndAllFoodsSubskillsPreserved": true,
+      "allOtherIndividualsTeamsWalletHistoryPreserved": true,
+      "exactlyOneCommittedReceipt": true,
+      "noPendingChoice": true,
+      "decorativeMarkRetainedWithoutNeutralizingNature": true,
+      "sourceCopiesReadOnly": true,
+      "restored": false
+    },
+    "preservedUpdate": {
+      "freshStoppedFullBackup": true,
+      "worldHelpSystemLocalPreferencesMasterPreserved": true,
+      "manualMirrorLaunchSucceeded": true
+    },
+    "actualPhoneCold": {
+      "candidate": "C117r1",
+      "actualPhoneColdLaunchReachedCamp": true,
+      "allPanelsItemsHistoriesPreserved": true,
+      "noRepeatedCommitOrRefill": true,
       "restoredToPhone": false
     }
   }
