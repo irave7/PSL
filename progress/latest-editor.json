@@ -57,10 +57,10 @@
     "partial": 115
   },
   "remaining": [
-    "C119r4就寢時間修復尚未安裝真機；實際健康睡眠結算、研究、月卡莎布蕾4點與重啟仍待。",
-    "虛擬Plus連接、原版設定、滿級睡帽皮幫忙仍待實作。",
-    "公告與活動完整同步、官方存檔唯讀複製仍待。",
-    "EX完整玩法、其他未驗情境及正式統一回歸仍待；內部畫面旗標交付前須關閉。"
+    "C121r2已通過Mac核驗但尚未安裝；真實健康來源辨識、週六睡眠結算、月卡4點與重開待真機。",
+    "原版多筆健康睡眠批次登錄／研究尚未完整支援。",
+    "虛擬Plus持久設定owner及原版codec通過；原生設定UI、回呼與睡帽皮幫忙待接入。",
+    "公告活動同步、官方存檔唯讀完整複製、EX及其他完整玩法仍待驗；正式交付前需關閉內部畫面旗標。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -75,17 +75,23 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C119r4-Mac-qualified-bedtime-fix-not-installed",
+  "sourceWorkStage": "C121r2-Mac-qualified-health-source-and-preflight-not-installed",
   "latestMacRegression": {
-    "sourceBackend": 1665,
-    "sourceBackendSeconds": 180.073,
-    "ios": 271,
-    "iosSeconds": 82.774,
-    "exactSignedHealthAndBedtime": 17,
-    "originalNativeHealthAndBedtime": 5,
+    "sourceBackend": 1687,
+    "sourceBackendSeconds": 183.225,
+    "ios": 288,
+    "iosSeconds": 87.523,
+    "exactSignedHealthSyncAndBedtime": 29,
+    "exactSignedSeconds": 3.679,
+    "originalHealthSourceContract": 5,
+    "originalHealthSyncContract": 4,
+    "originalHealthAndBedtimeContract": 5,
     "originalPlusContracts": 4,
-    "exactSignedCurrentSaveFirstAndCold": true,
-    "bedtimeOriginalHttpFirstAndCold": true
+    "originalPlusCodecs": 4,
+    "virtualPlusDeviceTransactions": 10,
+    "signedCurrentSaveCopyHttpFirstAndCold": true,
+    "signedBedtimeHttpFirstAndCold": true,
+    "syntheticHealthResearchPremiumFourPointsRecruitAndCold": true
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -108,12 +114,14 @@
   "newCandidateInstalled": false,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C119r4",
-    "bytes": 137409995,
-    "sha256": "b05dc74a7b05d42df887f97ca25d4c7bb5b15e776b81a01ba56bc5744b99b2fa",
-    "engineModules": 160,
+    "candidate": "C121r2",
+    "bytes": 137412930,
+    "sha256": "7deec89e1cce7fa145373c5b8945c24cc99fc2bc3a64842de0df8fbb9f317dee",
+    "engineModules": 161,
     "strictAuditPassed": true,
-    "installed": false
+    "installed": false,
+    "virtualPlusIncluded": false,
+    "originalSaveImportIncluded": false
   },
   "fix": {
     "nativeMewExecutionSkillOwnsEventProfile": true,
@@ -139,7 +147,7 @@
   },
   "revision": 1,
   "installedCandidate": "C119r2",
-  "preparedCandidate": "C119r4",
+  "preparedCandidate": "C121r2",
   "c107ExHelping": {
     "schemaVersion": 1,
     "date": "2026-12-06",
@@ -803,5 +811,90 @@
     },
     "formalDeliveryMustDisableInternalViewportQA": true,
     "macInstallGatesPassedWithoutDeviceAccess": true
+  },
+  "c121HealthSync": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "installedCandidate": "C119r2",
+    "preparedCandidate": "C121r2",
+    "newCandidateInstalled": false,
+    "fullGameAccepted": false,
+    "issue": "同步提示找不到所選資料來源應用程式；使用者確認健康權限正常",
+    "sourceDiscovery": {
+      "packagedSourceAppQueriesOmitted": true,
+      "originalDeclarationsRestored": true,
+      "originalSourceSelectionUnchanged": true,
+      "installationCheckBypassed": false,
+      "healthPermissionBypassed": false,
+      "nativePhoneVerificationPending": true
+    },
+    "localHealthSync": {
+      "checkAndExcludeOperationsImplemented": true,
+      "originalRequestAndResponseConsumerExecuted": true,
+      "preLinkCutoffStillRemoved": true,
+      "originalLookbackPreserved": true,
+      "durableIdempotentLocalExclusions": true,
+      "healthKitDataWritten": false
+    },
+    "tests": {
+      "sourceBackend": 1687,
+      "sourceBackendSeconds": 183.225,
+      "ios": 288,
+      "iosSeconds": 87.523,
+      "exactSignedHealthSyncAndBedtime": 29,
+      "exactSignedSeconds": 3.679,
+      "originalHealthSourceContract": 5,
+      "originalHealthSyncContract": 4,
+      "originalHealthAndBedtimeContract": 5,
+      "originalPlusContracts": 4,
+      "originalPlusCodecs": 4,
+      "virtualPlusDeviceTransactions": 10,
+      "signedCurrentSaveCopyHttpFirstAndCold": true,
+      "signedBedtimeHttpFirstAndCold": true,
+      "syntheticHealthResearchPremiumFourPointsRecruitAndCold": true
+    },
+    "package": {
+      "candidate": "C121r2",
+      "bytes": 137412930,
+      "sha256": "7deec89e1cce7fa145373c5b8945c24cc99fc2bc3a64842de0df8fbb9f317dee",
+      "engineModules": 161,
+      "strictAuditPassed": true,
+      "installed": false,
+      "virtualPlusIncluded": false,
+      "originalSaveImportIncluded": false
+    },
+    "actualHealthSleepSettlementVerified": false,
+    "premiumActualNewResearchUiPending": true,
+    "virtualPlus": {
+      "persistentDeviceOwnerImplemented": true,
+      "nativeAdapterImplemented": false,
+      "nativeSettingsAndHelpingAccepted": false,
+      "maxLevel": 20,
+      "requiredHours": 2500,
+      "voiceSlots": 45
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "pending": 136,
+      "partial": 115
+    },
+    "privacy": {
+      "phoneAccessed": false,
+      "officialAppLaunchedOrWritten": false,
+      "healthKitRead": false,
+      "healthSamplesOrSavesPublished": false,
+      "qaRestoredToPhone": false,
+      "phoneOrMacClockChanged": false
+    },
+    "pending": [
+      "重新連接後先做新鮮完整備份，再保留存檔安裝C121r2",
+      "真實Apple健康來源辨識與週六睡眠→研究→4點月卡莎布蕾→入盒／重啟",
+      "原版多筆健康睡眠批次登錄／研究仍未完整支援",
+      "虛擬Plus原版設定UI與睡帽皮幫忙",
+      "公告活動同步與官方存檔完整唯讀複製"
+    ],
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "macInstallGatesPassedWithoutDeviceAccess": true,
+    "signedAppStillSealedAfterFinalTests": true
   }
 }
