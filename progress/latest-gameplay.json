@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C160",
+  "candidate": "C161",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -86,12 +86,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1935,
-      "seconds": 198.269
+      "passed": 1949,
+      "seconds": 198.15
     },
     "fullIosMac": {
-      "passed": 433,
-      "seconds": 135.279
+      "passed": 434,
+      "seconds": 137.047
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -103,7 +103,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1138,
+    "sourcePins": 1141,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -155,12 +155,29 @@
       "seconds": 4.982
     },
     "exWeeklyNewBackendCases": 9,
-    "exAssignedMissionRewardNewBackendCases": 10
+    "exAssignedMissionRewardNewBackendCases": 10,
+    "expertExitFocused": {
+      "passed": 44,
+      "seconds": 4.482
+    },
+    "shinyAndExitFocused": {
+      "passed": 34,
+      "seconds": 6.577
+    },
+    "originalTicketSelectionContract": {
+      "passed": 1,
+      "seconds": 1.42
+    },
+    "originalTicketSelectionModeInventoryCases": 16,
+    "actualRegisteredHttpExExitWorlds": 4,
+    "independentHttpWorldProcesses": 2,
+    "sourceExExitNewBackendCases": 7,
+    "newExpertShinyBackendCases": 7
   },
   "acceptance": {
     "cases": 273,
-    "partial": 125,
-    "pending": 148,
+    "partial": 126,
+    "pending": 147,
     "fullGameAccepted": false
   },
   "release": {
@@ -208,7 +225,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C160",
+    "latestMacCandidate": "C161",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -242,7 +259,11 @@
     "expertMissionPersistenceMacVerified": true,
     "expertAssignedMissionRewardsMacVerified": true,
     "expertWeeklyAreaPreviewOptInMacVerified": true,
-    "expertExArchiveThreeProcessesMacVerified": true
+    "expertExArchiveThreeProcessesMacVerified": true,
+    "expertExitToOrdinaryMacVerified": true,
+    "expertNewShinyPolicyMacVerified": true,
+    "lunarAndActivityOriginalMechanicsRequired": true,
+    "lunarGameplayQualified": false
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -308,7 +329,7 @@
       {
         "id": "local-shiny-rates",
         "name": "本地異色率",
-        "rule": "單隻訪客基礎1%、銅1.5%、銀2%、金3%，均為最終率；無原版異色素材者普通色。"
+        "rule": "普通島單隻訪客無／銅／銀／金徽章1%／1.5%／2%／3%；EX提高一檔為1.5%／2%／3%／4%，均為最終率。無原版異色素材者普通色；新規則只套用新研究，既有色別與面板不重抽。"
       },
       {
         "id": "manual-research",
@@ -348,7 +369,9 @@
       "precise-original-capture-level-distribution",
       "event-shiny-rate-adapter",
       "complete-original-skill-trigger-distribution-including-310-daily-count-adjustment"
-    ]
+    ],
+    "ruleSourcePreference": "native-verified-then-public-RaenonX-versioned-observations",
+    "lunarAndEventOriginalMechanicsRequired": true
   },
   "captureLevels": {
     "model": "community-observed-capture-level-ranges-310-v1",
@@ -370,7 +393,24 @@
     "allFourDrawBoundariesVerified": true,
     "noShinyWithoutAssets": true,
     "legacySessionsRetained": true,
-    "eventBonusesQualified": false
+    "eventBonusesQualified": false,
+    "ordinaryFinalPercent": [
+      1,
+      1.5,
+      2,
+      3
+    ],
+    "expertFinalPercent": [
+      1.5,
+      2,
+      3,
+      4
+    ],
+    "newPolicySchema": 2,
+    "newFrameBoundToStartField": true,
+    "legacyFramesAndPanelsPreserved": true,
+    "expertProductionResearchEnabled": false,
+    "eventShinyModifierQualified": false
   },
   "nativeCache": {
     "pinnedNative310Schemas": 4,
@@ -487,7 +527,11 @@
       "localExArchiveAndBackupColdOwnersVerified": true,
       "exMissionRewardsRegisteredAndAtomicMacVerified": true,
       "exWeeklyAreaPreviewOptInMacVerified": true,
-      "exArchiveThreeIndependentProcessesVerified": true
+      "exArchiveThreeIndependentProcessesVerified": true,
+      "exExitToOrdinaryRegisteredMacVerified": true,
+      "exExitWeeklySettlementMacVerified": true,
+      "exExitHelpingEffectsRebasedAndRecovered": true,
+      "expertShinyTierPolicyMacVerified": true
     },
     "currentMissingProductionPaths": {
       "researchStart": {
@@ -500,11 +544,11 @@
       },
       "travel": {
         "source": "local-service/field_change_protocol.py",
-        "reason": "ordinary-field-only-owner"
+        "reason": "ordinary-destinations-enabled-for-ex-source-ex-entry-mission-transition-still-required"
       },
       "weeklySettlement": {
         "source": "local-service/weekly_field_settlement.py",
-        "reason": "expert-area-policy-prepared-but-bootstrap-unconfigured-and-mission-reset-unqualified"
+        "reason": "ex-to-ordinary-weekly-enabled-ex-destination-and-new-assignments-still-gated"
       }
     },
     "sourceEvidence": [
@@ -530,6 +574,17 @@
         "registeredWithOriginalMaster": true,
         "normalAndExpertAtomic": true,
         "savedRewardIndexRespected": true,
+        "nativeUiQualified": false
+      },
+      "exitToOrdinary": {
+        "source": "local-service/field_change_protocol.py",
+        "path": "/api/weekly/change-field",
+        "ticketMoveConsumesOnlyNormalTicket": true,
+        "weeklyMoveIsFree": true,
+        "sourceRankRewardsUseExpertTable": true,
+        "midweekExpertAssignmentsPreserved": true,
+        "weeklyExpertAssignmentsArchivedBeforeExpiry": true,
+        "clockOutboxAtomic": true,
         "nativeUiQualified": false
       }
     },
@@ -565,7 +620,29 @@
       "nativeContract": "reference/ex-weekly-mission-native-contract310.json",
       "productionWeeklySettlementEnabled": false,
       "fullMissionResetQualified": false,
-      "nativeUiQualified": false
+      "nativeUiQualified": false,
+      "productionWeeklyExitToOrdinaryEnabled": true,
+      "weeklyOldAssignmentsArchivedAndExpired": true,
+      "completeExpertWeekQualified": false
+    },
+    "shinyPolicy": {
+      "source": "local-service/research_shiny_rates.py",
+      "schema": 2,
+      "ordinaryFinalPercent": [
+        1,
+        1.5,
+        2,
+        3
+      ],
+      "expertFinalPercent": [
+        1.5,
+        2,
+        3,
+        4
+      ],
+      "legacyFramesPreserved": true,
+      "existingPartnersOrVisitorsRewritten": false,
+      "productionExpertResearchEnabled": false
     }
   },
   "exBerrySettlement": {
@@ -666,5 +743,94 @@
     "productionWeeklySettlementEnabled": false,
     "fullMissionResetQualified": false,
     "nativeUiQualified": false
+  },
+  "exFieldExit": {
+    "productionRegistered": true,
+    "ordinaryDestinationsOnly": true,
+    "verifiedTicketTypes": {
+      "expertDestination": 36,
+      "midweekTravel": 20
+    },
+    "oldExpertRewardsUseOriginalRankTable": true,
+    "oldExpertHelpingSettledBeforeReset": true,
+    "normalFutureModelsRebasedWithDurableClock": true,
+    "transactionFailureRollsBack": true,
+    "concurrentRetryAndPostCommitRecoveryQualified": true,
+    "sourcePairsUnchanged": true,
+    "midweekMissionsPreserved": true,
+    "weeklyMissionsArchivedBeforeExpiry": true,
+    "expertEntryAndMissionAssignmentQualified": false,
+    "nativeUiQualified": false
+  },
+  "ruleSourcePolicy": {
+    "schemaVersion": 1,
+    "client": "3.10.0-1614",
+    "userDirectedFallback": "RaenonX-public-data",
+    "preserveVerifiedNativeRules": true,
+    "sourceVersionsAndUncertaintyRequired": true,
+    "playerSaveOrHealthUploadRequired": false,
+    "gameplayNetworkDependency": false,
+    "userCustomRulesRemainAuthoritative": true,
+    "ordinaryShinyFinalPercent": [
+      1,
+      1.5,
+      2,
+      3
+    ],
+    "expertShinyFinalPercent": [
+      1.5,
+      2,
+      3,
+      4
+    ],
+    "reviewedSources": [
+      {
+        "url": "https://pks.raenonx.cc/en/info/regular-weekly-mission",
+        "sha256": "37f7fb0c88760218bfb53ae38c22aa924a274ef5b247becb5a37dd38e58d8186",
+        "siteDataVersion": "760d2934-2026-12-06T15-00-33+00-00",
+        "acquiredAtUtc": "2026-12-06T15:09:47.394399+00:00",
+        "anonymousPublicPage": true,
+        "playerDataSent": false
+      }
+    ],
+    "regularWeeklyMissionRowsCompared": 700,
+    "comparedFields": [
+      "internal-mission-id",
+      "research-rank",
+      "mission-type",
+      "required-count-or-rank",
+      "reward-count"
+    ],
+    "mismatches": 0,
+    "incenseSpeciesOnPublicPageIsNotSavedAssignment": true,
+    "serverSelectionWeightsOrMissionTravelResetVerified": false,
+    "sourceUseDoesNotCompleteUnimplementedMechanisms": true
+  },
+  "lunarEvents": {
+    "required": true,
+    "source": "reference/events-good-sleep-new-moon-acceptance310.json",
+    "nativeDefinitionRows": 213,
+    "timezoneBoundaryCases": 2556,
+    "numericResearchFamilies": [
+      "sleep_power",
+      "pokemon_exp",
+      "sleep_points",
+      "candy",
+      "coin",
+      "research_exp"
+    ],
+    "fullGoodSleepDayGameplayQualified": false,
+    "fullNewMoonDayGameplayQualified": false,
+    "missingOrUnqualified": [
+      "mythical-schedule-extra-visitor-first-research-only-and-pity",
+      "special-encounter-three-friendship-points-and-mileage",
+      "first-snack-fullness-reduction-and-special-pokemon-conditions",
+      "shiny-event-modifier-and-largest-overlapping-shiny-bonus",
+      "undiscovered-style-and-species-up-weights",
+      "eleventh-vs-twelfth-visitor-reward-reduction",
+      "all-sleep-types-and-event-specific-species-availability",
+      "team-composition-and-conditional-research-event-families",
+      "complete-original-native-lunar-ui-and-cold-research-cycle"
+    ]
   }
 }
