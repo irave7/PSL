@@ -57,11 +57,11 @@
     "partial": 115
   },
   "remaining": [
-    "睡帽皮幫忙帳本／收取與虛擬電量已在 Mac 實作；正式抽選權重仍須核實，未以合成機率啟用手機。",
-    "其他 Plus 指令、提示音／語音、原版 GPP 遊戲 API 與完整原生 UI 仍待接齊及實測。",
-    "原版帳號 DB 仍缺匹配解密材料；完整存檔匯入未完成。",
+    "Plus 配對、設定回報及 GO 獎勵 API 已在 Mac 接入；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
+    "睡帽皮幫忙帳本已通過 Mac 測試；正式抽選權重尚待核實，未以合成權重啟用手機。",
+    "原版帳號 DB 仍缺匹配解密材料；完整存檔轉換未完成。",
     "新捕獲初始等級仍固定 1，當前原版完整抽選規則尚待核實。",
-    "公告活動及完整遊玩驗收仍未完成，真人社群暫緩。"
+    "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -76,19 +76,19 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C135 nightcap production/collection ledger and virtual battery qualified on Mac; explicit lottery required, runtime not enabled or installed",
+  "sourceWorkStage": "C136 original GPP game API and atomic GO bonus qualified on Mac; runtime feature remains disabled and phone stays C130r2",
   "latestMacRegression": {
     "backend": {
-      "passed": 1734,
-      "seconds": 187.899
+      "passed": 1752,
+      "seconds": 187.346
     },
     "iosFull": {
-      "passed": 353,
-      "seconds": 107.079
+      "passed": 355,
+      "seconds": 108.877
     },
     "additionalPlusNativeContracts": 2,
     "plusContractFile": {
-      "passed": 8,
+      "passed": 10,
       "includedInIosFull": true
     },
     "copyReaderExportAndWholeSnapshot": {
@@ -99,7 +99,7 @@
       "passed": 18,
       "seconds": 2.294
     },
-    "candidate": "source-C135-not-installed",
+    "candidate": "source-C136-not-installed",
     "plusConnection": {
       "passed": 9,
       "seconds": 2.318
@@ -117,6 +117,10 @@
     "plusConnectionAndBattery": {
       "passed": 11,
       "includedInIosFull": true
+    },
+    "gppGame": {
+      "passed": 18,
+      "includesRealHttp": 2
     }
   },
   "exRulePreparation": {
@@ -1607,6 +1611,90 @@
     "privacy": {
       "officialAppLaunchedOrWritten": false,
       "phoneSaveSwitched": false,
+      "healthSamplesRead": false,
+      "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
+    }
+  },
+  "c136GppGameApi": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "stage": "C136-original-gpp-game-api-mac",
+    "installedCandidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "phoneAccessed": false,
+    "newIpaBuilt": false,
+    "fullGameAccepted": false,
+    "gameApi": {
+      "originalRoutes": 3,
+      "originalEnumsAndFormatterAliasesVerified": true,
+      "privateVirtualIdentityOnly": true,
+      "realPeripheralCredentialsRejected": true,
+      "linkRemoveAndReportPreserveWorldAndSettings": true,
+      "opaqueReportColdAndIdempotent": true,
+      "originalNativeCumulativeCounterConsumersExecuted": true
+    },
+    "goBonus": {
+      "explicitTrustedLocalOfferRequired": true,
+      "noFabricatedGoActivity": true,
+      "originalMasterTiers": true,
+      "directSnorlaxStrengthNotFieldStock": true,
+      "cumulativeCounterNotResetOnClaim": true,
+      "singleTransactionWorldJournalAndReceipt": true,
+      "concurrentAndColdRetryAwardOnce": true,
+      "lateRetryCannotConsumeNextOffer": true,
+      "originalCommittedReceiptVerified": true,
+      "failedCommitLeavesRewardClaimable": true,
+      "realHttpColdAndErrorRecoveryPassed": true,
+      "automaticGoSourceEnabled": false,
+      "nativeUiAccepted": false
+    },
+    "tests": {
+      "backendFull": 1752,
+      "backendFullSeconds": 187.346,
+      "iosFull": 355,
+      "iosFullSeconds": 108.877,
+      "gppGameFile": 18,
+      "gppGameFileSeconds": 2.783,
+      "realGppHttp": 2,
+      "plusNativeContractFile": 10,
+      "plusNativeContractSeconds": 1.576,
+      "originalArm64GoConsumerTests": 2,
+      "unityUiAccepted": false
+    },
+    "source": {
+      "projectSourceHashesRechecked": true,
+      "projectSourceManifestFiles": 1079,
+      "priorSixNativeCompiledSourcesStillCurrent": true,
+      "newNativeBuildNeeded": false,
+      "runtimeFeatureEnabled": false,
+      "gameBootstrapChanged": false
+    },
+    "originalCopy": {
+      "accountKeySourceTracedToOriginalLogin": true,
+      "matchingAccountKeyObtained": false,
+      "originalAccountExported": false,
+      "gameWorldConverted": false,
+      "phoneSaveSwitched": false
+    },
+    "captureLevels": {
+      "originalCurrentCompleteMappingVerified": false,
+      "repairEnabled": false,
+      "existingVisitorsAndPartnersUnchanged": true
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "partial": 115,
+      "pending": 136
+    },
+    "remaining": [
+      "Plus 配對、設定回報及 GO 獎勵 API 已在 Mac 接入；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
+      "睡帽皮幫忙帳本已通過 Mac 測試；正式抽選權重尚待核實，未以合成權重啟用手機。",
+      "原版帳號 DB 仍缺匹配解密材料；完整存檔轉換未完成。",
+      "新捕獲初始等級仍固定 1，當前原版完整抽選規則尚待核實。",
+      "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
+    ],
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
       "healthSamplesRead": false,
       "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
     }
