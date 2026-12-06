@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C113r1",
+  "candidate": "C115r1",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
     "qualifiedPackagedBackend": 1619,
     "qualifiedPackagedBackendCandidate": "C109r1",
-    "ios": 260,
-    "iosSeconds": 78.239
+    "ios": 262,
+    "iosSeconds": 80.758
   },
   "nativeEvidence": {
     "twoManualResearchLoopsCompleted": true,
@@ -27,7 +27,10 @@
     "mewSpecificNativeUiStillPending": true,
     "nativeIncenseEquipmentColdAndUnsetPassed": true,
     "nativeHarvestAndFinalFullColdPassed": true,
-    "nativeSkillActivationStillPending": true
+    "nativeSkillActivationStillPending": true,
+    "c115MintSeedSelectionGreenOk": true,
+    "c115ActualColdSave": true,
+    "c115DescriptionStableBagSorting": true
   },
   "fixes": [
     "Original ReportLater mode 2 and camp Report mode 3 now preserve and resume the same research.",
@@ -51,7 +54,7 @@
     "partial": 113
   },
   "remaining": [
-    "C113 已更新；種子頭像、原生勾選／OK、返回重選與商店＋10仍待真機畫面。重連及重新啟動鏡像均逾時。",
+    "C115 已更新，修正原版開窗動畫完成被誤判關閉，並固定兩種道具短描述；新版選取、綠色OK、動效與文字穩定仍待實機，鏡像能顯示但自動點按回報 noWindowsAvailable。",
     "薰香實際研究消耗需下一個自然可研究日補真機；今天兩次已用完。",
     "兩位既有隊員58樹果、13食材、進食提交與最終冷啟動已逐筆通過；實際技能發動仍待。",
     "EX完整入場、旅行、料理、研究、任務及週結算尚未完成；C107尚未安裝。",
@@ -71,17 +74,15 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C113r1-installed-native-selection-and-shop-check-pending",
+  "sourceWorkStage": "C115r1-native-selections-green-ok-committed-and-cold-save-verified",
   "latestMacRegression": {
-    "ios": 260,
-    "iosSeconds": 78.239,
-    "exactSignedEditorBackend": 82,
-    "exactSignedEditorBackendSeconds": 18.954,
-    "nativeSelectionState": 44,
-    "decisionAdapters": 5,
-    "decisionArgumentCombinations": 228,
-    "lockedLevelOneFoodAndSubskillColdPassed": true,
-    "tenItemPurchaseReplayAndColdPassed": true
+    "ios": 262,
+    "iosSeconds": 80.758,
+    "nativeEditorState": 45,
+    "nativeEditorStateSeconds": 2.901,
+    "originalOpeningCompletion": 1,
+    "qualifiedUnchangedBackendEditorTests": 82,
+    "backendExactlyRetainedFrom": "C109r1"
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -104,13 +105,12 @@
   "newCandidateInstalled": true,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C113r1",
-    "bytes": 137403719,
-    "sha256": "aad533240a0a64c3df1d3cb0169d811bf9d3b873da06e7805ec2e467bf08b174",
+    "candidate": "C115r1",
+    "bytes": 137403461,
+    "sha256": "2a1bc11d10180443caed74ef307d8395a3c5e4bb8e11c8a7331a1688dbc47231",
     "strictAuditPassed": true,
     "engineModules": 157,
-    "backendExactlyRetainedFrom": "C109r1",
-    "unqualifiedSourceWorkExcluded": true,
+    "unqualifiedExWorkExcluded": true,
     "installed": true
   },
   "fix": {
@@ -136,7 +136,7 @@
     "qaRestoredToPhone": false
   },
   "revision": 1,
-  "installedCandidate": "C113r1",
+  "installedCandidate": "C115r1",
   "preparedCandidate": "C107r1",
   "c107ExHelping": {
     "schemaVersion": 1,
@@ -471,6 +471,175 @@
     "formalDeliveryMustDisableInternalViewportQA": true,
     "officialAppTouched": false,
     "phoneOrMacClockChanged": false,
-    "qaSaveRestoredToPhone": false
+    "qaSaveRestoredToPhone": false,
+    "userVerification": {
+      "shopPlusTenPurchasePassed": true,
+      "seedPortraitAbsentInBagScreenshots": true,
+      "editorSelectionStillFailed": true
+    }
+  },
+  "c115EditorRepair": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "candidate": "C115r1",
+    "installed": true,
+    "fullGameAccepted": false,
+    "nativeUiAccepted": false,
+    "changes": [
+      "全部文字刷新來源共用一份短描述，取消長短描述交替",
+      "更正原版IsShowing的語意：開窗動畫完成不是視窗已關閉",
+      "以原版PopupAnimation.Popup的真實可見狀態回收子視窗與選取監聽"
+    ],
+    "descriptions": {
+      "seed": "自選副技能與原有食材配置。",
+      "mint": "自選性格並套用能力變化。"
+    },
+    "rootCause": {
+      "originalSuccessfulShowCompletionClearsIsShowing": true,
+      "previousReconcilerRemovedVisiblePopupListeners": true,
+      "mintWindowDismissalNotAppCrash": true,
+      "unchangedOriginalArm64CompletionExecuted": true
+    },
+    "tests": {
+      "ios": 262,
+      "iosSeconds": 80.758,
+      "nativeEditorState": 45,
+      "nativeEditorStateSeconds": 2.901,
+      "originalOpeningCompletion": 1,
+      "qualifiedUnchangedBackendEditorTests": 82,
+      "backendExactlyRetainedFrom": "C109r1"
+    },
+    "package": {
+      "bytes": 137403461,
+      "sha256": "2a1bc11d10180443caed74ef307d8395a3c5e4bb8e11c8a7331a1688dbc47231",
+      "strictAuditPassed": true,
+      "engineModules": 157,
+      "unqualifiedExWorkExcluded": true
+    },
+    "preservedUpdate": {
+      "freshStoppedFullBackup": true,
+      "worldHelpingNativeSystemLocalPreferencesMasterPreserved": true
+    },
+    "exactSignedSaveCopy": {
+      "firstAndIndependentColdPassed": true,
+      "sourceUnchanged": true,
+      "remoteResourcesDenied": true,
+      "qaRestoredToPhone": false
+    },
+    "userVerifiedPredecessor": {
+      "candidate": "C113r1",
+      "originalShopPlusTenPurchasePassed": true,
+      "bagSeedPortraitAbsentInSuppliedScreenshots": true
+    },
+    "nativeRepro": {
+      "candidate": "C113r1",
+      "mintSelectionReturnedToList": true,
+      "phaseClosedWithNoCommitOrFailure": true
+    },
+    "remainingNative": [
+      "性格修改前到修改後的完整原版動效逐段確認",
+      "寶可夢個體入口下方道具條目及由該入口重複修改的本版目視驗證",
+      "詳情下方薄荷圖示及性格／副技能即時顯示的本版目視驗證",
+      "首幀無閃現需畫面序列核對，不能只憑靜態截圖驗收"
+    ],
+    "mirrorState": "coordinate-clicks-recovered-via-window-arrange-in-front; scrolling-no-effect",
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "officialAppTouched": false,
+    "phoneOrMacClockChanged": false,
+    "qaSaveRestoredToPhone": false,
+    "nativeSelectionAccepted": true,
+    "nativeEvidence": {
+      "mintPopupRemainsOpen": true,
+      "mintSelectionGreenOkAndCommit": true,
+      "seedUnlockedFoodGreenOk": true,
+      "seedUnlockedSubskillGreenOk": true,
+      "seedLockedFoodGreenOkAndCommit": true,
+      "seedLockedSubskillGreenOkAndCommit": true,
+      "cancelThenReopenAcrossFoodAndSubskill": true,
+      "reuseAfterSuccessfulCommit": true,
+      "seedOriginalEffectsAndResult": true,
+      "noExtraLotteryConfirmation": true,
+      "existingSubskillsExcluded": true,
+      "currentFoodLeavesOkDisabled": true,
+      "bagDescriptionsStableOnReturnAndSortRebuild": true,
+      "bagSeedPortraitAbsent": true,
+      "modifiedFoodVisibleInDetail": true,
+      "runtimeApplied": 3,
+      "runtimeFailures": 0
+    },
+    "actualPhoneAudit": {
+      "candidate": "C115r1",
+      "actualPhoneStoppedAudit": true,
+      "allPairedDatabasesIntegrity": true,
+      "partnersBefore": 515,
+      "partnersAfter": 515,
+      "editedIndividuals": 1,
+      "commits": 3,
+      "failures": 0,
+      "mintDebit": 1,
+      "seedDebit": 2,
+      "cancelNoDebit": true,
+      "eachCommitExactlyOnce": true,
+      "pendingEditorChoices": 0,
+      "pendingNativeLottery": 0,
+      "mainSkillPreserved": true,
+      "decorativeMintMarkSeparatedFromEffects": true,
+      "otherIndividualsTeamsWalletHistoryPreserved": true,
+      "helpingHistoryAndModelsPreserved": true,
+      "elapsedHelpChanges": {
+        "help_meta": {
+          "added": 0,
+          "changed": 1,
+          "fields": [
+            "value"
+          ]
+        },
+        "help_helpers": {
+          "added": 0,
+          "changed": 5,
+          "fields": [
+            "last_matured_at",
+            "next_sequence",
+            "next_time"
+          ]
+        },
+        "help_events": {
+          "added": 6,
+          "changed": 6,
+          "fields": [
+            "status"
+          ]
+        },
+        "help_world_checkpoints": {
+          "added": 3,
+          "changed": 0,
+          "fields": []
+        },
+        "help_skill_pity": {
+          "added": 0,
+          "changed": 5,
+          "fields": [
+            "failures",
+            "last_sequence"
+          ]
+        },
+        "help_skill_pity_events": {
+          "added": 6,
+          "changed": 0,
+          "fields": []
+        }
+      },
+      "sourceCopiesReadOnly": true,
+      "restoredToPhone": false
+    },
+    "actualPhoneCold": {
+      "candidate": "C115r1",
+      "actualPhoneColdLaunchReachedCamp": true,
+      "allPartnerPanelsAndItemsPreserved": true,
+      "noColdRefill": true,
+      "noRepeatedEditorCommit": true,
+      "pairedIntegrity": true,
+      "restoredToPhone": false
+    }
   }
 }
