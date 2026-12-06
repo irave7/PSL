@@ -57,7 +57,7 @@
     "partial": 115
   },
   "remaining": [
-    "C119r3就寢時間修復尚未安裝真機；實際健康睡眠結算、研究、月卡莎布蕾4點與重啟仍待。",
+    "C119r4就寢時間修復尚未安裝真機；實際健康睡眠結算、研究、月卡莎布蕾4點與重啟仍待。",
     "虛擬Plus連接、原版設定、滿級睡帽皮幫忙仍待實作。",
     "公告與活動完整同步、官方存檔唯讀複製仍待。",
     "EX完整玩法、其他未驗情境及正式統一回歸仍待；內部畫面旗標交付前須關閉。"
@@ -75,13 +75,13 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C119r3-Mac-qualified-bedtime-fix-not-installed",
+  "sourceWorkStage": "C119r4-Mac-qualified-bedtime-fix-not-installed",
   "latestMacRegression": {
-    "sourceBackend": 1664,
-    "sourceBackendSeconds": 181.436,
+    "sourceBackend": 1665,
+    "sourceBackendSeconds": 180.073,
     "ios": 271,
     "iosSeconds": 82.774,
-    "exactSignedHealthAndBedtime": 16,
+    "exactSignedHealthAndBedtime": 17,
     "originalNativeHealthAndBedtime": 5,
     "originalPlusContracts": 4,
     "exactSignedCurrentSaveFirstAndCold": true,
@@ -108,9 +108,9 @@
   "newCandidateInstalled": false,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C119r3",
-    "bytes": 137409885,
-    "sha256": "22e1ca12a602a1f0139b9d63abe3ee514e254fedcab30d7bd97f88f0e416b3d0",
+    "candidate": "C119r4",
+    "bytes": 137409995,
+    "sha256": "b05dc74a7b05d42df887f97ca25d4c7bb5b15e776b81a01ba56bc5744b99b2fa",
     "engineModules": 160,
     "strictAuditPassed": true,
     "installed": false
@@ -139,7 +139,7 @@
   },
   "revision": 1,
   "installedCandidate": "C119r2",
-  "preparedCandidate": "C119r3",
+  "preparedCandidate": "C119r4",
   "c107ExHelping": {
     "schemaVersion": 1,
     "date": "2026-12-06",
@@ -740,7 +740,7 @@
     "schemaVersion": 1,
     "date": "2026-12-06",
     "installedCandidate": "C119r2",
-    "preparedCandidate": "C119r3",
+    "preparedCandidate": "C119r4",
     "newCandidateInstalled": false,
     "fullGameAccepted": false,
     "originalMintMarkUserAccepted": true,
@@ -755,23 +755,24 @@
       "localOperationImplemented": true,
       "atomicSave": true,
       "retryAndColdVerified": true,
-      "nativePhoneVerificationPending": true
+      "nativePhoneVerificationPending": true,
+      "noOpThenChangeAtSameCheckpointVerified": true
     },
     "tests": {
-      "sourceBackend": 1664,
-      "sourceBackendSeconds": 181.436,
+      "sourceBackend": 1665,
+      "sourceBackendSeconds": 180.073,
       "ios": 271,
       "iosSeconds": 82.774,
-      "exactSignedHealthAndBedtime": 16,
+      "exactSignedHealthAndBedtime": 17,
       "originalNativeHealthAndBedtime": 5,
       "originalPlusContracts": 4,
       "exactSignedCurrentSaveFirstAndCold": true,
       "bedtimeOriginalHttpFirstAndCold": true
     },
     "package": {
-      "candidate": "C119r3",
-      "bytes": 137409885,
-      "sha256": "22e1ca12a602a1f0139b9d63abe3ee514e254fedcab30d7bd97f88f0e416b3d0",
+      "candidate": "C119r4",
+      "bytes": 137409995,
+      "sha256": "b05dc74a7b05d42df887f97ca25d4c7bb5b15e776b81a01ba56bc5744b99b2fa",
       "engineModules": 160,
       "strictAuditPassed": true,
       "installed": false
@@ -800,6 +801,7 @@
       "qaRestoredToPhone": false,
       "deviceClockChanged": false
     },
-    "formalDeliveryMustDisableInternalViewportQA": true
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "macInstallGatesPassedWithoutDeviceAccess": true
   }
 }
