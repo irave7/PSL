@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C173",
+  "candidate": "C174",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -90,12 +90,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1977,
-      "seconds": 200.875
+      "passed": 1978,
+      "seconds": 200.773
     },
     "fullIosMac": {
       "passed": 456,
-      "seconds": 142.317
+      "seconds": 142.3
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -225,7 +225,7 @@
     "unchangedHostSourceAndHeaderPins": 41,
     "dynamicPreferenceIndependentProcesses": 3,
     "originalDynamicKeyBoundaryCases": 28,
-    "fullSuitesReusedFromC165With1150UnchangedProjectPins": true,
+    "fullSuitesReusedFromC165With1150UnchangedProjectPins": false,
     "nativeConversionFocused": {
       "passed": 26,
       "seconds": 12.599
@@ -289,7 +289,26 @@
       "passed": 9,
       "seconds": 42.917
     },
-    "currentAggregateWorkSourcePins": 2
+    "currentAggregateWorkSourcePins": 2,
+    "nativeSleepPhotoFocused": {
+      "passed": 12,
+      "seconds": 62.592
+    },
+    "nativeSleepMediaFocused": {
+      "passed": 6,
+      "seconds": 0.525
+    },
+    "atomicPhotoWriterFocused": {
+      "passed": 14,
+      "seconds": 1.239
+    },
+    "currentPhotoMediaWorkSourcePins": 5,
+    "currentSourcePins": 1150,
+    "changedProjectSourceFiles": [
+      "local-service/research_protocol.py",
+      "local-service/sleep_photo_store.py",
+      "local-service/test_sleep_photo_store.py"
+    ]
   },
   "acceptance": {
     "cases": 273,
@@ -342,7 +361,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C173",
+    "latestMacCandidate": "C174",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -396,7 +415,10 @@
     "nativePartialSnapshotMacPrepared": true,
     "nativeHistoryCatalogueMacPrepared": true,
     "nativeSleepMedalRawRelationsMacPrepared": true,
-    "nativeSleepAggregateNoMasterMacPrepared": true
+    "nativeSleepAggregateNoMasterMacPrepared": true,
+    "nativeSleepPhotoPolicyMacPrepared": true,
+    "referencedSleepMediaMacPrepared": true,
+    "atomicPhotoSelectionWriterMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1713,6 +1735,71 @@
       "generic-collection-count-copy-select",
       "original-select-callbacks-executed-in-isolated-cpu",
       "master-file-existence-false-environment"
+    ]
+  },
+  "nativeSleepPhotoMedia": {
+    "candidate": "C174",
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-and-world-copies",
+    "sourceSleeps": 24,
+    "sourceVisitors": 84,
+    "sourceBiscuitRows": 26,
+    "sourceTimelineRows": 177,
+    "masterReadyOriginalPhotoPolicyExecuted": true,
+    "allSourceNativeFieldsExceptPhotoComparedWithC173": true,
+    "all24StoredDefaultsMatchRecalculation": true,
+    "originalSelectedAndDefaultPhotoGettersExecuted": true,
+    "userSelectedPhotoFlagsPreserved": true,
+    "missingDefaultFallsBackToFirstVisitor": true,
+    "normalPriority": [
+      "forced-join-1-or-3",
+      "eligible-five-star-owner-lowest-identifier",
+      "positive-special-frame-subset",
+      "new-desc-color-desc-sleep-power-order-desc-stable"
+    ],
+    "tutorialFlagAndSelectedPhotoFlagAreDifferent": true,
+    "selectedPhotoFlagMustEqualOne": true,
+    "genericMethodsCheckedAgainstOriginalMethodSpecMetadata": true,
+    "originalFaceConstructor17ArgumentsExecuted": true,
+    "originalObfuscatedFieldConstructorAndGetterExecuted": true,
+    "darwinArm64PackedScalarStackArguments": true,
+    "photoChoiceDoesNotAddRandomDraw": true,
+    "masterGetByIdIsTypedReadOnlyLeaf": true,
+    "groupMasterExposesOnlyIdAndOwnerFieldsNeededByPhotoPredicate": true,
+    "referencedPhotosPreserved": 17,
+    "staticPhotos": 14,
+    "worldBlobPhotos": 3,
+    "referencedVolumeGraphs": 0,
+    "preservedMediaBytes": 567104,
+    "allReferencedBytesExactAndRoutesReread": true,
+    "nonemptyVolumeGraphFixtureQualified": true,
+    "rawMicrophoneClipsInventoried": false,
+    "sourcePinsAndBlobChecksAndParentOwnershipGuarded": true,
+    "generatedPictures": 0,
+    "sourceLegacyEffectivePhotoMismatchCount": 1,
+    "legacySourceNotRewritten": true,
+    "futurePhotoWriterUpdatesSfiAtomically": true,
+    "researchReportKeepsFinalizedVisitorRewards": true,
+    "oldRetryCannotRevertSelection": true,
+    "restartSelectionVerified": true,
+    "writerRegressionFailedBeforeFix": true,
+    "fullOriginalSleepConvertQualified": false,
+    "allHistoricalMediaQualified": false,
+    "completeGameWorldConverted": false,
+    "originalAccountDbDecrypted": false,
+    "partialUdIsImportable": false,
+    "newIpaBuilt": false,
+    "phoneAccessed": false,
+    "worldCreated": false,
+    "executionLeaves": [
+      "metadata",
+      "allocation",
+      "GC",
+      "typed-object-materialization",
+      "typed-master-getbyid",
+      "data-source-readiness-and-tutorial-environment",
+      "obfuscation-key-source",
+      "reviewed-pure-linq-and-list-primitives-with-original-delegates-in-isolated-cpu"
     ]
   }
 }
