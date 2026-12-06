@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C175",
+  "candidate": "C176",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -319,7 +319,12 @@
       "seconds": 7.548
     },
     "currentPickupWorkSourcePins": 4,
-    "changedProjectSourceFilesThisRound": []
+    "changedProjectSourceFilesThisRound": [],
+    "nativeRootsFocused": {
+      "passed": 16,
+      "seconds": 16.907
+    },
+    "currentRootWorkSourcePins": 5
   },
   "acceptance": {
     "cases": 273,
@@ -372,7 +377,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C175",
+    "latestMacCandidate": "C176",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -430,7 +435,8 @@
     "nativeSleepPhotoPolicyMacPrepared": true,
     "referencedSleepMediaMacPrepared": true,
     "atomicPhotoSelectionWriterMacVerified": true,
-    "nativePickupCacheMacPrepared": true
+    "nativePickupCacheMacPrepared": true,
+    "nativeMainAndRemainingRootsMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -2001,17 +2007,19 @@
     "worldCreated": false
   },
   "latestSnapshotCoverage": {
-    "candidate": "C175",
-    "accountedTables": 79,
-    "accountedRows": 6276,
-    "remainingTables": 4,
-    "remainingRows": 100,
+    "candidate": "C176",
+    "accountedTables": 81,
+    "accountedRows": 6286,
+    "remainingTables": 2,
+    "remainingRows": 90,
     "remainingTableRows": {
       "schema_migrations": 90,
-      "user_field_mission_reward_pokemon": 0,
-      "user_present": 0,
-      "user_social_research": 10
+      "user_field_mission_reward_pokemon": 0
     },
+    "missingRootFields": [
+      "udDif",
+      "udVer"
+    ],
     "partialUdIsImportable": false,
     "wholeRootMainAndHelpingLedgerComplete": false
   },
@@ -2176,6 +2184,74 @@
       "typed-CLR-boxing-and-casts",
       "reviewed-positional-String.Format",
       "read-only-SQLite-terminal-query"
+    ]
+  },
+  "nativeMainRootAssembly": {
+    "candidate": "C176",
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "remainingRootWrappers": 7,
+    "rootSourceRows": 163,
+    "additionalKvTables": 2,
+    "additionalKvRows": 10,
+    "appendedRootSections": [
+      "bestene",
+      "collect",
+      "spexchgs",
+      "etiexchgs",
+      "purcntlist",
+      "seennewicsp",
+      "wreport",
+      "sresearch",
+      "prt"
+    ],
+    "mainDictionaryFields": [
+      "eebinf",
+      "eccrinf",
+      "erdginf",
+      "ehfinf",
+      "msminf"
+    ],
+    "originalMainConvertExecutedForSourceCache": true,
+    "sourceMainNativeFields": 77,
+    "knownSerializedCachedMainValuesPreserved": true,
+    "fiveNonemptyMainDictionaryBranchesExecuted": true,
+    "emptyMainProgressNullBranchExecuted": true,
+    "originalTypeEqualityBodyExecuted": true,
+    "originalMainRecoveryCacheClearExecutedInIsolatedEnvironment": true,
+    "originalSevenRootConvertersExecuted": true,
+    "sourceNativeOnlyRootFieldsCompared": true,
+    "originalZeroPaddedCollectionKeysPreserved": true,
+    "rootDecimalLeafSupportsLeadingZerosSignsAndAsciiWhitespace": true,
+    "sourceFieldCandySingletonAttached": true,
+    "fieldCandyNullableInt64OwnerAndTimePreserved": true,
+    "fieldCandySingletonRelationUsesReviewedWireTypeAndExistingTypedCreatorContract": true,
+    "originalFieldCandySingletonGetterExecuted": false,
+    "ambiguousSingletonSourcesRejected": true,
+    "originalSocialAndPresentKvWriterPathsExecuted": true,
+    "missingKvKeysRemainAbsent": true,
+    "socialNetworkRecreated": false,
+    "serverPresentListRecreated": false,
+    "originalMissingJsonPresenceRecovered": false,
+    "originalOpaqueRootDictionaryTextKeysFullyRecovered": false,
+    "completeMainAllPossibleBranchesQualified": false,
+    "completeGameWorldConverted": false,
+    "partialUdIsImportable": false,
+    "helpingLedgerReconciled": false,
+    "originalAccountDbDecrypted": false,
+    "worldCreated": false,
+    "phoneAccessed": false,
+    "newIpaBuilt": false,
+    "executionLeaves": [
+      "metadata",
+      "allocation",
+      "GC",
+      "typed-raw-object-materialization",
+      "generic-collection-primitives",
+      "reviewed-ASCII-decimal-Int32.Parse",
+      "System.Object.GetType-and-type-handle-reflection",
+      "typed-CLR-boxing",
+      "reviewed-two-argument-String.Format"
     ]
   }
 }
