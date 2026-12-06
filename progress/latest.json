@@ -200,7 +200,11 @@
         "identity-remap-and-no-credential-copy",
         "paired-world-help-and-media-consistency",
         "cold-restart-and-isolation-proof"
-      ]
+      ],
+      "matchingAccountKeyObtained": false,
+      "originalAccountExported": false,
+      "gameWorldConverted": false,
+      "phoneSaveSwitched": false
     },
     "combinedPreflight": {
       "schemaVersion": 1,
@@ -563,72 +567,30 @@
     },
     "phoneOperationsRequireFreshCoordination": false,
     "installedOriginalUiCandidate": {
-      "candidate": 75,
-      "schemaVersion": 1,
-      "scope": "mac-static-independent-original-ui-audit",
-      "bundleIdentifier": "io.pokesleepsgp.psl",
-      "signedAndStrictlyVerified": true,
-      "machOBinaries": 73,
-      "resolvedDependencies": 228,
-      "allNativeBinariesArm64AndClear": true,
-      "zipMatchesSignedTree": true,
-      "independentKeychainEntitlements": true,
-      "sharedOfficialCapabilities": false,
-      "originalLicenseFilesIncluded": false,
-      "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137256079,
-      "ipaSha256": "a1b3b5fa69d17412118bee1939bf33ef2bb197d032b9bc974c17dc0cd1d618bb",
-      "originalUiExecutionVerified": false,
-      "playableGameVerified": false,
-      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
-      "fullWorldIntegration": true,
-      "serviceModulesVerified": 145,
-      "commonDataFilesVerified": 8,
-      "synchronousPreMainGatePrepared": true,
-      "nativeUnkeyedCachePrepared": true,
-      "approvedAppIconApplied": true,
-      "staticAssetMetadataFilesVerified": 16,
-      "originalDocumentFilesVerified": 10,
-      "privateInitialSaveMediaFilesVerified": 15,
-      "nativeResourceTransportLinked": true,
-      "downloadableResourceIndexConfigured": true
+      "candidate": "C130r2",
+      "displayName": "Parallel Sleep",
+      "bytes": 137416855,
+      "sha256": "44d44187ad98e85b60ce6b3dcc815e8411d7c54721d793d8dea5ccafad2e9269",
+      "engineModules": 162,
+      "strictAuditPassed": true,
+      "installed": true,
+      "virtualPlusIncluded": false,
+      "originalSaveImportIncluded": false
     },
     "latestSignedOriginalUiCandidate": {
-      "candidate": 79,
-      "schemaVersion": 1,
-      "scope": "mac-static-independent-original-ui-audit",
-      "bundleIdentifier": "io.pokesleepsgp.psl",
-      "signedAndStrictlyVerified": true,
-      "machOBinaries": 73,
-      "resolvedDependencies": 228,
-      "allNativeBinariesArm64AndClear": true,
-      "zipMatchesSignedTree": true,
-      "independentKeychainEntitlements": true,
-      "sharedOfficialCapabilities": false,
-      "originalLicenseFilesIncluded": false,
-      "originalFilesCheckedBeforeSigning": 904,
-      "ipaBytes": 137282465,
-      "ipaSha256": "897e97d4a9c32ae4740431b5d4ee255f9550f17da2f99d77c6aa14c5cdb309b3",
-      "originalUiExecutionVerified": false,
-      "playableGameVerified": false,
-      "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
-      "fullWorldIntegration": true,
-      "serviceModulesVerified": 149,
-      "commonDataFilesVerified": 8,
-      "synchronousPreMainGatePrepared": true,
-      "nativeUnkeyedCachePrepared": true,
-      "approvedAppIconApplied": true,
-      "staticAssetMetadataFilesVerified": 16,
-      "originalDocumentFilesVerified": 10,
-      "privateInitialSaveMediaFilesVerified": 15,
-      "nativeResourceTransportLinked": true,
-      "downloadableResourceIndexConfigured": true,
-      "revision": 2,
-      "installed": false
+      "candidate": "C130r2",
+      "displayName": "Parallel Sleep",
+      "bytes": 137416855,
+      "sha256": "44d44187ad98e85b60ce6b3dcc815e8411d7c54721d793d8dea5ccafad2e9269",
+      "engineModules": 162,
+      "strictAuditPassed": true,
+      "installed": true,
+      "virtualPlusIncluded": false,
+      "originalSaveImportIncluded": false
     },
-    "latestSignedCandidateInstalled": false,
-    "latestSignedCandidate": 79,
-    "installedCandidate": 75,
+    "latestSignedCandidateInstalled": true,
+    "latestSignedCandidate": "C130r2",
+    "installedCandidate": "C130r2",
     "packagedChain": {
       "schemaVersion": 1,
       "date": "2026-12-04",
@@ -1146,144 +1108,14 @@
       ]
     },
     "currentPhoneVerification": {
-      "candidate": 53,
-      "localServiceReady": true,
-      "errorCode": 0,
-      "localPartners": 520,
-      "sleepHistoryRows": 21,
-      "originalCampAndMenusObserved": true,
-      "originalManualTimeFormObserved": true,
-      "firstUseTypePreferenceCrashFixed": true,
-      "allThreeNativeTypeChoicesCorrectlySelected": true,
-      "selectionRememberedAcrossUpdateAndProcessRestart": true,
-      "pairedWorldAndHelpPreservedOnUpdate": true,
+      "candidate": "C130r2",
+      "scope": "partial-gameplay-acceptance",
+      "newPhoneVerificationThisStage": false,
+      "bonusBiscuitUserAccepted": true,
+      "secondDailyBonusAgentObserved": "0/1",
+      "healthResearchUserConfirmedWorking": true,
       "fullGameAccepted": false,
-      "firstNativeManualResearchEvidenceCandidate": 26,
-      "secondNativeManualResearchVerified": true,
-      "secondNativeManualResearchExecutedCandidate": 32,
-      "newResearchPhotoPersistenceVerified": true,
-      "completeRestartAfterNewResearchVerified": true,
-      "officialAppOperated": false,
-      "androidOperated": false,
-      "researchPhotoCacheRebuildVerified": true,
-      "verificationScope": "C53 independent camp202941, earlier native two weekly rewards and600-diamond pack preserved exactly, original empty social page/friend and waiting tabs/back; full-process cold re-entry confirms no repeated first-visit notice, rewards or charge. All paired updates preserve data. Full game remains incomplete.",
-      "originalFavoriteColdRestartVerified": true,
-      "normalCandyGrowthAndColdRestartVerified": true,
-      "energyPillowAndColdRestartVerified": true,
-      "candyConversionAndColdRestartVerified": true,
-      "dreamClusterSAndColdRestartVerified": true,
-      "dailyGiftClaimVerified": false,
-      "thirdDailyManualRejectionVerified": true,
-      "existingHistoryPhotoColdRestartVerifiedCandidate": 38,
-      "newMeasuredSoundGraphNativeUiVerified": false,
-      "nativeCampCandyAndColdRestartVerifiedCandidate": 38,
-      "nativeTeamRoundTripWithCandyMarkerVerified": true,
-      "newHealingWaveNativeUiVerified": true,
-      "nativeNaturalStrengthSkillVerifiedCandidate": 43,
-      "nativeSameLevelFourSourceBerryQueueVerifiedCandidate": 44,
-      "nativeStockpileModelObserved": true,
-      "nativeStockpileActivationObserved": false,
-      "nativeOrdinaryDrifblimBerryPickupAndColdVerifiedCandidate": 46,
-      "nativeBadDreamsAnimationVerified": false,
-      "historicalEvidenceRetained": true,
-      "latestNativeEvidence": {
-        "first": {
-          "candidate": 53,
-          "phase": "first",
-          "ownBundleOnly": true,
-          "originalAppAccessed": false,
-          "nativeCampAndSocialEmptyPageObserved": true,
-          "nativeFriendTabsObserved": true,
-          "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
-          "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
-          "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
-          "noNewHttp400Or503": true,
-          "fullProcessColdRestart": false,
-          "fullGameAccepted": false
-        },
-        "cold": {
-          "candidate": 53,
-          "phase": "cold",
-          "ownBundleOnly": true,
-          "originalAppAccessed": false,
-          "nativeCampAndSocialEmptyPageObserved": true,
-          "nativeFriendTabsObserved": true,
-          "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
-          "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
-          "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
-          "noNewHttp400Or503": true,
-          "fullProcessColdRestart": true,
-          "fullGameAccepted": false
-        }
-      },
-      "nativeWeeklyClaimAndDiamondPurchase": {
-        "candidate": 51,
-        "nativeWeeklyTwoRewardsVerified": true,
-        "exactShards170AndClusterS1": true,
-        "nativePurchasePack1Verified": true,
-        "exactWallet3860To3260": true,
-        "bonusRemaining3To2": true,
-        "contents": {
-          "pokeBiscuit": 8,
-          "energyPillow": 1,
-          "helperWhistle": 1,
-          "clusterM": 1
-        },
-        "sourcePanels520AndHistories21TeamsRecipesPreserved": true,
-        "socialUpdateSucceeded": true,
-        "socialFriendListStillFailedReason": "invalid_social_friend_list_type",
-        "fullGameAccepted": false
-      },
-      "latestStorageAndUpdateEvidence": {
-        "candidate": 75,
-        "localPartners": 513,
-        "freshPairedBackup": true,
-        "all513PanelsTeamsInventoryRetained": true,
-        "oldJournalsAndReceiptsRetained": true,
-        "historyChangesOnlyNormalFeedingNullEncoding": true,
-        "helpingMatchesExactSignedElapsedTimeProjection": true,
-        "resourcesNotReapplied": true,
-        "firstStartupErrorDeltaNotIndependentlyCaptured": true,
-        "coldAdded400Or503": false,
-        "coldPreviousFailureListUnchanged": true,
-        "originalTitleAndCampObserved": true,
-        "nativeEntrustControl": "intermittent-mirroring-drag-noWindowsAvailable-await-user-or-restored-control",
-        "originalAppOperated": false,
-        "androidOperated": false,
-        "verificationScope": "paired-storage-and-startup-original-title-camp-only-nid-native-entrust-pending"
-      },
-      "latestBackgroundResumeEvidence": {
-        "candidate": 61,
-        "title": {
-          "scope": "original-native-title-background-resume",
-          "observedBackgroundSeconds": 59.38,
-          "listenerClosedBeforeSuspension": true,
-          "samePortReboundBeforeUnityForeground": true,
-          "generationIncreasedOnce": true,
-          "sameAppProcess": true,
-          "localHttpStatus": 200,
-          "healthElapsedSeconds": 0.034633208299055696,
-          "noNew400Or503": true,
-          "gameplayRequestCountIncreased": false,
-          "gameProcessRestarted": false,
-          "gameplayRequestsRetried": false
-        },
-        "camp": {
-          "scope": "original-native-camp-background-resume",
-          "observedBackgroundSeconds": 71.695,
-          "listenerClosedBeforeSuspension": true,
-          "samePortReboundBeforeUnityForeground": true,
-          "generationIncreasedOnce": true,
-          "sameAppProcess": true,
-          "localHttpStatus": 200,
-          "healthElapsedSeconds": 0.03055820823647082,
-          "noNew400Or503": true,
-          "gameplayRequestCountIncreased": true,
-          "gameProcessRestarted": false,
-          "gameplayRequestsRetried": false
-        },
-        "fullGameAccepted": false
-      }
+      "saveSwitched": false
     },
     "staticDownloadOptimization": {
       "signedCandidate": 21,
@@ -1320,7 +1152,7 @@
       "fullGameAccepted": false,
       "failedNativeAwaitingFixVerification": 1
     },
-    "lastNativeGameplayVerifiedCandidate": 53,
+    "lastNativeGameplayVerifiedCandidate": "C130r2",
     "customResearch": {
       "candidate": 25,
       "inputs": {
@@ -4219,14 +4051,9 @@
       }
     },
     "currentDetailedAcceptance": {
-      "document": "progress/ios-gameplay-acceptance.json",
-      "scenarios": 246,
-      "counts": {
-        "pending": 155,
-        "partial": 90,
-        "failed-native-awaiting-fix-verification": 1
-      },
-      "fullGameAccepted": false
+      "total": 251,
+      "partial": 115,
+      "pending": 136
     },
     "premiumShopC64": {
       "document": "progress/ios-premium-shop-C64-20261205.json",
@@ -5103,9 +4930,307 @@
       "confirmedIntentPersists": true,
       "originalRestoreControlRetained": true,
       "manualEditorUiEnabled": false
+    },
+    "historicalCurrentPointersBeforeC134": {
+      "installedCandidate": 75,
+      "installedOriginalUiCandidate": {
+        "candidate": 75,
+        "schemaVersion": 1,
+        "scope": "mac-static-independent-original-ui-audit",
+        "bundleIdentifier": "io.pokesleepsgp.psl",
+        "signedAndStrictlyVerified": true,
+        "machOBinaries": 73,
+        "resolvedDependencies": 228,
+        "allNativeBinariesArm64AndClear": true,
+        "zipMatchesSignedTree": true,
+        "independentKeychainEntitlements": true,
+        "sharedOfficialCapabilities": false,
+        "originalLicenseFilesIncluded": false,
+        "originalFilesCheckedBeforeSigning": 904,
+        "ipaBytes": 137256079,
+        "ipaSha256": "a1b3b5fa69d17412118bee1939bf33ef2bb197d032b9bc974c17dc0cd1d618bb",
+        "originalUiExecutionVerified": false,
+        "playableGameVerified": false,
+        "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+        "fullWorldIntegration": true,
+        "serviceModulesVerified": 145,
+        "commonDataFilesVerified": 8,
+        "synchronousPreMainGatePrepared": true,
+        "nativeUnkeyedCachePrepared": true,
+        "approvedAppIconApplied": true,
+        "staticAssetMetadataFilesVerified": 16,
+        "originalDocumentFilesVerified": 10,
+        "privateInitialSaveMediaFilesVerified": 15,
+        "nativeResourceTransportLinked": true,
+        "downloadableResourceIndexConfigured": true
+      },
+      "latestSignedOriginalUiCandidate": {
+        "candidate": 79,
+        "schemaVersion": 1,
+        "scope": "mac-static-independent-original-ui-audit",
+        "bundleIdentifier": "io.pokesleepsgp.psl",
+        "signedAndStrictlyVerified": true,
+        "machOBinaries": 73,
+        "resolvedDependencies": 228,
+        "allNativeBinariesArm64AndClear": true,
+        "zipMatchesSignedTree": true,
+        "independentKeychainEntitlements": true,
+        "sharedOfficialCapabilities": false,
+        "originalLicenseFilesIncluded": false,
+        "originalFilesCheckedBeforeSigning": 904,
+        "ipaBytes": 137282465,
+        "ipaSha256": "897e97d4a9c32ae4740431b5d4ee255f9550f17da2f99d77c6aa14c5cdb309b3",
+        "originalUiExecutionVerified": false,
+        "playableGameVerified": false,
+        "serviceMode": "reviewed-common-world-not-ios-gameplay-qualified",
+        "fullWorldIntegration": true,
+        "serviceModulesVerified": 149,
+        "commonDataFilesVerified": 8,
+        "synchronousPreMainGatePrepared": true,
+        "nativeUnkeyedCachePrepared": true,
+        "approvedAppIconApplied": true,
+        "staticAssetMetadataFilesVerified": 16,
+        "originalDocumentFilesVerified": 10,
+        "privateInitialSaveMediaFilesVerified": 15,
+        "nativeResourceTransportLinked": true,
+        "downloadableResourceIndexConfigured": true,
+        "revision": 2,
+        "installed": false
+      },
+      "currentPhoneVerification": {
+        "candidate": 53,
+        "localServiceReady": true,
+        "errorCode": 0,
+        "localPartners": 520,
+        "sleepHistoryRows": 21,
+        "originalCampAndMenusObserved": true,
+        "originalManualTimeFormObserved": true,
+        "firstUseTypePreferenceCrashFixed": true,
+        "allThreeNativeTypeChoicesCorrectlySelected": true,
+        "selectionRememberedAcrossUpdateAndProcessRestart": true,
+        "pairedWorldAndHelpPreservedOnUpdate": true,
+        "fullGameAccepted": false,
+        "firstNativeManualResearchEvidenceCandidate": 26,
+        "secondNativeManualResearchVerified": true,
+        "secondNativeManualResearchExecutedCandidate": 32,
+        "newResearchPhotoPersistenceVerified": true,
+        "completeRestartAfterNewResearchVerified": true,
+        "officialAppOperated": false,
+        "androidOperated": false,
+        "researchPhotoCacheRebuildVerified": true,
+        "verificationScope": "C53 independent camp202941, earlier native two weekly rewards and600-diamond pack preserved exactly, original empty social page/friend and waiting tabs/back; full-process cold re-entry confirms no repeated first-visit notice, rewards or charge. All paired updates preserve data. Full game remains incomplete.",
+        "originalFavoriteColdRestartVerified": true,
+        "normalCandyGrowthAndColdRestartVerified": true,
+        "energyPillowAndColdRestartVerified": true,
+        "candyConversionAndColdRestartVerified": true,
+        "dreamClusterSAndColdRestartVerified": true,
+        "dailyGiftClaimVerified": false,
+        "thirdDailyManualRejectionVerified": true,
+        "existingHistoryPhotoColdRestartVerifiedCandidate": 38,
+        "newMeasuredSoundGraphNativeUiVerified": false,
+        "nativeCampCandyAndColdRestartVerifiedCandidate": 38,
+        "nativeTeamRoundTripWithCandyMarkerVerified": true,
+        "newHealingWaveNativeUiVerified": true,
+        "nativeNaturalStrengthSkillVerifiedCandidate": 43,
+        "nativeSameLevelFourSourceBerryQueueVerifiedCandidate": 44,
+        "nativeStockpileModelObserved": true,
+        "nativeStockpileActivationObserved": false,
+        "nativeOrdinaryDrifblimBerryPickupAndColdVerifiedCandidate": 46,
+        "nativeBadDreamsAnimationVerified": false,
+        "historicalEvidenceRetained": true,
+        "latestNativeEvidence": {
+          "first": {
+            "candidate": 53,
+            "phase": "first",
+            "ownBundleOnly": true,
+            "originalAppAccessed": false,
+            "nativeCampAndSocialEmptyPageObserved": true,
+            "nativeFriendTabsObserved": true,
+            "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+            "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+            "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+            "noNewHttp400Or503": true,
+            "fullProcessColdRestart": false,
+            "fullGameAccepted": false
+          },
+          "cold": {
+            "candidate": 53,
+            "phase": "cold",
+            "ownBundleOnly": true,
+            "originalAppAccessed": false,
+            "nativeCampAndSocialEmptyPageObserved": true,
+            "nativeFriendTabsObserved": true,
+            "nativePriorMissionClaimsAnd600DiamondPurchasePreserved": true,
+            "all520CompletePanelsAnd21HistoriesAndTeamsRecipesInventoryPreserved": true,
+            "onlyNativeLoginAndFirstVisitInformationalFlagChanged": true,
+            "noNewHttp400Or503": true,
+            "fullProcessColdRestart": true,
+            "fullGameAccepted": false
+          }
+        },
+        "nativeWeeklyClaimAndDiamondPurchase": {
+          "candidate": 51,
+          "nativeWeeklyTwoRewardsVerified": true,
+          "exactShards170AndClusterS1": true,
+          "nativePurchasePack1Verified": true,
+          "exactWallet3860To3260": true,
+          "bonusRemaining3To2": true,
+          "contents": {
+            "pokeBiscuit": 8,
+            "energyPillow": 1,
+            "helperWhistle": 1,
+            "clusterM": 1
+          },
+          "sourcePanels520AndHistories21TeamsRecipesPreserved": true,
+          "socialUpdateSucceeded": true,
+          "socialFriendListStillFailedReason": "invalid_social_friend_list_type",
+          "fullGameAccepted": false
+        },
+        "latestStorageAndUpdateEvidence": {
+          "candidate": 75,
+          "localPartners": 513,
+          "freshPairedBackup": true,
+          "all513PanelsTeamsInventoryRetained": true,
+          "oldJournalsAndReceiptsRetained": true,
+          "historyChangesOnlyNormalFeedingNullEncoding": true,
+          "helpingMatchesExactSignedElapsedTimeProjection": true,
+          "resourcesNotReapplied": true,
+          "firstStartupErrorDeltaNotIndependentlyCaptured": true,
+          "coldAdded400Or503": false,
+          "coldPreviousFailureListUnchanged": true,
+          "originalTitleAndCampObserved": true,
+          "nativeEntrustControl": "intermittent-mirroring-drag-noWindowsAvailable-await-user-or-restored-control",
+          "originalAppOperated": false,
+          "androidOperated": false,
+          "verificationScope": "paired-storage-and-startup-original-title-camp-only-nid-native-entrust-pending"
+        },
+        "latestBackgroundResumeEvidence": {
+          "candidate": 61,
+          "title": {
+            "scope": "original-native-title-background-resume",
+            "observedBackgroundSeconds": 59.38,
+            "listenerClosedBeforeSuspension": true,
+            "samePortReboundBeforeUnityForeground": true,
+            "generationIncreasedOnce": true,
+            "sameAppProcess": true,
+            "localHttpStatus": 200,
+            "healthElapsedSeconds": 0.034633208299055696,
+            "noNew400Or503": true,
+            "gameplayRequestCountIncreased": false,
+            "gameProcessRestarted": false,
+            "gameplayRequestsRetried": false
+          },
+          "camp": {
+            "scope": "original-native-camp-background-resume",
+            "observedBackgroundSeconds": 71.695,
+            "listenerClosedBeforeSuspension": true,
+            "samePortReboundBeforeUnityForeground": true,
+            "generationIncreasedOnce": true,
+            "sameAppProcess": true,
+            "localHttpStatus": 200,
+            "healthElapsedSeconds": 0.03055820823647082,
+            "noNew400Or503": true,
+            "gameplayRequestCountIncreased": true,
+            "gameProcessRestarted": false,
+            "gameplayRequestsRetried": false
+          },
+          "fullGameAccepted": false
+        }
+      },
+      "lastNativeGameplayVerifiedCandidate": 53
+    },
+    "displayName": "Parallel Sleep",
+    "c134NativePlusConnection": {
+      "schemaVersion": 1,
+      "date": "2026-12-06",
+      "stage": "C134-native-plus-connection-mac",
+      "installedCandidate": "C130r2",
+      "displayName": "Parallel Sleep",
+      "phoneAccessed": false,
+      "newIpaBuilt": false,
+      "fullGameAccepted": false,
+      "connection": {
+        "originalAwakeSingletonCoroutineAndSubscriptionsPreserved": true,
+        "managerAndControllerSharedState": true,
+        "originalCallbackTypesPreserved": true,
+        "successOnlyAfterLocalSnapshotAndCache": true,
+        "failuresPublishOriginalErrorSubjectAndCallback": true,
+        "stableVirtualIdentityNoPhysicalAddressOrSignature": true,
+        "preservesAdvertisingSetting": true,
+        "repeatedReadDoesNotRePairOrReannounce": true,
+        "lateReplyAfterDisconnectCancelled": true,
+        "originalObserverReentrantCancellationRespected": true,
+        "backgroundRepliesDeferredUntilForeground": true
+      },
+      "dispatch": {
+        "pinnedEntries": 12,
+        "onlyPresignExecutableChanges": true,
+        "runtimeWritesRegistrationDataOnly": true,
+        "featureEnabledInCurrentBuilder": false,
+        "gameBootstrapUnchanged": true
+      },
+      "tests": {
+        "iosFull": 349,
+        "iosFullSeconds": 106.214,
+        "connection": 9,
+        "connectionSeconds": 2.318,
+        "dispatch": 4,
+        "backendSourceChanged": false,
+        "fullRegressionIncludesExistingNativeLoopback": true,
+        "unityUiAccepted": false
+      },
+      "build": {
+        "iOSArm64Linked": true,
+        "nativeSourceModules": 6,
+        "currentCompiledSourceHashesRechecked": true,
+        "signed": false,
+        "installed": false,
+        "systemDeveloperSelectionChanged": false
+      },
+      "originalCopy": {
+        "matchingAccountKeyObtained": false,
+        "originalAccountExported": false,
+        "gameWorldConverted": false,
+        "phoneSaveSwitched": false
+      },
+      "captureLevels": {
+        "originalCurrentCompleteMappingVerified": false,
+        "repairEnabled": false,
+        "existingVisitorsAndPartnersUnchanged": true
+      },
+      "acceptanceCases": {
+        "total": 251,
+        "partial": 115,
+        "pending": 136
+      },
+      "remaining": [
+        "Plus 連線來源與合約已補上，但完整設定畫面、其他裝置指令及睡帽皮實際產出收取未驗收，仍不啟用。",
+        "電量、提示音及其他原版 GPP API 尚待完成。",
+        "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實，尚未修復固定 1。",
+        "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
+      ],
+      "privacy": {
+        "officialAppLaunchedOrWritten": false,
+        "healthSamplesRead": false,
+        "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
+      }
+    },
+    "latestMacRegression": {
+      "iosFull": {
+        "passed": 349,
+        "seconds": 106.214
+      },
+      "candidate": "source-C134-not-installed",
+      "plusConnection": {
+        "passed": 9,
+        "seconds": 2.318
+      },
+      "plusDispatch": {
+        "passed": 4
+      }
     }
   },
-  "next": "Verify signed C79r2 original six-card diamond purchase/cancel/result/wallet and cold UI after a fresh current paired backup. Complete original seed/mint selectors, labels and mint mark; editor goods remain disabled. Review unshipped NID WIP and perform same-IPA gameplay regression; official-save-copy interface pending.",
+  "next": "Continue Mac-only native virtual Plus battery/sound/remaining commands and actual sleep-hat helping before enabling the new owner; original account-copy decryption and exact capture-level rules remain open. Keep installed C130r2 and its working Health research unchanged until signed qualification and renewed phone coordination.",
   "onlineResources": {
     "platform": "android",
     "resourceRelease": "android-resources-3.10.0-c44-v1",
@@ -5136,5 +5261,103 @@
     "fixImplemented": false,
     "document": "progress/2026-12-04-ios-mac-preparation.md"
   },
-  "taskStatus": "active"
+  "taskStatus": "active",
+  "c134NativePlusConnection": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "stage": "C134-native-plus-connection-mac",
+    "installedCandidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "phoneAccessed": false,
+    "newIpaBuilt": false,
+    "fullGameAccepted": false,
+    "connection": {
+      "originalAwakeSingletonCoroutineAndSubscriptionsPreserved": true,
+      "managerAndControllerSharedState": true,
+      "originalCallbackTypesPreserved": true,
+      "successOnlyAfterLocalSnapshotAndCache": true,
+      "failuresPublishOriginalErrorSubjectAndCallback": true,
+      "stableVirtualIdentityNoPhysicalAddressOrSignature": true,
+      "preservesAdvertisingSetting": true,
+      "repeatedReadDoesNotRePairOrReannounce": true,
+      "lateReplyAfterDisconnectCancelled": true,
+      "originalObserverReentrantCancellationRespected": true,
+      "backgroundRepliesDeferredUntilForeground": true
+    },
+    "dispatch": {
+      "pinnedEntries": 12,
+      "onlyPresignExecutableChanges": true,
+      "runtimeWritesRegistrationDataOnly": true,
+      "featureEnabledInCurrentBuilder": false,
+      "gameBootstrapUnchanged": true
+    },
+    "tests": {
+      "iosFull": 349,
+      "iosFullSeconds": 106.214,
+      "connection": 9,
+      "connectionSeconds": 2.318,
+      "dispatch": 4,
+      "backendSourceChanged": false,
+      "fullRegressionIncludesExistingNativeLoopback": true,
+      "unityUiAccepted": false
+    },
+    "build": {
+      "iOSArm64Linked": true,
+      "nativeSourceModules": 6,
+      "currentCompiledSourceHashesRechecked": true,
+      "signed": false,
+      "installed": false,
+      "systemDeveloperSelectionChanged": false
+    },
+    "originalCopy": {
+      "matchingAccountKeyObtained": false,
+      "originalAccountExported": false,
+      "gameWorldConverted": false,
+      "phoneSaveSwitched": false
+    },
+    "captureLevels": {
+      "originalCurrentCompleteMappingVerified": false,
+      "repairEnabled": false,
+      "existingVisitorsAndPartnersUnchanged": true
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "partial": 115,
+      "pending": 136
+    },
+    "remaining": [
+      "Plus 連線來源與合約已補上，但完整設定畫面、其他裝置指令及睡帽皮實際產出收取未驗收，仍不啟用。",
+      "電量、提示音及其他原版 GPP API 尚待完成。",
+      "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實，尚未修復固定 1。",
+      "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
+    ],
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
+      "healthSamplesRead": false,
+      "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
+    }
+  },
+  "sourceWorkStage": "C134 native Plus connection and cancellation qualified on Mac; full connected gameplay not enabled or installed",
+  "installedCandidate": "C130r2",
+  "displayName": "Parallel Sleep",
+  "remaining": [
+    "Plus 連線來源與合約已補上，但完整設定畫面、其他裝置指令及睡帽皮實際產出收取未驗收，仍不啟用。",
+    "電量、提示音及其他原版 GPP API 尚待完成。",
+    "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實，尚未修復固定 1。",
+    "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
+  ],
+  "latestMacRegression": {
+    "iosFull": {
+      "passed": 349,
+      "seconds": 106.214
+    },
+    "candidate": "source-C134-not-installed",
+    "plusConnection": {
+      "passed": 9,
+      "seconds": 2.318
+    },
+    "plusDispatch": {
+      "passed": 4
+    }
+  }
 }

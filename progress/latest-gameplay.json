@@ -57,10 +57,10 @@
     "partial": 115
   },
   "remaining": [
-    "完整原生 Plus 連線／背景生命週期及 BLE 等待分支尚未接齊。",
-    "電量、提示音、原版 GPP API 與睡帽皮實際產出收取尚待完成。",
-    "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實。",
-    "公告、活動及完整遊玩驗收仍未完成，真人社群暫緩。"
+    "Plus 連線來源與合約已補上，但完整設定畫面、其他裝置指令及睡帽皮實際產出收取未驗收，仍不啟用。",
+    "電量、提示音及其他原版 GPP API 尚待完成。",
+    "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實，尚未修復固定 1。",
+    "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -75,15 +75,15 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C133 native Plus settings and voice cache qualified on Mac; feature not enabled or installed",
+  "sourceWorkStage": "C134 native Plus connection and cancellation qualified on Mac; full connected gameplay not enabled or installed",
   "latestMacRegression": {
     "backend": {
       "passed": 1717,
       "seconds": 190.274
     },
     "iosFull": {
-      "passed": 338,
-      "seconds": 103.687
+      "passed": 349,
+      "seconds": 106.214
     },
     "additionalPlusNativeContracts": 2,
     "plusContractFile": {
@@ -98,7 +98,14 @@
       "passed": 18,
       "seconds": 2.294
     },
-    "candidate": "source-C133-not-installed"
+    "candidate": "source-C134-not-installed",
+    "plusConnection": {
+      "passed": 9,
+      "seconds": 2.318
+    },
+    "plusDispatch": {
+      "passed": 4
+    }
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -1422,6 +1429,81 @@
     "privacy": {
       "officialAppLaunchedOrWritten": false,
       "phoneSaveSwitched": false,
+      "healthSamplesRead": false,
+      "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
+    }
+  },
+  "c134NativePlusConnection": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "stage": "C134-native-plus-connection-mac",
+    "installedCandidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "phoneAccessed": false,
+    "newIpaBuilt": false,
+    "fullGameAccepted": false,
+    "connection": {
+      "originalAwakeSingletonCoroutineAndSubscriptionsPreserved": true,
+      "managerAndControllerSharedState": true,
+      "originalCallbackTypesPreserved": true,
+      "successOnlyAfterLocalSnapshotAndCache": true,
+      "failuresPublishOriginalErrorSubjectAndCallback": true,
+      "stableVirtualIdentityNoPhysicalAddressOrSignature": true,
+      "preservesAdvertisingSetting": true,
+      "repeatedReadDoesNotRePairOrReannounce": true,
+      "lateReplyAfterDisconnectCancelled": true,
+      "originalObserverReentrantCancellationRespected": true,
+      "backgroundRepliesDeferredUntilForeground": true
+    },
+    "dispatch": {
+      "pinnedEntries": 12,
+      "onlyPresignExecutableChanges": true,
+      "runtimeWritesRegistrationDataOnly": true,
+      "featureEnabledInCurrentBuilder": false,
+      "gameBootstrapUnchanged": true
+    },
+    "tests": {
+      "iosFull": 349,
+      "iosFullSeconds": 106.214,
+      "connection": 9,
+      "connectionSeconds": 2.318,
+      "dispatch": 4,
+      "backendSourceChanged": false,
+      "fullRegressionIncludesExistingNativeLoopback": true,
+      "unityUiAccepted": false
+    },
+    "build": {
+      "iOSArm64Linked": true,
+      "nativeSourceModules": 6,
+      "currentCompiledSourceHashesRechecked": true,
+      "signed": false,
+      "installed": false,
+      "systemDeveloperSelectionChanged": false
+    },
+    "originalCopy": {
+      "matchingAccountKeyObtained": false,
+      "originalAccountExported": false,
+      "gameWorldConverted": false,
+      "phoneSaveSwitched": false
+    },
+    "captureLevels": {
+      "originalCurrentCompleteMappingVerified": false,
+      "repairEnabled": false,
+      "existingVisitorsAndPartnersUnchanged": true
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "partial": 115,
+      "pending": 136
+    },
+    "remaining": [
+      "Plus 連線來源與合約已補上，但完整設定畫面、其他裝置指令及睡帽皮實際產出收取未驗收，仍不啟用。",
+      "電量、提示音及其他原版 GPP API 尚待完成。",
+      "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實，尚未修復固定 1。",
+      "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
+    ],
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
       "healthSamplesRead": false,
       "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
     }
