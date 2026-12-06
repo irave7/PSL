@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C182",
+  "candidate": "C183",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -385,7 +385,12 @@
       "passed": 18,
       "seconds": 14.37
     },
-    "nativeJsonGraphWorkSourcePins": 5
+    "nativeJsonGraphWorkSourcePins": 5,
+    "nativePartitionFocused": {
+      "passed": 11,
+      "seconds": 15.176
+    },
+    "nativePartitionWorkSourcePins": 5
   },
   "acceptance": {
     "cases": 273,
@@ -438,7 +443,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C182",
+    "latestMacCandidate": "C183",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -504,7 +509,8 @@
     "nativeJsonDefaultMacPrepared": true,
     "authoritativeSparseSleepConvertMacVerified": true,
     "legacyPhotoSelectionStagedRepairMacVerified": true,
-    "nativeNestedFormatterGraphMacPrepared": true
+    "nativeNestedFormatterGraphMacPrepared": true,
+    "nativeEightPartitionSqliteRoundtripMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -2772,6 +2778,134 @@
     "iphoneAccessed": false,
     "officialAppAccessed": false,
     "productionImportEnabled": false,
+    "newIpaBuilt": false
+  },
+  "nativePartitionSqliteRoundtrip": {
+    "schemaVersion": 1,
+    "candidate": "C183",
+    "client": "3.10.0-1614",
+    "macOnly": true,
+    "sourceFrameSha256": "61d579b0c085ddaf776bcf67c4299adc0d9bbc870657acc7127af3bf4fe1531d",
+    "sourceSchemaCopySha256": "154c466072de59cd9d8436329cfd3a28cf43af083e09a8f12ac890a5e1b90a86",
+    "schemaSha256": "db5b575209b98ee8aed83a382dc75b500c057db7e7677308b84354f5e3aec75e",
+    "sourceFilesUnchanged": true,
+    "sourceRowsNotCopiedToNewDatabase": true,
+    "actualPartitions": 8,
+    "actualRows": 682,
+    "oneGraphCpuPerPartition": true,
+    "originalTypedDeserializersAndConstructorsExecuted": true,
+    "originalGeneratedPartitionLoopsAndRowWritersExecuted": true,
+    "actualPrivateSqliteWritten": true,
+    "actualSqliteClosedAndReopened": true,
+    "originalGeneratedCreatorsReadAll682Rows": true,
+    "allTypedValuesExact": true,
+    "other82TablesAndRowidsUnchangedPerPartition": true,
+    "originalGeneratedDatabaseVtableSlotsVerified": true,
+    "originalGenericDatabaseMethodInfoTypesVerified": true,
+    "explicitLeaves": [
+      "metadata-gc-and-vtable-fixture",
+      "database-initialization-in-preverified-schema",
+      "typed-singleton-lookup",
+      "generic-ResetTable-and-SetRow-SQLite-driver",
+      "integer-ToString",
+      "typed-DataRow-accessors",
+      "C182-parsed-token-resolver-and-container-leaves"
+    ],
+    "originalGenericSqlBuilderExecuted": false,
+    "originalDatabaseInitializationOrMigrationExecuted": false,
+    "originalWholeFrameSyncCoordinatorExecuted": false,
+    "wholeFrameAtomicityQualified": false,
+    "generatedLogicalIdentifiersUsedInsteadOfInventedSqlitePrimaryKey": true,
+    "exchangeReplayWithoutPhysicalPrimaryKeyVerified": true,
+    "originalInventoryEmptyRawAllCollapsesToNullVerified": true,
+    "inventoryEmptyAllDoesNotResetOldInventory": true,
+    "newColdCacheMustBeCleanBeforeFullResponse": true,
+    "incrementalUnprovidedColumnsAndOtherRowsPreserved": true,
+    "nonemptyAllTakesPriorityOverSimultaneousUpdate": true,
+    "failedSecondWriteRollsBackResetAndFirstWrite": true,
+    "failureInjectionPartition": "invent",
+    "freshSynchronizationObjectRetryAndSqliteRowidsVerified": true,
+    "exactInt64UnicodeAndApostropheParametersVerified": true,
+    "sourceOptionalExchangeBaselineNotInvented": true,
+    "focused": {
+      "passed": 11,
+      "seconds": 15.176
+    },
+    "actualPartitionQualificationSeconds": 1.8935804580105469,
+    "partitions": [
+      {
+        "wireKey": "invent",
+        "table": "user_inventory",
+        "rows": 153,
+        "resetObserved": true,
+        "sourceBaselinePresent": true,
+        "originalCreatorRows": 153
+      },
+      {
+        "wireKey": "pfriend",
+        "table": "user_pokemon_friend",
+        "rows": 247,
+        "resetObserved": true,
+        "sourceBaselinePresent": true,
+        "originalCreatorRows": 247
+      },
+      {
+        "wireKey": "recipe",
+        "table": "user_recipe",
+        "rows": 81,
+        "resetObserved": true,
+        "sourceBaselinePresent": true,
+        "originalCreatorRows": 81
+      },
+      {
+        "wireKey": "collect",
+        "table": "user_collection",
+        "rows": 119,
+        "resetObserved": true,
+        "sourceBaselinePresent": true,
+        "originalCreatorRows": 119
+      },
+      {
+        "wireKey": "purcntlist",
+        "table": "user_purchase_count",
+        "rows": 4,
+        "resetObserved": true,
+        "sourceBaselinePresent": true,
+        "originalCreatorRows": 4
+      },
+      {
+        "wireKey": "spexchgs",
+        "table": "user_sleep_point_exchange",
+        "rows": 5,
+        "resetObserved": false,
+        "sourceBaselinePresent": false,
+        "originalCreatorRows": 5
+      },
+      {
+        "wireKey": "stcollect",
+        "table": "user_sleep_tips_collection",
+        "rows": 64,
+        "resetObserved": true,
+        "sourceBaselinePresent": true,
+        "originalCreatorRows": 64
+      },
+      {
+        "wireKey": "bestene",
+        "table": "user_best_energy",
+        "rows": 9,
+        "resetObserved": true,
+        "sourceBaselinePresent": true,
+        "originalCreatorRows": 9
+      }
+    ],
+    "completeNativeCacheMaterialized": false,
+    "nativeCacheAndIdentityActivated": false,
+    "nativeFilesOrUnityAcceptanceQualified": false,
+    "originalAccountSaveDecrypted": false,
+    "productionImportEnabled": false,
+    "productCodeChanged": false,
+    "iphoneAccessed": false,
+    "officialAppAccessed": false,
     "newIpaBuilt": false
   }
 }
