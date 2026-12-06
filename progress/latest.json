@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C178",
+  "candidate": "C179",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -90,12 +90,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1978,
-      "seconds": 200.773
+      "passed": 1989,
+      "seconds": 203.027
     },
     "fullIosMac": {
-      "passed": 456,
-      "seconds": 142.3
+      "passed": 458,
+      "seconds": 143.852
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -107,7 +107,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1150,
+    "sourcePins": 1153,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -246,10 +246,6 @@
       "seconds": 1.564
     },
     "originalKvWriterCases": 15,
-    "eventCalendarAndRewardsFocused": {
-      "passed": 66,
-      "seconds": 7.417
-    },
     "currentKvWorkSourcePins": 4,
     "nativeArrayRelationsFocused": {
       "passed": 10,
@@ -303,23 +299,29 @@
       "seconds": 1.239
     },
     "currentPhotoMediaWorkSourcePins": 5,
-    "currentSourcePins": 1150,
+    "currentSourcePins": 1153,
     "changedProjectSourceFiles": [
+      "ios-runtime/test_research_team_power_contract.py",
+      "local-service/event_calendar.py",
+      "local-service/research_event_rules.py",
       "local-service/research_protocol.py",
-      "local-service/sleep_photo_store.py",
-      "local-service/test_sleep_photo_store.py"
+      "local-service/research_team_power.py",
+      "local-service/test_research_team_power.py"
     ],
-    "fullSuitesReusedFromC174With1150UnchangedProjectPins": true,
+    "fullSuitesReusedFromC174With1150UnchangedProjectPins": false,
     "nativePickupFocused": {
       "passed": 16,
       "seconds": 26.224
     },
-    "eventRegression": {
-      "passed": 66,
-      "seconds": 7.548
-    },
     "currentPickupWorkSourcePins": 4,
-    "changedProjectSourceFilesThisRound": [],
+    "changedProjectSourceFilesThisRound": [
+      "ios-runtime/test_research_team_power_contract.py",
+      "local-service/event_calendar.py",
+      "local-service/research_event_rules.py",
+      "local-service/research_protocol.py",
+      "local-service/research_team_power.py",
+      "local-service/test_research_team_power.py"
+    ],
     "nativeRootsFocused": {
       "passed": 16,
       "seconds": 16.907
@@ -335,7 +337,39 @@
       "seconds": 12.361
     },
     "currentCoordinatorWorkSourcePins": 3,
-    "unchangedProductSourceFiles": 1150
+    "unchangedProductSourceFiles": 1147,
+    "priorC174FullBaseline": {
+      "productSourcePins": 1150,
+      "fullBackend": {
+        "passed": 1978,
+        "seconds": 200.773
+      },
+      "fullIosMac": {
+        "passed": 456,
+        "seconds": 142.3
+      },
+      "changedProjectSourceFiles": [
+        "local-service/research_protocol.py",
+        "local-service/sleep_photo_store.py",
+        "local-service/test_sleep_photo_store.py"
+      ]
+    },
+    "teamPowerFocused": {
+      "passed": 13,
+      "seconds": 2.557
+    },
+    "teamPowerNewBackendCases": 11,
+    "teamPowerNewIosCases": 2,
+    "currentTeamWorkSourcePins": 2,
+    "actualStoppedPairThreeColdBootsOnCurrentProduct": true,
+    "priorC177EventCalendarAndRewardsFocused": {
+      "passed": 66,
+      "seconds": 7.417
+    },
+    "priorC175EventRegression": {
+      "passed": 66,
+      "seconds": 7.548
+    }
   },
   "acceptance": {
     "cases": 273,
@@ -388,7 +422,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C178",
+    "latestMacCandidate": "C179",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -449,7 +483,8 @@
     "nativePickupCacheMacPrepared": true,
     "nativeMainAndRemainingRootsMacPrepared": true,
     "authoritativeWorldHelpCoveredCommitFamiliesMacQualified": true,
-    "nativeRootCoordinatorMacPrepared": true
+    "nativeRootCoordinatorMacPrepared": true,
+    "teamCompositionResearchPowerMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1292,7 +1327,7 @@
       "undiscovered-style-and-species-up-weights",
       "eleventh-vs-twelfth-visitor-reward-reduction",
       "all-sleep-types-and-event-specific-species-availability",
-      "remaining-team-composition-and-conditional-research-event-families",
+      "remaining-conditional-research-event-families",
       "complete-original-native-lunar-ui-and-cold-research-cycle"
     ],
     "productionResearchStillFiltersOrdinarySpecies": true,
@@ -1344,24 +1379,38 @@
       }
     },
     "latestMacVerification": {
-      "candidate": "C177",
+      "candidate": "C179",
       "date": "2026-12-07",
       "regression": {
-        "passed": 66,
-        "seconds": 7.417
+        "passed": 13,
+        "seconds": 2.557
       },
       "scope": [
-        "event-calendar",
-        "six-research-reward-families",
-        "helping-event-bonuses",
-        "conditional-research-rewards",
-        "original-native-arithmetic-contracts"
+        "new-frozen-team-power-eligibility",
+        "original-team-percentage-getter",
+        "ordinary-research-transaction-and-retry"
       ],
+      "fullBackend": {
+        "passed": 1989,
+        "seconds": 203.027
+      },
+      "fullIosMac": {
+        "passed": 458,
+        "seconds": 143.852
+      },
       "fullGoodSleepDayGameplayQualified": false,
       "fullNewMoonDayGameplayQualified": false,
       "officialPagesReviewedAgain": true,
       "originalAppAccessed": false,
       "iphoneAccessed": false
+    },
+    "teamCompositionResearchPower": {
+      "source": "reference/research-team-power-native-contract310.json",
+      "nativeMasterRuleRows": 15,
+      "firstAndSecondResearch": true,
+      "frozenSleepTeam": true,
+      "largestWithGoodSleepPower": true,
+      "fullActivityGameplayQualified": false
     }
   },
   "conditionalResearchRewards": {
@@ -2396,5 +2445,72 @@
     "nativeActivationQualified": false,
     "phoneAccessed": false,
     "newIpaBuilt": false
+  },
+  "teamCompositionResearchPower": {
+    "schemaVersion": 1,
+    "candidate": "C179",
+    "client": "3.10.0-1614",
+    "sourceModule": "local-service/research_team_power.py",
+    "policy": "native310-frozen-sleep-team-power-v1",
+    "masterSha256": "68754aed9aadd12f6427a7b080b3d7ac90e9a98820eb90c8e70d26a1b881a85e",
+    "sourceReferences": [
+      {
+        "name": "cresselia",
+        "url": "https://www.pokemonsleep.net/en/news/323436343634323631303530353937333737/",
+        "acquiredAtUtc": "2026-12-06T20:41:02.206503+00:00",
+        "sha256": "eeba63d34ad972fc54722d99c87d75e07df8e1af4d46180d811133aa83c725a3",
+        "bytes": 46373
+      },
+      {
+        "name": "latios",
+        "url": "https://www.pokemonsleep.net/en/news/343031343632313536383537343432333038/",
+        "acquiredAtUtc": "2026-12-06T20:41:01.504321+00:00",
+        "sha256": "e551524e64a46ef87690a3df2c77fd7423015624d0daa08461e14a30cdd6dc12",
+        "bytes": 49193
+      },
+      {
+        "name": "mewtwo",
+        "url": "https://www.pokemonsleep.net/en/news/343239383235333132393938353535363534/",
+        "acquiredAtUtc": "2026-12-06T20:41:01.486411+00:00",
+        "sha256": "7adde2f4721d09bb024720df19e69a7ca1a908b5320cfbbcaaeaea1b8dda9845",
+        "bytes": 50254
+      }
+    ],
+    "nativeMasterRuleRows": 15,
+    "reviewedEventIds": [
+      271,
+      272,
+      543,
+      544,
+      545,
+      646,
+      647
+    ],
+    "eventFieldAndTimezoneOwner": "sleep-start-frozen-native-calendar",
+    "allTargetSpeciesRequired": true,
+    "repeatedSpeciesDoNotStack": true,
+    "largestTeamAndOrdinaryEventBonusUsed": true,
+    "sameKindNeverMultiplied": true,
+    "normalFirstAndSecondResearchesEligible": true,
+    "nativeBuffType": 2,
+    "existingSleepPowerIntegerRoundingPolicyUnchanged": true,
+    "closedOfficialServerPowerRoundingRecovered": false,
+    "originalWholePercentageGetterExecuted": true,
+    "nativeGetterCases": 6,
+    "entireNativeTeamMatchingOrSettlementLoopExecuted": false,
+    "frozenIndividualIdsAndSpecies": true,
+    "frozenGrowthRosterCrossChecked": true,
+    "oldSessionsWithoutCaptureRetainOldRules": true,
+    "unknownSchemaAndZeroTargetRejected": true,
+    "delayedReportCurrentTeamAndCalendarDoNotRewriteCapture": true,
+    "actualResearchTransactionAndLateWriteRollbackRetryMacVerified": true,
+    "oldActualStoppedPairColdStarts": 3,
+    "oldHelpTablesAndRowsPreserved": true,
+    "normalAndExCalendarScopeVerified": true,
+    "completeExResearchFlowQualified": false,
+    "standardEnginePackagingIncludesNewModule": true,
+    "phoneAccessed": false,
+    "newIpaBuilt": false,
+    "fullActivityGameplayQualified": false
   }
 }
