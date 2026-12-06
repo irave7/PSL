@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C157",
+  "candidate": "C158",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -86,12 +86,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1893,
-      "seconds": 197.007
+      "passed": 1903,
+      "seconds": 197.355
     },
     "fullIosMac": {
-      "passed": 423,
-      "seconds": 127.97
+      "passed": 426,
+      "seconds": 128.598
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -103,7 +103,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1125,
+    "sourcePins": 1127,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -121,12 +121,25 @@
     "nativeHostLinkReusedFromC156With14UnchangedSourcePins": true,
     "portablePreferenceBackendCases": 8,
     "cachePreferenceCases": 2,
-    "originalPreferenceGetterTypes": 68
+    "originalPreferenceGetterTypes": 68,
+    "exBerryFocused": {
+      "passed": 93,
+      "seconds": 7.193
+    },
+    "originalIosBerryContract": {
+      "passed": 3,
+      "seconds": 2.312
+    },
+    "originalFavoriteBranchCases": 108,
+    "originalFloatArithmeticCases": 2916,
+    "originalNullableAreaCases": 24,
+    "exBerryColdWorlds": 6,
+    "exBerryNewBackendCases": 10
   },
   "acceptance": {
     "cases": 273,
-    "partial": 122,
-    "pending": 151,
+    "partial": 123,
+    "pending": 150,
     "fullGameAccepted": false
   },
   "release": {
@@ -174,7 +187,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C157",
+    "latestMacCandidate": "C158",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -202,7 +215,8 @@
     "portableNativePreferenceKeys": 68,
     "portableNativePreferencesMacTransferVerified": true,
     "expertIslandsRequired": true,
-    "expertIslandSaveAndGameplayQualified": false
+    "expertIslandSaveAndGameplayQualified": false,
+    "expertBerrySettlementMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -438,7 +452,10 @@
     "implementedEvidence": {
       "exDefinitionsAndFrozenHelperProfiles": true,
       "helperRuntimeReceivesExRules": true,
-      "exReleaseTransactionRegistered": true
+      "exReleaseTransactionRegistered": true,
+      "exBerryManualAndAutomaticSettlementMacVerified": true,
+      "exBerryZoneStackingAndProductionCohortsMacVerified": true,
+      "nullableAreaDefaultMatchesOriginal": true
     },
     "currentMissingProductionPaths": {
       "researchStart": {
@@ -448,10 +465,6 @@
       "researchDraw": {
         "source": "local-service/research_encounters.py",
         "reason": "ex_research_draw_requires_adapter"
-      },
-      "berryEnergy": {
-        "source": "local-service/help_protocol.py",
-        "reason": "berry_ex_field_not_implemented"
       },
       "travel": {
         "source": "local-service/field_change_protocol.py",
@@ -471,6 +484,30 @@
     ],
     "importInvariant": "preserve-ex-content-and-actual-mode-never-reset-or-convert-to-ordinary",
     "originalAccountConversionStillPending": true,
-    "iphoneAccessed": false
+    "iphoneAccessed": false,
+    "implementedProductionPaths": {
+      "berryEnergy": {
+        "source": "local-service/help_protocol.py",
+        "usesConfiguredVersionedExOwner": true,
+        "sharedByManualAndAutomatic": true,
+        "nativeUiQualified": false
+      }
+    }
+  },
+  "exBerrySettlement": {
+    "bothExFields": true,
+    "threeWeeklyEffects": true,
+    "actualFieldBonusNotBaseIsland": true,
+    "originalProductionLevelsNotCurrentPanelLevel": true,
+    "manualAndAutomaticUseSameCalculator": true,
+    "zoneStacksOnce": true,
+    "rawPanelsAndExProgressNotRewritten": true,
+    "immutableProjectionReceiptsRetriedOnce": true,
+    "twentyFourConcurrentRetriesAwardOnce": true,
+    "sixSyntheticWorldsAcrossTwoProcesses": true,
+    "nullableSavedGrowthUsesNativeDefault": true,
+    "automaticClockAndCapacitySyntheticInFocusedTest": true,
+    "iphoneUiQualified": false,
+    "completeExpertGameplayQualified": false
   }
 }
