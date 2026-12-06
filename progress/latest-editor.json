@@ -1,16 +1,14 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C108r1",
+  "candidate": "C111r1",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
-    "sourceBackend": 1605,
-    "sourceBackendSeconds": 176.2,
-    "ios": 242,
-    "iosSeconds": 70.513,
-    "exactSignedPackagedFocused": 69,
-    "exactSignedPackagedFocusedSeconds": 6.184
+    "qualifiedPackagedBackend": 1619,
+    "qualifiedPackagedBackendCandidate": "C109r1",
+    "ios": 253,
+    "iosSeconds": 72.364
   },
   "nativeEvidence": {
     "twoManualResearchLoopsCompleted": true,
@@ -53,6 +51,7 @@
     "partial": 113
   },
   "remaining": [
+    "C111 道具按鈕、返回重選、首次文字、性格前後動效及候選副技能外觀仍待真機；鏡像連線逾時。",
     "薰香實際研究消耗需下一個自然可研究日補真機；今天兩次已用完。",
     "兩位既有隊員58樹果、13食材、進食提交與最終冷啟動已逐筆通過；實際技能發動仍待。",
     "EX完整入場、旅行、料理、研究、任務及週結算尚未完成；C107尚未安裝。",
@@ -72,14 +71,13 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C108r1-native-incense-qualified-and-installed",
+  "sourceWorkStage": "C111r1-installed-native-editor-recheck-pending",
   "latestMacRegression": {
-    "sourceBackend": 1605,
-    "sourceBackendSeconds": 176.2,
-    "ios": 242,
-    "iosSeconds": 70.513,
-    "exactSignedPackagedFocused": 69,
-    "exactSignedPackagedFocusedSeconds": 6.184
+    "ios": 253,
+    "iosSeconds": 72.364,
+    "sourceBackend": 1625,
+    "sourceBackendSeconds": 176.556,
+    "focusedEditor": 65
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -102,10 +100,10 @@
   "newCandidateInstalled": true,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C108r1",
-    "bytes": 137393246,
-    "sha256": "bd7f8da26455c307aacb03716064cc76092b5fb92108f0b0c221a223bf7a65a6",
-    "engineModules": 156,
+    "candidate": "C111r1",
+    "bytes": 137402243,
+    "sha256": "f668143f4e4626ac69c2f73b98049e57ade154ea260a8fbb6834df13213a4eea",
+    "engineModules": 157,
     "strictAuditPassed": true,
     "installed": true
   },
@@ -132,7 +130,7 @@
     "qaRestoredToPhone": false
   },
   "revision": 1,
-  "installedCandidate": "C108r1",
+  "installedCandidate": "C111r1",
   "preparedCandidate": "C107r1",
   "c107ExHelping": {
     "schemaVersion": 1,
@@ -341,5 +339,72 @@
       "qaSaveRestoredToPhone": false,
       "fullGameAccepted": false
     }
-  }
+  },
+  "c109Mailbox": {
+    "candidate": "C109r1",
+    "installedBeforeC111": true,
+    "qualifiedBackendTests": 1619,
+    "iosContractTests": 245,
+    "nativeGiftBoxUiAccepted": false,
+    "fullExFlowEnabled": false,
+    "giftListClaimAndReceivedHistoryImplemented": true,
+    "ownerTrustedOnly": true,
+    "claimsInventoryWalletHistoryAndReceiptsAtomic": true,
+    "partialFailuresRemainClaimable": true,
+    "signedFirstAndIndependentColdPassed": true,
+    "qaOnlyGiftFixtureNeverRestoredToPhone": true
+  },
+  "c111EditorRepair": {
+    "candidate": "C111r1",
+    "installed": true,
+    "fullGameAccepted": false,
+    "nativeUiAccepted": false,
+    "changes": [
+      "Restore original enabled/disabled button color and alpha, including repeated enable.",
+      "Release dismissed child selector listeners while preserving form re-selection.",
+      "Correct original tool labels during native localization refresh.",
+      "Resolve first taps from current original bag/individual item cells.",
+      "Preserve pre-commit individual snapshot for original before-to-after nature animation.",
+      "Render candidate subskills fully opaque/unlocked without changing real unlock levels."
+    ],
+    "tests": {
+      "ios": 253,
+      "iosSeconds": 72.364,
+      "sourceBackend": 1625,
+      "sourceBackendSeconds": 176.556,
+      "focusedEditor": 65
+    },
+    "packageBoundary": {
+      "qualifiedBackendExactlyUnchangedFrom": "C109r1",
+      "engineModules": 157,
+      "changedRuntimeSources": 1,
+      "sourceExWorkExcluded": true
+    },
+    "preservedUpdate": {
+      "freshStoppedFullBackup": true,
+      "allPairedAndNativeDataPreservedBeforeLaunch": true
+    },
+    "signedActualSaveCopy": {
+      "firstAndIndependentColdPassed": true,
+      "sourceUnchanged": true,
+      "remoteResourcesDenied": true,
+      "qaRestoredToPhone": false
+    },
+    "remainingNativeChecks": [
+      "Enabled button colors and first-frame names/icons in both paths.",
+      "Return/reselect with and without committing.",
+      "Original before/after nature animation.",
+      "Locked-slot candidate badge appearance."
+    ],
+    "mirrorState": "iPhone in use, then connection timeout",
+    "formalDeliveryMustDisableInternalViewportQA": true,
+    "liveRuntimeDiagnostics": {
+      "methodHooksBound": true,
+      "opens": 2,
+      "commits": 1,
+      "failures": 0,
+      "visualAcceptanceStillPending": true
+    }
+  },
+  "acceptanceScopeSelectionApplied": false
 }
