@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "candidate": "C184",
+  "candidate": "C186r5",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
-  "lastKnownPhoneCandidate": "C139r1",
-  "phoneAccessedThisRound": false,
+  "lastKnownPhoneCandidate": "C186r5",
+  "phoneAccessedThisRound": true,
   "fullOriginalGameplayVerified": false,
   "saveMenu": {
     "entries": [
@@ -22,7 +22,8 @@
     "objectiveCProductionSourceExecutedInFoundationHarness": true,
     "systemFilePickerSourceImplemented": true,
     "systemFilePickerNativeOperationQualified": false,
-    "nativeUnityRenderingQualified": false
+    "nativeUnityRenderingQualified": false,
+    "finalLiveBindingsMacQualified": true
   },
   "fileBridge": {
     "embeddedHostEntryImplemented": true,
@@ -67,7 +68,9 @@
     "deferredUnityCacheRegistrationMacVerified": true,
     "coldAdmissionDoesNotAllocateDomain": true,
     "manualSleepTypePortablePerWorldMacVerified": true,
-    "reviewedEventPreferencesPortableMacVerified": true
+    "reviewedEventPreferencesPortableMacVerified": true,
+    "developmentSaveExportGateEnabled": true,
+    "currentExportCopyPartners": 519
   },
   "maxSave": {
     "definitionApproved": true,
@@ -90,312 +93,20 @@
     "directDownloadEnabled": false
   },
   "tests": {
-    "fullBackend": {
+    "fullBackendReusedFromC181": {
       "passed": 2005,
       "seconds": 203.545
     },
     "fullIosMac": {
-      "passed": 458,
-      "seconds": 143.501
+      "passed": 472,
+      "seconds": 145.538,
+      "finalSource": true,
+      "resourceWarningsPresent": true
     },
-    "originalSaveMenu": {
-      "passed": 6,
-      "seconds": 2.074
-    },
-    "actualNativeFileCopy": {
-      "passed": 3,
-      "seconds": 0.685
-    },
-    "strictIosArm64LinkSources": 14,
-    "unsignedLinkOnly": true,
-    "sourcePins": 1156,
-    "researchAndStockFocused": {
+    "nativeSaveFocused": {
       "passed": 23,
-      "seconds": 5.274
-    },
-    "nativeCacheFocused": {
-      "passed": 13,
-      "seconds": 1.082
-    },
-    "atomicCacheDirectoryCasesIncluded": 7,
-    "cleanupDidNotIntroduceSkippedTests": true,
-    "typedStaticStringAndCachePathCases": 16,
-    "cachePathCasesIncluded": 7,
-    "packagedNativeCachePythonModulesVerified": true,
-    "nativePathContractAndExceptionExportsPinned": true,
-    "portablePreferenceBackendCases": 8,
-    "cachePreferenceCases": 2,
-    "originalPreferenceGetterTypes": 68,
-    "exBerryFocused": {
-      "passed": 93,
-      "seconds": 7.193
-    },
-    "originalIosBerryContract": {
-      "passed": 3,
-      "seconds": 2.312
-    },
-    "originalFavoriteBranchCases": 108,
-    "originalFloatArithmeticCases": 2916,
-    "originalNullableAreaCases": 24,
-    "exBerryColdWorlds": 6,
-    "exBerryNewBackendCases": 10,
-    "exResearchAndStorageFocused": {
-      "passed": 80,
-      "seconds": 6.887
-    },
-    "originalExMissionColumnContract": {
-      "passed": 2,
-      "seconds": 1.423
-    },
-    "originalExMissionPresenceCases": 32,
-    "exResearchNewBackendCases": 7,
-    "exMissionNewBackendCases": 6,
-    "exMissionsAndWeeklyFocused": {
-      "passed": 59,
-      "seconds": 3.804
-    },
-    "originalExRewardAndWeeklyContract": {
-      "passed": 5,
-      "seconds": 4.982
-    },
-    "exWeeklyNewBackendCases": 9,
-    "exAssignedMissionRewardNewBackendCases": 10,
-    "expertExitFocused": {
-      "passed": 44,
-      "seconds": 4.482
-    },
-    "shinyAndExitFocused": {
-      "passed": 34,
-      "seconds": 6.577
-    },
-    "originalTicketSelectionContract": {
-      "passed": 1,
-      "seconds": 1.42
-    },
-    "originalTicketSelectionModeInventoryCases": 16,
-    "actualRegisteredHttpExExitWorlds": 4,
-    "independentHttpWorldProcesses": 2,
-    "sourceExExitNewBackendCases": 7,
-    "newExpertShinyBackendCases": 7,
-    "conditionalRewardsFocused": {
-      "passed": 12,
-      "seconds": 1.71
-    },
-    "originalConditionalRewardContract": {
-      "passed": 2,
-      "seconds": 1.412
-    },
-    "originalConditionalMultiplierGetterCases": 12,
-    "originalConditionalCoinMathCases": 96,
-    "conditionalNewBackendCases": 12,
-    "preexistingResourceWarningsPresent": true,
-    "nativeBootstrapFocused": {
-      "passed": 19,
-      "seconds": 3.705
-    },
-    "currentHostStrictArm64LinkSources": 14,
-    "originalDomainGetterBranches": 2,
-    "originalRuntimeInitCounterCases": 3,
-    "realDlopenInitializerOrderFixture": true,
-    "manualWorldSaveFocused": {
-      "passed": 52,
-      "seconds": 3.804
-    },
-    "manualNativeChoiceFocused": {
-      "passed": 18,
-      "seconds": 1.586
-    },
-    "manualWorldNewBackendCases": 9,
-    "manualNativeNewCases": 4,
-    "manualRuntimeIndependentProcesses": 3,
-    "dynamicPreferenceBackendFocused": {
-      "passed": 15,
-      "seconds": 0.241
-    },
-    "dynamicPreferenceNativeCacheFocused": {
-      "passed": 26,
-      "seconds": 2.377
-    },
-    "originalDynamicPreferenceContract": {
-      "passed": 3,
-      "seconds": 1.502
-    },
-    "dynamicNewBackendCases": 7,
-    "dynamicNewIosCases": 5,
-    "nativeHostLinkReusedFromC164WithAllHostPinsUnchanged": true,
-    "unchangedHostSourceAndHeaderPins": 41,
-    "dynamicPreferenceIndependentProcesses": 3,
-    "originalDynamicKeyBoundaryCases": 28,
-    "fullSuitesReusedFromC165With1150UnchangedProjectPins": false,
-    "nativeConversionFocused": {
-      "passed": 26,
-      "seconds": 12.599
-    },
-    "originalRowCreatorFocused": {
-      "passed": 1,
-      "seconds": 58.09
-    },
-    "originalCreatorProgramCases": 94,
-    "originalScalarRowHelperCases": 31,
-    "currentConversionWorkSourcePins": 8,
-    "nativeKvAndTableRowsFocused": {
-      "passed": 22,
-      "seconds": 20.559
-    },
-    "originalKvWritersFocused": {
-      "passed": 3,
-      "seconds": 1.564
-    },
-    "originalKvWriterCases": 15,
-    "currentKvWorkSourcePins": 4,
-    "nativeArrayRelationsFocused": {
-      "passed": 10,
-      "seconds": 10.186
-    },
-    "nativeConversionRegression": {
-      "passed": 44,
-      "seconds": 46.504
-    },
-    "originalRelationQueryFilterCases": 12,
-    "originalRelationLoaderCases": 9,
-    "currentRelationWorkSourcePins": 3,
-    "nativeStructuredRelationsFocused": {
-      "passed": 12,
-      "seconds": 15.75
-    },
-    "nativeRawConverterExplicitCases": 13,
-    "originalAchievementCreatorCases": 5,
-    "currentStructuredWorkSourcePins": 3,
-    "nativeSnapshotFocused": {
-      "passed": 16,
-      "seconds": 30.888
-    },
-    "currentSnapshotWorkSourcePins": 4,
-    "nativeHistoryFocused": {
-      "passed": 13,
-      "seconds": 46.741
-    },
-    "currentHistoryWorkSourcePins": 5,
-    "originalCatalogueForwardSpeciesCases": 249,
-    "nativeSleepMedalFocused": {
-      "passed": 15,
-      "seconds": 41.06
-    },
-    "currentSleepWorkSourcePins": 4,
-    "nativeSleepAggregateFocused": {
-      "passed": 9,
-      "seconds": 42.917
-    },
-    "currentAggregateWorkSourcePins": 2,
-    "nativeSleepPhotoFocused": {
-      "passed": 12,
-      "seconds": 62.592
-    },
-    "nativeSleepMediaFocused": {
-      "passed": 6,
-      "seconds": 0.525
-    },
-    "atomicPhotoWriterFocused": {
-      "passed": 14,
-      "seconds": 1.239
-    },
-    "currentPhotoMediaWorkSourcePins": 5,
-    "currentSourcePins": 1156,
-    "changedProjectSourceFiles": [
-      "ios-runtime/test_research_team_power_contract.py",
-      "local-service/event_calendar.py",
-      "local-service/research_event_rules.py",
-      "local-service/research_protocol.py",
-      "local-service/research_team_power.py",
-      "local-service/test_research_team_power.py"
-    ],
-    "fullSuitesReusedFromC174With1150UnchangedProjectPins": false,
-    "nativePickupFocused": {
-      "passed": 16,
-      "seconds": 26.224
-    },
-    "currentPickupWorkSourcePins": 4,
-    "changedProjectSourceFilesThisRound": [],
-    "nativeRootsFocused": {
-      "passed": 16,
-      "seconds": 16.907
-    },
-    "currentRootWorkSourcePins": 5,
-    "worldPairFocused": {
-      "passed": 13,
-      "seconds": 2.148
-    },
-    "currentPairWorkSourcePins": 6,
-    "nativeCoordinatorFocused": {
-      "passed": 8,
-      "seconds": 12.361
-    },
-    "currentCoordinatorWorkSourcePins": 3,
-    "unchangedProductSourceFiles": 1156,
-    "priorC174FullBaseline": {
-      "productSourcePins": 1150,
-      "fullBackend": {
-        "passed": 1978,
-        "seconds": 200.773
-      },
-      "fullIosMac": {
-        "passed": 456,
-        "seconds": 142.3
-      },
-      "changedProjectSourceFiles": [
-        "local-service/research_protocol.py",
-        "local-service/sleep_photo_store.py",
-        "local-service/test_sleep_photo_store.py"
-      ]
-    },
-    "teamPowerFocused": {
-      "passed": 13,
-      "seconds": 2.557
-    },
-    "teamPowerNewBackendCases": 11,
-    "teamPowerNewIosCases": 2,
-    "currentTeamWorkSourcePins": 2,
-    "actualStoppedPairThreeColdBootsOnCurrentProduct": true,
-    "priorC177EventCalendarAndRewardsFocused": {
-      "passed": 66,
-      "seconds": 7.417
-    },
-    "priorC175EventRegression": {
-      "passed": 66,
-      "seconds": 7.548
-    },
-    "fullSuitesReusedFromC179With1153UnchangedProjectPins": false,
-    "nativeDefaultsFocused": {
-      "passed": 11,
-      "seconds": 11.281
-    },
-    "nativeSparseSleepFocused": {
-      "passed": 3,
-      "seconds": 20.765
-    },
-    "currentDefaultsWorkSourcePins": 6,
-    "photoSaveMigrationFocused": {
-      "passed": 52,
-      "seconds": 3.332
-    },
-    "currentPhotoMigrationWorkSourcePins": 3,
-    "actualLegacyPhotoColdHttpBoots": 3,
-    "fullSuitesReusedFromC181With1156UnchangedProjectPins": true,
-    "nestedFormatterGraphFocused": {
-      "passed": 18,
-      "seconds": 14.37
-    },
-    "nativeJsonGraphWorkSourcePins": 5,
-    "nativePartitionFocused": {
-      "passed": 11,
-      "seconds": 15.176
-    },
-    "nativePartitionWorkSourcePins": 5,
-    "nativeRelatedFocused": {
-      "passed": 12,
-      "seconds": 29.316
-    },
-    "nativeRelatedWorkSourcePins": 4
+      "seconds": 3.034
+    }
   },
   "acceptance": {
     "cases": 273,
@@ -448,7 +159,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C184",
+    "latestMacCandidate": "C186",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -516,7 +227,16 @@
     "legacyPhotoSelectionStagedRepairMacVerified": true,
     "nativeNestedFormatterGraphMacPrepared": true,
     "nativeEightPartitionSqliteRoundtripMacVerified": true,
-    "nativeMainProfileRelatedSqliteMacVerified": true
+    "nativeMainProfileRelatedSqliteMacVerified": true,
+    "developmentValidation": {
+      "candidate": "C186r5",
+      "installedOnOwnedPhone": true,
+      "newDevelopmentIpaBuilt": true,
+      "exportMacQualified": true,
+      "exportDeviceAccepted": false,
+      "nativeImportEnabled": false,
+      "productionReleaseBuilt": false
+    }
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -533,10 +253,11 @@
   ],
   "privacy": {
     "officialAppLaunchedOrWritten": false,
-    "iphoneOrHealthSamplesAccessed": false,
+    "iphoneOrHealthSamplesAccessed": true,
     "personalSaveUploaded": false,
     "originalGameCodeAssetsCredentialsOrIpaPublished": false,
-    "sanitizedProgressOnly": true
+    "sanitizedProgressOnly": true,
+    "accessScope": "owned-independent-app-backup-and-debugging-only"
   },
   "baseline": {
     "schemaVersion": 1,
@@ -3006,5 +2727,15 @@
       "seconds": 29.316
     },
     "qualificationSeconds": 4.529420708073303
-  }
+  },
+  "sourcePins": 1159,
+  "sourceFilesChanged": 6,
+  "sourceFilesAdded": 3,
+  "developmentOnly": true,
+  "exactPackagedExportMacVerified": true,
+  "iphoneSaveMenuObserved": false,
+  "iphoneExportFilePickerObserved": false,
+  "iphoneExportLocalFileSaved": false,
+  "pauseRequestedAfterInstallation": true,
+  "report": "progress/C186-export-device-20261207.md"
 }
