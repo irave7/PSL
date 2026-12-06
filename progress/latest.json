@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C166",
+  "candidate": "C167",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -236,7 +236,21 @@
     },
     "originalCreatorProgramCases": 94,
     "originalScalarRowHelperCases": 31,
-    "currentConversionWorkSourcePins": 8
+    "currentConversionWorkSourcePins": 8,
+    "nativeKvAndTableRowsFocused": {
+      "passed": 22,
+      "seconds": 20.559
+    },
+    "originalKvWritersFocused": {
+      "passed": 3,
+      "seconds": 1.564
+    },
+    "originalKvWriterCases": 15,
+    "eventCalendarAndRewardsFocused": {
+      "passed": 38,
+      "seconds": 2.882
+    },
+    "currentKvWorkSourcePins": 4
   },
   "acceptance": {
     "cases": 273,
@@ -289,7 +303,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C166",
+    "latestMacCandidate": "C167",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -336,7 +350,8 @@
     "reviewedEventPreferencesPortableMacVerified": true,
     "oldImportedMissingPreferencesUseDefaultsMacVerified": true,
     "nativeTableBaseConversionMacPrepared": true,
-    "originalCompleteWorldConversionQualified": false
+    "originalCompleteWorldConversionQualified": false,
+    "nativeMainProfileKvMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -916,6 +931,39 @@
       "candyFirstResearchOnly": true,
       "shardsBothResearches": true,
       "otherConditionalFamiliesQualified": false
+    },
+    "latestOfficialReview": {
+      "date": "2026-12-07",
+      "goodSleepDayAnnouncementNumber": 40,
+      "newMoonDayAnnouncementNumber": 20,
+      "goodSleepFullMoonWeekdayMultipliers": {
+        "monday": 4,
+        "tuesday": 3,
+        "wednesday": 2.5,
+        "other": 2
+      },
+      "goodSleepAdjacentDayMultiplier": 1.5,
+      "goodSleepPokemonExpMultipliers": {
+        "fullMoon": 3,
+        "adjacentDays": 2
+      },
+      "goodSleepPointBonusOnceDaily": {
+        "fullMoon": 1000,
+        "adjacentDays": 500
+      },
+      "newMoonLowerFullnessOnlyFirstSnack": true,
+      "specialMythicalEncounterFirstResearchOnly": true,
+      "mythicalEncounterAddsOneVisitor": true,
+      "specialEncounterAddsThreeFriendshipPoints": true,
+      "mythicalPityMustPersist": true,
+      "sameKindUsesLargestEffect": true,
+      "incenseStacksWithGoodSleep": true,
+      "sleepStartFrameOwnsBonuses": true,
+      "officialGoodSleepAndNewMoonFullyQualified": false,
+      "macRegression": {
+        "passed": 38,
+        "seconds": 2.882
+      }
     }
   },
   "conditionalResearchRewards": {
@@ -1119,5 +1167,52 @@
     "worldCreated": false,
     "phoneAccessed": false,
     "nativeImportUiEnabled": false
+  },
+  "nativeKvConversion": {
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "trustedContractFromPinnedOriginalCode": true,
+    "archiveSuppliedMappingsAccepted": false,
+    "originalMainSyncKeys": 86,
+    "originalProfileSyncKeys": 29,
+    "originalGettersExecuted": true,
+    "originalTypedWriterCases": 15,
+    "originalSqlColumnsAndBindTypesVerified": true,
+    "originalExecutionLeaves": [
+      "metadata",
+      "gc",
+      "terminal-kv-write-recording",
+      "related-db-singleton-lookup",
+      "related-db-readiness",
+      "related-table-sync-recording"
+    ],
+    "originalWriterExecutionLeaves": [
+      "metadata",
+      "gc",
+      "prepared-cursor",
+      "SQLite-bind-call-observer",
+      "SQLite-error-check",
+      "SQLite-execute",
+      "cursor-reset"
+    ],
+    "independentMainRelatedTables": 3,
+    "mainNonKvLeafPathsStillRequired": 24,
+    "sourceMainRows": 59,
+    "sourceProfileRows": 21,
+    "convertedProgressRows": 70,
+    "identityOrDeviceRowsExcluded": 9,
+    "nativeVersionMetadataRows": 1,
+    "absentKeysNeverFilledWithDefaults": true,
+    "credentialsReturnedOrPublished": false,
+    "allSourceRowsAccounted": true,
+    "sourceImmutable": true,
+    "originalAccountProven": false,
+    "originalAccountDbDecrypted": false,
+    "entireUdSectionAssembled": false,
+    "completeGameWorldConverted": false,
+    "conversionShippedInApp": false,
+    "nativeImportUiEnabled": false,
+    "phoneAccessed": false,
+    "worldCreated": false
   }
 }
