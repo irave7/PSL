@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "candidate": "C117r1",
+  "candidate": "C119r2",
   "installed": true,
   "fullGameAccepted": false,
   "tests": {
@@ -52,17 +52,15 @@
     "candidate": "C105r1"
   },
   "acceptanceCases": {
-    "total": 246,
-    "pending": 133,
-    "partial": 113
+    "total": 251,
+    "pending": 136,
+    "partial": 115
   },
   "remaining": [
-    "C115 已更新，修正原版開窗動畫完成被誤判關閉，並固定兩種道具短描述；新版選取、綠色OK、動效與文字穩定仍待實機，鏡像能顯示但自動點按回報 noWindowsAvailable。",
-    "薰香實際研究消耗需下一個自然可研究日補真機；今天兩次已用完。",
-    "兩位既有隊員58樹果、13食材、進食提交與最終冷啟動已逐筆通過；實際技能發動仍待。",
-    "EX完整入場、旅行、料理、研究、任務及週結算尚未完成；C107尚未安裝。",
-    "自然跨日通知、新月卡莎布蕾點數、照片橫向手勢及泛型動效例外仍待。",
-    "正式交付前需關閉內部畫面定位旗標；完整246情境未整體驗收。"
+    "C119r3就寢時間修復尚未安裝真機；實際健康睡眠結算、研究、月卡莎布蕾4點與重啟仍待。",
+    "虛擬Plus連接、原版設定、滿級睡帽皮幫忙仍待實作。",
+    "公告與活動完整同步、官方存檔唯讀複製仍待。",
+    "EX完整玩法、其他未驗情境及正式統一回歸仍待；內部畫面旗標交付前須關閉。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -77,15 +75,17 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C117r1-native-mint-result-and-cold-save-verified-description-visual-partial",
+  "sourceWorkStage": "C119r3-Mac-qualified-bedtime-fix-not-installed",
   "latestMacRegression": {
-    "ios": 262,
-    "iosSeconds": 80.758,
-    "nativeEditorState": 45,
-    "nativeEditorStateSeconds": 2.901,
-    "originalOpeningCompletion": 1,
-    "qualifiedUnchangedBackendEditorTests": 82,
-    "backendExactlyRetainedFrom": "C109r1"
+    "sourceBackend": 1664,
+    "sourceBackendSeconds": 181.436,
+    "ios": 271,
+    "iosSeconds": 82.774,
+    "exactSignedHealthAndBedtime": 16,
+    "originalNativeHealthAndBedtime": 5,
+    "originalPlusContracts": 4,
+    "exactSignedCurrentSaveFirstAndCold": true,
+    "bedtimeOriginalHttpFirstAndCold": true
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -105,16 +105,15 @@
     "newExModuleNotInInstalledRuntime": true
   },
   "newCandidateBuilt": true,
-  "newCandidateInstalled": true,
+  "newCandidateInstalled": false,
   "exGameplayAccepted": false,
   "signedPackage": {
-    "candidate": "C115r1",
-    "bytes": 137403461,
-    "sha256": "2a1bc11d10180443caed74ef307d8395a3c5e4bb8e11c8a7331a1688dbc47231",
+    "candidate": "C119r3",
+    "bytes": 137409885,
+    "sha256": "22e1ca12a602a1f0139b9d63abe3ee514e254fedcab30d7bd97f88f0e416b3d0",
+    "engineModules": 160,
     "strictAuditPassed": true,
-    "engineModules": 157,
-    "unqualifiedExWorkExcluded": true,
-    "installed": true
+    "installed": false
   },
   "fix": {
     "nativeMewExecutionSkillOwnsEventProfile": true,
@@ -139,8 +138,8 @@
     "qaRestoredToPhone": false
   },
   "revision": 1,
-  "installedCandidate": "C117r1",
-  "preparedCandidate": "C107r1",
+  "installedCandidate": "C119r2",
+  "preparedCandidate": "C119r3",
   "c107ExHelping": {
     "schemaVersion": 1,
     "date": "2026-12-06",
@@ -736,5 +735,71 @@
       "noRepeatedCommitOrRefill": true,
       "restoredToPhone": false
     }
+  },
+  "c119HealthAndBedtime": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "installedCandidate": "C119r2",
+    "preparedCandidate": "C119r3",
+    "newCandidateInstalled": false,
+    "fullGameAccepted": false,
+    "originalMintMarkUserAccepted": true,
+    "premiumRecordedSleepPointTypeFixed": true,
+    "healthMenuActuallyVisible": true,
+    "nativeHealthLinkDurablyRecorded": true,
+    "historicalHealthSleepAllowedWithinOriginalLookback": true,
+    "actualHealthSleepSettlementVerified": false,
+    "bedtime": {
+      "error": "000002",
+      "cause": "missing-original-local-operation",
+      "localOperationImplemented": true,
+      "atomicSave": true,
+      "retryAndColdVerified": true,
+      "nativePhoneVerificationPending": true
+    },
+    "tests": {
+      "sourceBackend": 1664,
+      "sourceBackendSeconds": 181.436,
+      "ios": 271,
+      "iosSeconds": 82.774,
+      "exactSignedHealthAndBedtime": 16,
+      "originalNativeHealthAndBedtime": 5,
+      "originalPlusContracts": 4,
+      "exactSignedCurrentSaveFirstAndCold": true,
+      "bedtimeOriginalHttpFirstAndCold": true
+    },
+    "package": {
+      "candidate": "C119r3",
+      "bytes": 137409885,
+      "sha256": "22e1ca12a602a1f0139b9d63abe3ee514e254fedcab30d7bd97f88f0e416b3d0",
+      "engineModules": 160,
+      "strictAuditPassed": true,
+      "installed": false
+    },
+    "virtualPlus": {
+      "implemented": false,
+      "maxLevel": 20,
+      "requiredHours": 2500,
+      "voiceSlots": 45,
+      "nativeContractInspected": true,
+      "nativeSettingsAndHelpingNotAccepted": true
+    },
+    "originalSaveCopy": {
+      "readOnlyPreparation": true,
+      "converted": false,
+      "imported": false
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "pending": 136,
+      "partial": 115
+    },
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
+      "healthSamplesSavesAssetsSourceCredentialsAndBinariesPublished": false,
+      "qaRestoredToPhone": false,
+      "deviceClockChanged": false
+    },
+    "formalDeliveryMustDisableInternalViewportQA": true
   }
 }
