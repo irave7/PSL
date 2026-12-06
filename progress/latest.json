@@ -5218,11 +5218,13 @@
     "latestMacRegression": {
       "backend": {
         "passed": 1752,
-        "seconds": 187.346
+        "seconds": 187.346,
+        "qualificationStage": "C136",
+        "sourceUnchanged": true
       },
       "iosFull": {
-        "passed": 355,
-        "seconds": 108.877
+        "passed": 361,
+        "seconds": 111.354
       },
       "additionalPlusNativeContracts": 2,
       "plusContractFile": {
@@ -5237,13 +5239,13 @@
         "passed": 18,
         "seconds": 2.294
       },
-      "candidate": "source-C136-not-installed",
+      "candidate": "source-C137-not-installed",
       "plusConnection": {
         "passed": 9,
         "seconds": 2.318
       },
       "plusDispatch": {
-        "passed": 4
+        "passed": 6
       },
       "specialHelper": {
         "passed": 15,
@@ -5259,6 +5261,18 @@
       "gppGame": {
         "passed": 18,
         "includesRealHttp": 2
+      },
+      "plusIdentityConnection": {
+        "passed": 13,
+        "includedInIosFull": true
+      },
+      "focusedNativePlus": {
+        "passed": 65,
+        "seconds": 19.164
+      },
+      "plusIdentityRealHttp": {
+        "passed": 2,
+        "includedInIosFull": true
       }
     },
     "c135SpecialHelpAndBattery": {
@@ -5352,7 +5366,7 @@
         "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
       }
     },
-    "sourceWorkStage": "C136 original GPP game API and atomic GO bonus qualified on Mac; runtime feature remains disabled and phone stays C130r2",
+    "sourceWorkStage": "C137 original native pairing-code and value-signature callbacks qualified on Mac; complete Plus runtime remains disabled and phone stays C130r2",
     "c136GppGameApi": {
       "schemaVersion": 1,
       "date": "2026-12-06",
@@ -5438,14 +5452,100 @@
       }
     },
     "remaining": [
-      "Plus 配對、設定回報及 GO 獎勵 API 已在 Mac 接入；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
+      "Plus 本機配對、設定、電量、識別回呼及 GPP 遊戲 API 已分別通過 Mac 核驗；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
       "睡帽皮幫忙帳本已通過 Mac 測試；正式抽選權重尚待核實，未以合成權重啟用手機。",
       "原版帳號 DB 仍缺匹配解密材料；完整存檔轉換未完成。",
       "新捕獲初始等級仍固定 1，當前原版完整抽選規則尚待核實。",
       "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
-    ]
+    ],
+    "c137NativePlusIdentity": {
+      "schemaVersion": 1,
+      "date": "2026-12-06",
+      "stage": "C137-native-plus-identity-commands-mac",
+      "installedCandidate": "C130r2",
+      "displayName": "Parallel Sleep",
+      "phoneAccessed": false,
+      "newIpaBuilt": false,
+      "fullGameAccepted": false,
+      "identityCommands": {
+        "originalPairingCodeAndSignatureCallbacks": true,
+        "samePrivateVirtualDeviceOwner": true,
+        "originalInt32AndValueTypeDelegateAbi": true,
+        "actualOriginalStructConstructorExecuted": true,
+        "constructorParameterOrderVerified": true,
+        "cacheAndConnectionBeforeCallback": true,
+        "noRealPeripheralIdentityAccessed": true,
+        "lateRepliesCancelled": true,
+        "errorThenRetrySameAdapterPassed": true,
+        "nativeAndServiceColdRestartPassed": true,
+        "worldAndHealthLinkPreserved": true,
+        "nativeUiAccepted": false
+      },
+      "dispatch": {
+        "pinnedEntries": 15,
+        "presignExecutableChangesOnly": true,
+        "runtimeRegistrationDataOnly": true,
+        "originalAwakePreserved": true,
+        "controllerBindingDoesNotDependOnArrayIndex": true,
+        "enabledInCurrentBuilder": false
+      },
+      "tests": {
+        "iosFull": 361,
+        "iosFullSeconds": 111.354,
+        "focusedPlus": 65,
+        "focusedPlusSeconds": 19.164,
+        "nativeDispatchFile": 6,
+        "nativeDispatchSeconds": 5.435,
+        "newRealIdentityHttp": 2,
+        "backendSourceChanged": false,
+        "retainedBackendQualification": {
+          "stage": "C136",
+          "passed": 1752,
+          "seconds": 187.346,
+          "unchangedLocalServiceFiles": 351
+        },
+        "unityUiAccepted": false
+      },
+      "build": {
+        "iPhoneOsArm64Linked": true,
+        "nativeModules": 6,
+        "compilerDiagnosticsBytes": 0,
+        "allCompiledAndProjectSourceHashesRechecked": true,
+        "projectSourceManifestFiles": 1080,
+        "signed": false,
+        "installed": false,
+        "gameBootstrapChanged": false
+      },
+      "originalCopy": {
+        "matchingAccountKeyObtained": false,
+        "gameWorldConverted": false,
+        "phoneSaveSwitched": false
+      },
+      "captureLevels": {
+        "originalCurrentCompleteMappingVerified": false,
+        "repairEnabled": false,
+        "existingVisitorsAndPartnersUnchanged": true
+      },
+      "acceptanceCases": {
+        "total": 251,
+        "partial": 115,
+        "pending": 136
+      },
+      "remaining": [
+        "Plus 本機配對、設定、電量、識別回呼及 GPP 遊戲 API 已分別通過 Mac 核驗；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
+        "睡帽皮幫忙帳本已通過 Mac 測試；正式抽選權重尚待核實，未以合成權重啟用手機。",
+        "原版帳號 DB 仍缺匹配解密材料；完整存檔轉換未完成。",
+        "新捕獲初始等級仍固定 1，當前原版完整抽選規則尚待核實。",
+        "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
+      ],
+      "privacy": {
+        "officialAppLaunchedOrWritten": false,
+        "healthSamplesRead": false,
+        "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
+      }
+    }
   },
-  "next": "Continue Mac-only remaining virtual Plus commands and original UI integration; keep production owner disabled until its complete gate is qualified. Original account DB conversion and exact capture-level rules remain unresolved; preserve phone C130r2 and working Health research. Reconnect phone only for coordinated device qualification.",
+  "next": "Continue Mac-only remaining Plus device commands and complete gameplay gaps, including native Plus UI, original save conversion, capture-level rules and notices/events. Keep production Plus owner disabled until full gate qualifies; preserve installed C130r2 and its working Health research.",
   "onlineResources": {
     "platform": "android",
     "resourceRelease": "android-resources-3.10.0-c44-v1",
@@ -5552,11 +5652,11 @@
       "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
     }
   },
-  "sourceWorkStage": "C136 original GPP game API and atomic GO bonus qualified on Mac; runtime feature remains disabled and phone stays C130r2",
+  "sourceWorkStage": "C137 original native pairing-code and value-signature callbacks qualified on Mac; complete Plus runtime remains disabled and phone stays C130r2",
   "installedCandidate": "C130r2",
   "displayName": "Parallel Sleep",
   "remaining": [
-    "Plus 配對、設定回報及 GO 獎勵 API 已在 Mac 接入；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
+    "Plus 本機配對、設定、電量、識別回呼及 GPP 遊戲 API 已分別通過 Mac 核驗；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
     "睡帽皮幫忙帳本已通過 Mac 測試；正式抽選權重尚待核實，未以合成權重啟用手機。",
     "原版帳號 DB 仍缺匹配解密材料；完整存檔轉換未完成。",
     "新捕獲初始等級仍固定 1，當前原版完整抽選規則尚待核實。",
@@ -5565,11 +5665,13 @@
   "latestMacRegression": {
     "backend": {
       "passed": 1752,
-      "seconds": 187.346
+      "seconds": 187.346,
+      "qualificationStage": "C136",
+      "sourceUnchanged": true
     },
     "iosFull": {
-      "passed": 355,
-      "seconds": 108.877
+      "passed": 361,
+      "seconds": 111.354
     },
     "additionalPlusNativeContracts": 2,
     "plusContractFile": {
@@ -5584,13 +5686,13 @@
       "passed": 18,
       "seconds": 2.294
     },
-    "candidate": "source-C136-not-installed",
+    "candidate": "source-C137-not-installed",
     "plusConnection": {
       "passed": 9,
       "seconds": 2.318
     },
     "plusDispatch": {
-      "passed": 4
+      "passed": 6
     },
     "specialHelper": {
       "passed": 15,
@@ -5606,6 +5708,18 @@
     "gppGame": {
       "passed": 18,
       "includesRealHttp": 2
+    },
+    "plusIdentityConnection": {
+      "passed": 13,
+      "includedInIosFull": true
+    },
+    "focusedNativePlus": {
+      "passed": 65,
+      "seconds": 19.164
+    },
+    "plusIdentityRealHttp": {
+      "passed": 2,
+      "includedInIosFull": true
     }
   },
   "c135SpecialHelpAndBattery": {
@@ -5772,6 +5886,92 @@
     },
     "remaining": [
       "Plus 配對、設定回報及 GO 獎勵 API 已在 Mac 接入；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
+      "睡帽皮幫忙帳本已通過 Mac 測試；正式抽選權重尚待核實，未以合成權重啟用手機。",
+      "原版帳號 DB 仍缺匹配解密材料；完整存檔轉換未完成。",
+      "新捕獲初始等級仍固定 1，當前原版完整抽選規則尚待核實。",
+      "公告、活動及完整遊玩驗收未完成；真人社群暫緩。"
+    ],
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
+      "healthSamplesRead": false,
+      "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
+    }
+  },
+  "c137NativePlusIdentity": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "stage": "C137-native-plus-identity-commands-mac",
+    "installedCandidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "phoneAccessed": false,
+    "newIpaBuilt": false,
+    "fullGameAccepted": false,
+    "identityCommands": {
+      "originalPairingCodeAndSignatureCallbacks": true,
+      "samePrivateVirtualDeviceOwner": true,
+      "originalInt32AndValueTypeDelegateAbi": true,
+      "actualOriginalStructConstructorExecuted": true,
+      "constructorParameterOrderVerified": true,
+      "cacheAndConnectionBeforeCallback": true,
+      "noRealPeripheralIdentityAccessed": true,
+      "lateRepliesCancelled": true,
+      "errorThenRetrySameAdapterPassed": true,
+      "nativeAndServiceColdRestartPassed": true,
+      "worldAndHealthLinkPreserved": true,
+      "nativeUiAccepted": false
+    },
+    "dispatch": {
+      "pinnedEntries": 15,
+      "presignExecutableChangesOnly": true,
+      "runtimeRegistrationDataOnly": true,
+      "originalAwakePreserved": true,
+      "controllerBindingDoesNotDependOnArrayIndex": true,
+      "enabledInCurrentBuilder": false
+    },
+    "tests": {
+      "iosFull": 361,
+      "iosFullSeconds": 111.354,
+      "focusedPlus": 65,
+      "focusedPlusSeconds": 19.164,
+      "nativeDispatchFile": 6,
+      "nativeDispatchSeconds": 5.435,
+      "newRealIdentityHttp": 2,
+      "backendSourceChanged": false,
+      "retainedBackendQualification": {
+        "stage": "C136",
+        "passed": 1752,
+        "seconds": 187.346,
+        "unchangedLocalServiceFiles": 351
+      },
+      "unityUiAccepted": false
+    },
+    "build": {
+      "iPhoneOsArm64Linked": true,
+      "nativeModules": 6,
+      "compilerDiagnosticsBytes": 0,
+      "allCompiledAndProjectSourceHashesRechecked": true,
+      "projectSourceManifestFiles": 1080,
+      "signed": false,
+      "installed": false,
+      "gameBootstrapChanged": false
+    },
+    "originalCopy": {
+      "matchingAccountKeyObtained": false,
+      "gameWorldConverted": false,
+      "phoneSaveSwitched": false
+    },
+    "captureLevels": {
+      "originalCurrentCompleteMappingVerified": false,
+      "repairEnabled": false,
+      "existingVisitorsAndPartnersUnchanged": true
+    },
+    "acceptanceCases": {
+      "total": 251,
+      "partial": 115,
+      "pending": 136
+    },
+    "remaining": [
+      "Plus 本機配對、設定、電量、識別回呼及 GPP 遊戲 API 已分別通過 Mac 核驗；其他裝置指令、語音與完整原版 UI 仍待核驗，尚未啟用新 owner。",
       "睡帽皮幫忙帳本已通過 Mac 測試；正式抽選權重尚待核實，未以合成權重啟用手機。",
       "原版帳號 DB 仍缺匹配解密材料；完整存檔轉換未完成。",
       "新捕獲初始等級仍固定 1，當前原版完整抽選規則尚待核實。",
