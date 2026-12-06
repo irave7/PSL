@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C155",
+  "candidate": "C156",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -58,7 +58,11 @@
     "currentSourcePairedExportImportAndBackupReverified": true,
     "coldCacheStageAndNativeAuthIdentityMacVerified": true,
     "nativeCacheResourcesPreserved": true,
-    "secondColdProcessDoesNotResetNativeCaches": true
+    "secondColdProcessDoesNotResetNativeCaches": true,
+    "atomicDirectoryRouteReturnedByCurrentBoot": true,
+    "nativeHostConsumesCurrentBootRouteOnly": true,
+    "ordinaryLegacyWorldHasExplicitRoute": true,
+    "importedOrTemplateWorldRequiresDirectoryRoute": true
   },
   "maxSave": {
     "definitionApproved": true,
@@ -86,8 +90,8 @@
       "seconds": 196.319
     },
     "fullIosMac": {
-      "passed": 413,
-      "seconds": 127.465
+      "passed": 421,
+      "seconds": 126.089
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -97,9 +101,9 @@
       "passed": 3,
       "seconds": 0.685
     },
-    "strictIosArm64LinkSources": 13,
+    "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1120,
+    "sourcePins": 1123,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -108,10 +112,13 @@
       "passed": 13,
       "seconds": 1.082
     },
-    "backendReusedFromC153WithUnchangedLocalServiceSourceHashes": true,
     "atomicCacheDirectoryCasesIncluded": 7,
     "cleanupDidNotIntroduceSkippedTests": true,
-    "nativeStrictLinkReusedWith13UnchangedHostSourcePins": true
+    "backendReusedFromC155WithUnchangedLocalServiceSourceHashes": true,
+    "typedStaticStringAndCachePathCases": 16,
+    "cachePathCasesIncluded": 7,
+    "packagedNativeCachePythonModulesVerified": true,
+    "nativePathContractAndExceptionExportsPinned": true
   },
   "acceptance": {
     "cases": 265,
@@ -164,7 +171,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C155",
+    "latestMacCandidate": "C156",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -186,7 +193,8 @@
     "nativeFailurePreventsUnityOpeningPartialCacheQualified": false,
     "completePortablePreferencesQualified": false,
     "atomicNativeCacheDirectoryMacVerified": true,
-    "nativeDataManagerPathAdapterImplemented": false
+    "nativeDataManagerPathAdapterImplemented": true,
+    "nativeCacheRouteHostAndRuntimeMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -326,9 +334,7 @@
     "localIdentityMatchesAuthAndSelectedSave": true,
     "archiveNativeFileBridgeStillDisabled": true,
     "atomicPreparedManifest": true,
-    "coldMultiFileInstallJournalImplemented": true,
-    "interruptedInstallReplayMacVerified": true,
-    "finalBindingCleanupFailureDoesNotReplayOverNewWrites": true,
+    "obsoleteMultiFilePrototypeNotUsedByRuntime": true,
     "kernelStorageLeaseRequired": true,
     "coldManagedDomainGateSourceExecuted": true,
     "nativeStageRuntimeIntegratedAsDisabledOptIn": true,
@@ -350,11 +356,21 @@
     "oldMultiFilePrototypeMigrationRefused": true,
     "nativePathContractFieldsVerified": 8,
     "originalSqliteCtorPathCombineVerified": true,
-    "nativePathAdapterImplemented": false,
-    "productionRuntimeUsesDirectorySelection": false,
+    "nativePathAdapterImplemented": true,
+    "productionRuntimeUsesDirectorySelection": true,
     "nativeFailureBeforeDatabaseOpenQualified": false,
     "portablePreferencesQualified": false,
-    "nativeUiQualified": false
+    "nativeUiQualified": false,
+    "productionBuildFlag": false,
+    "currentBootRouteRequiredByHost": true,
+    "mainAndBackupStaticFields": 8,
+    "sourceExecutedWithTypedIl2cppLeaves": true,
+    "explicitLegacyKeepsOriginalNames": true,
+    "unsafeOrMissingCacheRouteRejected": true,
+    "staticStringPointerAndReadbackVerified": true,
+    "stalePersistedReadyStateNotReused": true,
+    "initializerFailureBranchMacExecuted": true,
+    "nativeClassInitializationRuntimeVerified": false
   },
   "cleanup": {
     "schemaVersion": 1,
