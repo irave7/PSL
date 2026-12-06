@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C164",
+  "candidate": "C165",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -65,7 +65,8 @@
     "importedOrTemplateWorldRequiresDirectoryRoute": true,
     "deferredUnityCacheRegistrationMacVerified": true,
     "coldAdmissionDoesNotAllocateDomain": true,
-    "manualSleepTypePortablePerWorldMacVerified": true
+    "manualSleepTypePortablePerWorldMacVerified": true,
+    "reviewedEventPreferencesPortableMacVerified": true
   },
   "maxSave": {
     "definitionApproved": true,
@@ -89,12 +90,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1970,
-      "seconds": 202.055
+      "passed": 1977,
+      "seconds": 200.875
     },
     "fullIosMac": {
-      "passed": 451,
-      "seconds": 139.253
+      "passed": 456,
+      "seconds": 142.317
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -106,7 +107,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1148,
+    "sourcePins": 1150,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -206,7 +207,24 @@
     "manualWorldNewBackendCases": 9,
     "manualNativeNewCases": 4,
     "manualRuntimeIndependentProcesses": 3,
-    "nativeHostLinkRebuiltFromCurrentC164Sources": true
+    "dynamicPreferenceBackendFocused": {
+      "passed": 15,
+      "seconds": 0.241
+    },
+    "dynamicPreferenceNativeCacheFocused": {
+      "passed": 26,
+      "seconds": 2.377
+    },
+    "originalDynamicPreferenceContract": {
+      "passed": 3,
+      "seconds": 1.502
+    },
+    "dynamicNewBackendCases": 7,
+    "dynamicNewIosCases": 5,
+    "nativeHostLinkReusedFromC164WithAllHostPinsUnchanged": true,
+    "unchangedHostSourceAndHeaderPins": 41,
+    "dynamicPreferenceIndependentProcesses": 3,
+    "originalDynamicKeyBoundaryCases": 28
   },
   "acceptance": {
     "cases": 273,
@@ -259,7 +277,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C164",
+    "latestMacCandidate": "C165",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -302,7 +320,9 @@
     "preMainAdmissionFailureMacVerified": true,
     "deferredUnityCacheRegistrationMacVerified": true,
     "nativeColdPredicateSideEffectsRemoved": true,
-    "manualSleepTypePortablePerWorldMacVerified": true
+    "manualSleepTypePortablePerWorldMacVerified": true,
+    "reviewedEventPreferencesPortableMacVerified": true,
+    "oldImportedMissingPreferencesUseDefaultsMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -993,6 +1013,41 @@
     "resourceFetches": 0,
     "nativeUnityUiQualified": false,
     "completeNativePreferencesQualified": false,
+    "productionNativeImportEnabled": false
+  },
+  "dynamicEventPreferences": {
+    "sourceModule": "local-service/native_preferences310.py",
+    "payloadVersion": 2,
+    "legacyVersion1Readable": true,
+    "legacyVersion1FixedCatalogueEnforced": true,
+    "fixedPreferenceCount": 68,
+    "dynamicFamilies": {
+      "event_auto_popup_flag_": 1,
+      "event_daily_popup_flag_": 1,
+      "event_story_finish_flag_": 3,
+      "event_popup_finish_flag_": 2
+    },
+    "nativeConstructorPrefixesRecovered": true,
+    "nativeKeyBuildersExecuted": 4,
+    "nativeBuilderBoundaryCases": 28,
+    "nativePopupStoryGetterSetterMethodsExecuted": 8,
+    "nativeInt32FormattingBoxingArrayGcAndStorageLeavesAreFixtures": true,
+    "nativeCompleteDatabaseOrUnityUiExecution": false,
+    "dailyPopupDateInt32Preserved": true,
+    "strictCanonicalInt32KeyArguments": true,
+    "nullableInt32ValuesPreserved": true,
+    "duplicateJsonKeysRejected": true,
+    "sourceCommittedWalSnapshotVerified": true,
+    "receiverDynamicFlagsNotBorrowed": true,
+    "sourceDestinationAndAutomaticBackupFlagsDistinct": true,
+    "oldImportedArchivesWithoutPreferencesUseOriginalDefaults": true,
+    "unchangedLegacyWorldKeepsOwnPreferences": true,
+    "currentRuntimeThreeIndependentProcesses": true,
+    "laterNativeUpdatesExportedAndSurviveColdReopen": true,
+    "sourcePairAndOriginalFourCacheFixtureUnchanged": true,
+    "nativeUiQualified": false,
+    "allDynamicGameplayFlagsQualified": false,
+    "completePortablePreferencesQualified": false,
     "productionNativeImportEnabled": false
   }
 }
