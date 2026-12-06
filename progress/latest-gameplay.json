@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C168",
+  "candidate": "C169",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -256,12 +256,19 @@
       "seconds": 10.186
     },
     "nativeConversionRegression": {
-      "passed": 32,
-      "seconds": 30.657
+      "passed": 44,
+      "seconds": 46.504
     },
     "originalRelationQueryFilterCases": 12,
     "originalRelationLoaderCases": 9,
-    "currentRelationWorkSourcePins": 3
+    "currentRelationWorkSourcePins": 3,
+    "nativeStructuredRelationsFocused": {
+      "passed": 12,
+      "seconds": 15.75
+    },
+    "nativeRawConverterExplicitCases": 13,
+    "originalAchievementCreatorCases": 5,
+    "currentStructuredWorkSourcePins": 3
   },
   "acceptance": {
     "cases": 273,
@@ -314,7 +321,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C168",
+    "latestMacCandidate": "C169",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -363,7 +370,8 @@
     "nativeTableBaseConversionMacPrepared": true,
     "originalCompleteWorldConversionQualified": false,
     "nativeMainProfileKvMacPrepared": true,
-    "nativeArrayRelationsMacPrepared": true
+    "nativeArrayRelationsMacPrepared": true,
+    "nativeStructuredRelationsMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1284,6 +1292,73 @@
     "unattachedResearchChildRowsRetained": 2,
     "unattachedRowsAttachedToActiveParents": false,
     "unattachedRowsHistoricalReasonProven": false,
+    "activeResearchConsistencyQualified": false,
+    "sourceImmutable": true,
+    "originalAccountProven": false,
+    "originalAccountDbDecrypted": false,
+    "completeGameWorldConverted": false,
+    "conversionShippedInApp": false,
+    "nativeImportUiEnabled": false,
+    "phoneAccessed": false,
+    "worldCreated": false
+  },
+  "nativeStructuredRelations": {
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "trustedContractFromPinnedOriginalCode": true,
+    "archiveSuppliedMappingsAccepted": false,
+    "originalRawConverterKinds": 4,
+    "explicitNativeRawConverterCases": 13,
+    "originalAchievementCreatorCases": 5,
+    "achievementNativeCreatorColumnStoresVerified": true,
+    "originalDictionaryKeyAndSplitFieldStoresExecuted": true,
+    "executionLeaves": [
+      "metadata-resolution",
+      "GC-write-barrier",
+      "allocation",
+      "DB-singleton",
+      "dictionary-list-and-enumerator-primitives",
+      "canonical-int32-Parse-and-TryParse",
+      "generic-null-or-empty-collection",
+      "HF-child-query-result-provider"
+    ],
+    "completedStructuredParentTables": [
+      "user_achievement",
+      "user_all_sleep_power",
+      "user_main_event_hf",
+      "user_nid"
+    ],
+    "structuredParentCounts": {
+      "user_achievement": {
+        "parents": 44,
+        "children": 440
+      },
+      "user_all_sleep_power": {
+        "parents": 0,
+        "children": 0
+      },
+      "user_main_event_hf": {
+        "parents": 0,
+        "children": 0
+      },
+      "user_nid": {
+        "parents": 1,
+        "children": 1
+      }
+    },
+    "priorArrayRelationParentsPreserved": 3,
+    "originalSevenBaseParentRelationGroupsAssembled": true,
+    "baseRelationGroupsStillMissing": 0,
+    "decodedTablesRetained": 48,
+    "decodedRowsRetained": 1256,
+    "remainingTablesOutsideCombinedBaseConverter": 35,
+    "remainingRowsOutsideCombinedBaseConverter": 5120,
+    "kvAndCoreConvertersStillSeparate": true,
+    "nidPokemonKeysCanonicalFromExactInt64": true,
+    "originalDictionaryTextKeyBytesNotAvailableInCache": true,
+    "sourceNullEmptyAndZeroPreserved": true,
+    "duplicateReconstructedDictionaryKeysRejected": true,
+    "unattachedResearchRowsRetained": 2,
     "activeResearchConsistencyQualified": false,
     "sourceImmutable": true,
     "originalAccountProven": false,
