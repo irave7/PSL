@@ -1,112 +1,97 @@
 {
   "schemaVersion": 1,
+  "candidate": "C150",
   "date": "2026-12-06",
-  "stage": "C149-mac-world-owner-drain-and-transfer-consumer",
-  "developmentSourceStage": "C149",
-  "installedCandidate": "C139r1",
-  "displayName": "Parallel Sleep",
-  "phoneAccessed": false,
-  "newIpaBuilt": false,
-  "fullGameAccepted": false,
-  "ownership": {
-    "kernelExclusiveLeaseBeforeFactoryMutation": true,
-    "privateZeroByteFileNotPidPresence": true,
-    "aliasesSharePhysicalOwner": true,
-    "separateHelpDirectoryAlsoLeased": true,
-    "failedGroupAcquisitionRolledBack": true,
-    "staleFileWithoutKernelLockDoesNotBlock": true,
-    "processExitReleasesKernelOwnership": true,
-    "backgroundSocketSuspensionKeepsOwner": true,
-    "acceptedWorkersCountedBeforeThreadStart": true,
-    "finalShutdownWaitsRetiredListenerWorkers": true,
-    "timeoutKeepsOwnerAndResources": true,
-    "closedLifecycleCannotResumeDisposedProtocol": true,
-    "activeOrBackgroundServiceBlocksTemplateBeforeNetwork": true
-  },
-  "originalTransferConsumer": {
-    "originalArm64ConsumersExecuted": true,
-    "syntheticReferenceCases": 8,
-    "checkResponseDoesNotRegister": true,
-    "nullUdDoesNotRunWorldSync": true,
-    "applySetsTemporaryIdentityTokenRegistrationInOrder": true,
-    "nativeCallerUiQualified": false
+  "appDisplayName": "Parallel Sleep",
+  "currentPhoneCandidate": "C139r1",
+  "goalStatus": "active",
+  "fullOriginalGameplayVerified": false,
+  "controlPlane": {
+    "implemented": true,
+    "enabledInProductionNativeRuntime": false,
+    "separateFromDataWorker": true,
+    "drainsBeforeSwitch": true,
+    "acceptsNoOfficialTransferCode": true,
+    "durableRetryTicket": true,
+    "retryNeverReappliesPlayedTemplate": true,
+    "oldAcceptedUnscheduledRequestsRejected": true,
+    "noGlobalPortPatch": true,
+    "selectedOwnerFailureNeverFallsBackToLegacy": true,
+    "beforePublicationFailureCanRecoverOldOwner": true,
+    "nativeLoginAndNewGameCloseAdmission": true,
+    "productionNewInstallAdmissionGrantEnabled": false,
+    "initialFactoryMigrationsMustPrecedeAdmission": true
   },
   "publicTemplate": {
-    "publicRelease": "https://github.com/irave7/PSL/releases/tag/ios-template-3.10.0-c139-20261206",
+    "actualArchiveAndFullWorldFactoryPassed": true,
     "partners": 518,
     "mintMarks": 8,
-    "actualPublicDownloadAndPairVerified": true,
-    "coldActivationImplemented": true,
-    "actualKernelOwnerAdmission": true,
-    "currentRuntimeFirstColdIndependentBoots": true,
-    "actualHttpLoginAndPickupPassed": true,
-    "liveAndBackgroundKernelLeaseAsserted": true,
-    "finalStopReleasesKernelLease": true,
-    "sourcePairedDatabasesUnchanged": true,
-    "frozenTemplateUnchanged": true,
-    "currentRuntimeStaticInputs": "C139r1",
-    "currentSourceSignedPackageQualified": false,
-    "nativeCodeInputUiQualified": false,
-    "liveServiceActivationImplemented": false,
-    "currentPhoneCanUseReservedCode": false
+    "firstColdIndependentProcessesPassed": true,
+    "httpCheckApplyLoginPickupPassed": true,
+    "sourceAndFrozenPairsUnchanged": true,
+    "phoneCanUseReservedCode": false,
+    "nativeTransferUiQualified": false
+  },
+  "localSaveMenu": {
+    "requestedTitle": "存檔",
+    "requestedEntries": [
+      "存檔匯出",
+      "存檔匯入"
+    ],
+    "originalAccountMenuAndButtonsInspected": true,
+    "originalUiRedrawn": false,
+    "pairedSQLiteBackupAndWalPreserved": true,
+    "resolvableSleepMediaPreserved": true,
+    "versionSchemaDigestMediaAndArchiveBoundariesChecked": true,
+    "importStagingNeverChangesCurrentWorld": true,
+    "personalBackupIsNotPublicTemplate": true,
+    "personalBackupsUploaded": false,
+    "nativeMenuImplemented": false,
+    "nativeFilePickerImplemented": false,
+    "nativePreferencesComplete": false,
+    "runtimeImportActivationImplemented": false,
+    "automaticPreImportBackupWired": false,
+    "nativeCacheAndIdentityHandoffQualified": false
   },
   "tests": {
-    "sourceBackend": {
-      "passed": 1825,
-      "seconds": 191.992
+    "backendFull": {
+      "passed": 1850,
+      "seconds": 196.134
     },
     "iosFull": {
       "passed": 376,
-      "seconds": 122.62
+      "seconds": 122.679
     },
-    "newOwnershipCases": 11,
-    "ownershipActivationAndFactoryFocused": {
-      "passed": 28,
-      "seconds": 4.031
+    "focusedSaveAndTransfer": {
+      "passed": 25,
+      "seconds": 1.442
     },
-    "originalNativeReferenceCases": 8,
-    "sourcePins": 1096,
-    "nativeCompiledSourcesUnchanged": true
+    "newTransferCases": 19,
+    "newArchiveCases": 6,
+    "sourcePins": 1100,
+    "originalNativeModulesUnchanged": true,
+    "newNativeBuildOrIpa": false
   },
   "originalCopy": {
     "matchingAccountKeyAvailable": false,
     "completeWorldConverted": false,
-    "actualPlusCacheConverterComplete": false,
+    "plusSourceConverterComplete": false,
     "phoneSaveSwitched": false
   },
-  "phone": {
-    "currentErrorDeferredAtUserRequest": true,
-    "currentErrorClaimedFixed": false,
-    "currentSaveReplaced": false,
-    "newAppInstalledThisRound": false
-  },
-  "scope": {
-    "baseline": "3.10.0-original-gameplay",
-    "extensions": [
-      "inspiration-seed",
-      "nature-mint",
-      "restore-balance-88888",
-      "permanent-premium",
-      "local-plus-max-nightcap",
-      "all-avatars"
-    ],
-    "existingSaveNotReset": true,
-    "incrementalVersionUpdatesPlanned": true
-  },
   "remaining": [
-    "native-template-control-entry-and-live-owner-handoff",
+    "native-save-menu-file-picker-and-auto-backup",
+    "private-save-runtime-activation-and-cache-handoff",
+    "native-template-runtime-install-admission-and-ui",
     "original-account-key-and-complete-world-conversion",
-    "original-plus-cache-converter",
-    "plus-other-device-commands-audio-lottery-and-native-ui",
+    "plus-source-settings-audio-lottery-and-native-ui",
     "original-capture-initial-level",
-    "complete-gameplay-acceptance"
+    "full-gameplay-acceptance"
   ],
   "privacy": {
-    "originalAppLaunchedOrWritten": false,
-    "phoneOrHealthSamplesAccessed": false,
-    "originalSaveSourcePublished": false,
-    "healthOrCredentialsPublished": false,
-    "sourceAssetsOrIpaPublished": false,
-    "progressOnlyThisRound": true
+    "phoneAccessed": false,
+    "officialAppLaunchedOrWritten": false,
+    "healthSamplesAccessed": false,
+    "sourceDatabasesCredentialsAssetsOrIpaPublished": false,
+    "sanitizedProgressOnly": true
   }
 }
