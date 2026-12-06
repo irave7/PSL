@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C158",
+  "candidate": "C159",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -86,12 +86,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1903,
-      "seconds": 197.355
+      "passed": 1916,
+      "seconds": 197.583
     },
     "fullIosMac": {
-      "passed": 426,
-      "seconds": 128.598
+      "passed": 428,
+      "seconds": 130.174
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -103,7 +103,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1127,
+    "sourcePins": 1133,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -134,12 +134,23 @@
     "originalFloatArithmeticCases": 2916,
     "originalNullableAreaCases": 24,
     "exBerryColdWorlds": 6,
-    "exBerryNewBackendCases": 10
+    "exBerryNewBackendCases": 10,
+    "exResearchAndStorageFocused": {
+      "passed": 80,
+      "seconds": 6.887
+    },
+    "originalExMissionColumnContract": {
+      "passed": 2,
+      "seconds": 1.423
+    },
+    "originalExMissionPresenceCases": 32,
+    "exResearchNewBackendCases": 7,
+    "exMissionNewBackendCases": 6
   },
   "acceptance": {
     "cases": 273,
-    "partial": 123,
-    "pending": 150,
+    "partial": 124,
+    "pending": 149,
     "fullGameAccepted": false
   },
   "release": {
@@ -187,7 +198,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C158",
+    "latestMacCandidate": "C159",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -216,7 +227,9 @@
     "portableNativePreferencesMacTransferVerified": true,
     "expertIslandsRequired": true,
     "expertIslandSaveAndGameplayQualified": false,
-    "expertBerrySettlementMacVerified": true
+    "expertBerrySettlementMacVerified": true,
+    "expertResearchDataAdapterMacVerified": true,
+    "expertMissionPersistenceMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -455,7 +468,10 @@
       "exReleaseTransactionRegistered": true,
       "exBerryManualAndAutomaticSettlementMacVerified": true,
       "exBerryZoneStackingAndProductionCohortsMacVerified": true,
-      "nullableAreaDefaultMatchesOriginal": true
+      "nullableAreaDefaultMatchesOriginal": true,
+      "exResearchPerFieldPublicDataAdapterMacVerified": true,
+      "exMissionNullableDeltaMaterializationMacVerified": true,
+      "localExArchiveAndBackupColdOwnersVerified": true
     },
     "currentMissingProductionPaths": {
       "researchStart": {
@@ -492,6 +508,28 @@
         "sharedByManualAndAutomatic": true,
         "nativeUiQualified": false
       }
+    },
+    "preparedResearchAdapter": {
+      "source": "local-service/ex_research_encounters310.py",
+      "productionEnabled": false,
+      "sourceReview": "reference/raenonx-ex-research-source-review310.json",
+      "costOrdersPerField": 88,
+      "missingCostOrders": [
+        83
+      ],
+      "countCutoffsAreConservativeObservations": true,
+      "rewardsQualified": false,
+      "specialVisitorRulesQualified": false,
+      "officialRngQualified": false
+    },
+    "missionPersistence": {
+      "source": "local-service/ex_mission_state310.py",
+      "nativeContract": "reference/ex-mission-native-contract310.json",
+      "primaryKey": "idx",
+      "nullUpdateColumnsOmitted": true,
+      "zeroPreserved": true,
+      "fullMissionSettlementQualified": false,
+      "historicalUnmaterializedDeltaRepairQualified": false
     }
   },
   "exBerrySettlement": {
@@ -509,5 +547,56 @@
     "automaticClockAndCapacitySyntheticInFocusedTest": true,
     "iphoneUiQualified": false,
     "completeExpertGameplayQualified": false
+  },
+  "exResearchData": {
+    "primaryPublicSource": "RaenonX",
+    "sources": [
+      {
+        "url": "https://pks.raenonx.cc/zh/map/10001",
+        "sha256": "2eedf02f74fe6e477a87c3377fcf0ea5932cda46fed022ccaf936104b2430534",
+        "siteDataVersion": "2453bc2d-2026-12-06T14-00-53+00-00"
+      },
+      {
+        "url": "https://pks.raenonx.cc/zh/docs/view/help/sleep-styles",
+        "sha256": "3250470f83d6a60db9af54d5cdd8ad633ec8ff12fe3d1d975c1f70784f0bfc8c"
+      },
+      {
+        "url": "https://pks.raenonx.cc/zh/map/10002",
+        "sha256": "c1fd057b68b6f0d9124bc1b0c8b0f767233389fcec1c1065eb625bc5540d7128",
+        "siteDataVersion": "422d15c3-2026-12-06T14-20-27+00-00"
+      }
+    ],
+    "nativeStyleOrdersComparedByPage": [
+      710,
+      243
+    ],
+    "nativeStyleOrderMismatches": 0,
+    "fieldSpecificCostOrders": 88,
+    "conservativeObservedCountCutoffs": true,
+    "unresolvedReleasedCostOrders": [
+      83
+    ],
+    "officialExactCostAndRandomDistributionQualified": false,
+    "exRewardAdapterQualified": false,
+    "specialVisitorAdapterQualified": false,
+    "productionResearchEnabled": false,
+    "ordinaryDrawsPreserved": true,
+    "networkRequiredForGameplay": false
+  },
+  "exMissionStorage": {
+    "primaryKey": "idx",
+    "knownNullableInt32Columns": 5,
+    "mergeDoesNotOverwriteWithNull": true,
+    "explicitZeroPreserved": true,
+    "otherArrayGuardsPreserved": true,
+    "malformedUpdateRollsBackAtomically": true,
+    "deltaOnlyNotPromotedToAll": true,
+    "localArchiveExWorlds": 2,
+    "coldOwnersPerImportedWorld": 2,
+    "latestReceiverBackupPreserved": true,
+    "originalDatabaseConversionQualified": false,
+    "historicalUnsupportedJournalRepairQualified": false,
+    "fullMissionProgressionAndRewardsQualified": false,
+    "nativeUiQualified": false
   }
 }
