@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C181",
+  "candidate": "C182",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -315,12 +315,7 @@
       "seconds": 26.224
     },
     "currentPickupWorkSourcePins": 4,
-    "changedProjectSourceFilesThisRound": [
-      "local-service/local_save_activation.py",
-      "local-service/sleep_photo_migration.py",
-      "local-service/test_local_save_photo_migration.py",
-      "local-service/test_sleep_photo_migration.py"
-    ],
+    "changedProjectSourceFilesThisRound": [],
     "nativeRootsFocused": {
       "passed": 16,
       "seconds": 16.907
@@ -336,7 +331,7 @@
       "seconds": 12.361
     },
     "currentCoordinatorWorkSourcePins": 3,
-    "unchangedProductSourceFiles": 1152,
+    "unchangedProductSourceFiles": 1156,
     "priorC174FullBaseline": {
       "productSourcePins": 1150,
       "fullBackend": {
@@ -384,7 +379,13 @@
       "seconds": 3.332
     },
     "currentPhotoMigrationWorkSourcePins": 3,
-    "actualLegacyPhotoColdHttpBoots": 3
+    "actualLegacyPhotoColdHttpBoots": 3,
+    "fullSuitesReusedFromC181With1156UnchangedProjectPins": true,
+    "nestedFormatterGraphFocused": {
+      "passed": 18,
+      "seconds": 14.37
+    },
+    "nativeJsonGraphWorkSourcePins": 5
   },
   "acceptance": {
     "cases": 273,
@@ -437,7 +438,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C181",
+    "latestMacCandidate": "C182",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -502,7 +503,8 @@
     "teamCompositionResearchPowerMacVerified": true,
     "nativeJsonDefaultMacPrepared": true,
     "authoritativeSparseSleepConvertMacVerified": true,
-    "legacyPhotoSelectionStagedRepairMacVerified": true
+    "legacyPhotoSelectionStagedRepairMacVerified": true,
+    "nativeNestedFormatterGraphMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -2690,6 +2692,86 @@
     "productionNativeImportEnabled": false,
     "originalAccountSaveDecrypted": false,
     "phoneAccessed": false,
+    "newIpaBuilt": false
+  },
+  "nativeNestedFormatterGraph": {
+    "schemaVersion": 1,
+    "candidate": "C182",
+    "client": "3.10.0-1614",
+    "macOnly": true,
+    "actualPinnedAuthoritativeFrameFromCandidate": "C177",
+    "sourceFrameSha256": "61d579b0c085ddaf776bcf67c4299adc0d9bbc870657acc7127af3bf4fe1531d",
+    "sourceFrameUnchanged": true,
+    "originalNestedGeneratedDeserializersExecuted": true,
+    "originalConstructorsAndFieldStoresExecuted": true,
+    "originalCallbacksExecutedInGraphCpu": true,
+    "oneGraphExecutionCpuAndHeap": true,
+    "auxiliaryParentCallbackCpuAllocatedButNotExecuted": true,
+    "originalNativeObjectCalls": 6048,
+    "originalNullObjectCalls": 1025,
+    "nonnullTypes": 85,
+    "originalFormatterEntrypoints": 86,
+    "typedResolverOriginalMethodReferences": 114,
+    "originalCallbacks": 2404,
+    "predicateQueries": 1041,
+    "originalPredicateExecutions": 840,
+    "boundedListGrowths": 517,
+    "unknownFieldsSkippedAndPreserved": 834,
+    "sourcePresenceOrUnknownValuesRewritten": false,
+    "constructorDerivedDifferences": 7538,
+    "unexplainedDifferences": 0,
+    "sourceExplicitKnownValuesChanged": 0,
+    "independentDifferenceGroups": {
+      "UserSupportPokemonUnit.SubSkill1": 518,
+      "UserSupportPokemonUnit.SubSkill2": 518,
+      "UserSupportPokemonUnit.SubSkill3": 518,
+      "UserSupportPokemonUnit.SubSkill4": 518,
+      "UserSupportPokemonUnit.SubSkill5": 518,
+      "UserSupportPokemonUnit.PickupItemId1": 518,
+      "UserSupportPokemonUnit.PickupItemType1": 518,
+      "UserSupportPokemonUnit.PickupItemNum1": 518,
+      "UserSupportPokemonUnit.PickupItemId2": 518,
+      "UserSupportPokemonUnit.PickupItemType2": 518,
+      "UserSupportPokemonUnit.PickupItemNum2": 518,
+      "UserSupportPokemonUnit.PickupItemId3": 518,
+      "UserSupportPokemonUnit.PickupItemType3": 518,
+      "UserSupportPokemonUnit.PickupItemNum3": 518,
+      "UserSupportPokemonUnit.ReceivedRibbonRank": 258,
+      "UserSleepUnit.SleepPower": 14,
+      "UserPurchaseCountListUnit.ItemId": 4,
+      "UserSleepPointExchangeDataUnit.TableId": 5,
+      "UserSleepPointExchangeDataUnit.ShopItemId": 5
+    },
+    "originalSupportRawArraysAndRibbonProjectionQualified": true,
+    "originalSleepPowerDerivedFromCanonicalInputs": true,
+    "legacySlpowAliasInferred": false,
+    "originalPurchaseAndExchangeKeyInjectionQualified": true,
+    "fastObserverAndChunkedHeapComparedWithPerInstructionPerPageReference": true,
+    "explicitLeaves": [
+      "already-parsed-token-reader",
+      "original-alias-index-lookup",
+      "typed-resolver-and-interface-dispatch",
+      "metadata-gc-and-container-primitives",
+      "reviewed-integer-boxing-and-two-literal-formats",
+      "master-unavailable-photo-environment"
+    ],
+    "fullUtf8JsonByteGrammarAndTrieExecuted": false,
+    "runtimeGenericContextEmulated": false,
+    "explicitMasterUnavailablePhotoEnvironmentCalls": 23,
+    "nestedGraphSeconds": 7.4730102909961715,
+    "syntheticHeapBytes": 156532736,
+    "focused": {
+      "passed": 18,
+      "seconds": 14.37
+    },
+    "actualNativeSqliteWritten": false,
+    "nativeCacheOrIdentityActivated": false,
+    "nativeFilesAndUnityAcceptanceQualified": false,
+    "originalAccountSaveDecrypted": false,
+    "productCodeChanged": false,
+    "iphoneAccessed": false,
+    "officialAppAccessed": false,
+    "productionImportEnabled": false,
     "newIpaBuilt": false
   }
 }
