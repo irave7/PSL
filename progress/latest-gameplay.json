@@ -1,62 +1,66 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "stage": "C146-mac-original-plus-settings-handoff",
-  "developmentSourceStage": "C146",
+  "stage": "C147-mac-plus-empty-sleep-read",
+  "developmentSourceStage": "C147",
   "installedCandidate": "C139r1",
   "displayName": "Parallel Sleep",
   "phoneAccessed": false,
   "newIpaBuilt": false,
   "fullGameAccepted": false,
-  "originalPlusSettings": {
-    "internalStagingApi": true,
-    "originalSourceBaselineRequired": true,
-    "worldSourceMasterAndClientBound": true,
-    "readableClassificationRequired": true,
-    "savedSettingsAppliedBeforeDefaults": true,
-    "originalPlayedVoiceFlagsPreserved": true,
-    "independentVirtualDeviceIdentity": true,
-    "fullSleepHatUnlockPreserved": true,
-    "writesReceiptsAndAdoptionAtomic": true,
-    "coldRestartAndLaterEditsPreserved": true,
-    "defaultOverwriteAfterAdoptionRejected": true,
-    "exactStagingRetryIsNoop": true,
-    "unclassifiedMissingMalformedOrLateSourcesRejected": true,
-    "udJournalOtherOwnersUnchanged": true,
-    "actualOriginalCacheConverterComplete": false,
-    "nativeUiAccepted": false,
-    "enabledInCurrentBuilder": false,
-    "installedOnPhone": false
+  "plusSleepRead": {
+    "virtualDeviceWithoutPhysicalSleepSource": true,
+    "originalReadSleepDataSignaturePreserved": true,
+    "localConnectionAndCacheBeforeResult": true,
+    "originalZeroCountSubjectBeforeResult": true,
+    "emptyLogsDoNotCreateResearch": true,
+    "originalZeroCountArm64BranchesExecuted": true,
+    "finishSyncEventNotFabricated": true,
+    "transportCacheAndSubjectFailuresUseErrorResult": true,
+    "reentrantCancellationRespected": true,
+    "sameAdapterFailureThenRetry": true,
+    "realHttpAndSqliteColdRestartPassed": true,
+    "syntheticHealthLinkAndWorldUnchanged": true,
+    "nativeUiAccepted": false
   },
   "tests": {
-    "sourceBackend": {
+    "iosFull": {
+      "passed": 376,
+      "seconds": 121.534
+    },
+    "newSleepReadCases": 9,
+    "sleepReadFocusedPassed": 9,
+    "sleepReadFocusedSeconds": 3.723,
+    "newOriginalDispatchContractCases": 1,
+    "retainedBackend": {
+      "stage": "C146",
       "passed": 1799,
-      "seconds": 189.249
+      "seconds": 189.249,
+      "rerunThisRound": false,
+      "unchangedSourcePins": 362
     },
-    "newPlusImportCases": 9,
-    "focusedCombinedPassed": 28,
-    "focusedCombinedSeconds": 1.475,
-    "retainedIosContracts": {
-      "stage": "C143",
-      "passed": 366,
-      "seconds": 120.38,
-      "rerunThisRound": false
-    },
-    "privateSourcePins": 362,
     "currentSourceSignedPackageQualified": false
+  },
+  "build": {
+    "nativeModules": 6,
+    "platform": "iPhoneOS",
+    "architecture": "arm64",
+    "linked": true,
+    "compilerDiagnosticsBytes": 0,
+    "projectSourcePins": 1092,
+    "allPinsRechecked": true,
+    "originalDispatchEntries": 16,
+    "originalAwakePreserved": true,
+    "enabledInCurrentBuilder": false,
+    "signed": false,
+    "installed": false
   },
   "originalCopy": {
     "matchingAccountKeyAvailable": false,
     "completeWorldConverted": false,
-    "phoneSaveSwitched": false,
-    "originalAppLaunchedOrWritten": false
-  },
-  "captureLevels": {
-    "staticMasterRechecked": true,
-    "completeOriginalCaptureDistributionVerified": false,
-    "rankCapNotUsedAsCaptureLevel": true,
-    "repairEnabled": false,
-    "existingPokemonUnchanged": true
+    "plusSourceHandoffMacQualified": true,
+    "actualPlusCacheConverterComplete": false,
+    "phoneSaveSwitched": false
   },
   "phone": {
     "currentErrorDeferredAtUserRequest": true,
@@ -66,8 +70,8 @@
   },
   "publicTemplate": {
     "publicRelease": "https://github.com/irave7/PSL/releases/tag/ios-template-3.10.0-c139-20261206",
-    "codeInputUiQualified": false,
     "pinnedPublicDownloadStagingQualified": true,
+    "codeInputUiQualified": false,
     "activationImplemented": false
   },
   "scope": {
@@ -84,13 +88,16 @@
     "incrementalVersionUpdatesPlanned": true
   },
   "remaining": [
+    "plus-other-device-commands-audio-lottery-and-native-ui",
     "original-account-key-and-complete-world-conversion",
-    "original-plus-cache-converter-and-native-connected-gameplay",
+    "original-plus-native-cache-converter",
     "universal-code-native-entry-and-safe-activation",
     "original-capture-initial-level",
     "complete-gameplay-acceptance"
   ],
   "privacy": {
+    "originalAppLaunchedOrWritten": false,
+    "phoneOrHealthSamplesAccessed": false,
     "originalSaveSourcePublished": false,
     "healthOrCredentialsPublished": false,
     "sourceAssetsOrIpaPublished": false,
