@@ -1,64 +1,62 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "stage": "C147-mac-plus-empty-sleep-read",
-  "developmentSourceStage": "C147",
+  "stage": "C148-mac-public-template-cold-activation",
+  "developmentSourceStage": "C148",
   "installedCandidate": "C139r1",
   "displayName": "Parallel Sleep",
   "phoneAccessed": false,
   "newIpaBuilt": false,
   "fullGameAccepted": false,
-  "plusSleepRead": {
-    "virtualDeviceWithoutPhysicalSleepSource": true,
-    "originalReadSleepDataSignaturePreserved": true,
-    "localConnectionAndCacheBeforeResult": true,
-    "originalZeroCountSubjectBeforeResult": true,
-    "emptyLogsDoNotCreateResearch": true,
-    "originalZeroCountArm64BranchesExecuted": true,
-    "finishSyncEventNotFabricated": true,
-    "transportCacheAndSubjectFailuresUseErrorResult": true,
-    "reentrantCancellationRespected": true,
-    "sameAdapterFailureThenRetry": true,
-    "realHttpAndSqliteColdRestartPassed": true,
-    "syntheticHealthLinkAndWorldUnchanged": true,
-    "nativeUiAccepted": false
+  "publicTemplate": {
+    "publicRelease": "https://github.com/irave7/PSL/releases/tag/ios-template-3.10.0-c139-20261206",
+    "actualGithubArchiveDownloaded": true,
+    "archiveAndPairPinsVerified": true,
+    "partners": 518,
+    "mintMarks": 8,
+    "coldActivationImplemented": true,
+    "newGenerationPairThenAtomicSelector": true,
+    "legacyWorldNeverReplaced": true,
+    "quiescentPlatformWindowRequired": true,
+    "interruptedPreparationAndPostPublicationRetryPassed": true,
+    "unpublishedChangedGenerationRejected": true,
+    "retryAfterGameplayDoesNotResetProgress": true,
+    "corruptSelectedWorldCannotFallBackToSeed": true,
+    "independentLocalIdentitiesAndFutureHelpRng": true,
+    "existingPlayedPairCopyRefusedBeforeNetwork": true,
+    "helpProgressWithoutUdVersionChangeProtected": true,
+    "currentRuntimeFirstColdIndependentMacBoots": true,
+    "currentRuntimeHttpLoginAndPickupPassed": true,
+    "immutableStaticInputsFromCandidate": "C139r1",
+    "currentSourceSignedPackageQualified": false,
+    "liveServiceActivationImplemented": false,
+    "nativeCodeInputUiQualified": false,
+    "currentPhoneCanUseReservedCode": false
   },
   "tests": {
-    "iosFull": {
+    "sourceBackend": {
+      "passed": 1814,
+      "seconds": 192.755
+    },
+    "newActivationCases": 15,
+    "combinedTemplateCasesPassed": 29,
+    "combinedTemplateSeconds": 0.676,
+    "iosStartupAndLifecycle": {
+      "passed": 13,
+      "seconds": 1.101
+    },
+    "retainedIosNativeContracts": {
+      "stage": "C147",
       "passed": 376,
-      "seconds": 121.534
+      "seconds": 121.534,
+      "rerunThisRound": false
     },
-    "newSleepReadCases": 9,
-    "sleepReadFocusedPassed": 9,
-    "sleepReadFocusedSeconds": 3.723,
-    "newOriginalDispatchContractCases": 1,
-    "retainedBackend": {
-      "stage": "C146",
-      "passed": 1799,
-      "seconds": 189.249,
-      "rerunThisRound": false,
-      "unchangedSourcePins": 362
-    },
-    "currentSourceSignedPackageQualified": false
-  },
-  "build": {
-    "nativeModules": 6,
-    "platform": "iPhoneOS",
-    "architecture": "arm64",
-    "linked": true,
-    "compilerDiagnosticsBytes": 0,
-    "projectSourcePins": 1092,
-    "allPinsRechecked": true,
-    "originalDispatchEntries": 16,
-    "originalAwakePreserved": true,
-    "enabledInCurrentBuilder": false,
-    "signed": false,
-    "installed": false
+    "sourcePins": 1094,
+    "previousNativeCompiledSourcesUnchanged": true
   },
   "originalCopy": {
     "matchingAccountKeyAvailable": false,
     "completeWorldConverted": false,
-    "plusSourceHandoffMacQualified": true,
     "actualPlusCacheConverterComplete": false,
     "phoneSaveSwitched": false
   },
@@ -67,12 +65,6 @@
     "currentErrorClaimedFixed": false,
     "currentSaveReplaced": false,
     "newAppInstalledThisRound": false
-  },
-  "publicTemplate": {
-    "publicRelease": "https://github.com/irave7/PSL/releases/tag/ios-template-3.10.0-c139-20261206",
-    "pinnedPublicDownloadStagingQualified": true,
-    "codeInputUiQualified": false,
-    "activationImplemented": false
   },
   "scope": {
     "baseline": "3.10.0-original-gameplay",
@@ -88,10 +80,10 @@
     "incrementalVersionUpdatesPlanned": true
   },
   "remaining": [
-    "plus-other-device-commands-audio-lottery-and-native-ui",
+    "universal-code-native-entry-and-live-owner-activation",
     "original-account-key-and-complete-world-conversion",
-    "original-plus-native-cache-converter",
-    "universal-code-native-entry-and-safe-activation",
+    "original-plus-cache-converter",
+    "plus-other-device-commands-audio-lottery-and-native-ui",
     "original-capture-initial-level",
     "complete-gameplay-acceptance"
   ],
