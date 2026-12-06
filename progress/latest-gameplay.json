@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C167",
+  "candidate": "C168",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -250,7 +250,18 @@
       "passed": 38,
       "seconds": 2.882
     },
-    "currentKvWorkSourcePins": 4
+    "currentKvWorkSourcePins": 4,
+    "nativeArrayRelationsFocused": {
+      "passed": 10,
+      "seconds": 10.186
+    },
+    "nativeConversionRegression": {
+      "passed": 32,
+      "seconds": 30.657
+    },
+    "originalRelationQueryFilterCases": 12,
+    "originalRelationLoaderCases": 9,
+    "currentRelationWorkSourcePins": 3
   },
   "acceptance": {
     "cases": 273,
@@ -303,7 +314,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C167",
+    "latestMacCandidate": "C168",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -351,7 +362,8 @@
     "oldImportedMissingPreferencesUseDefaultsMacVerified": true,
     "nativeTableBaseConversionMacPrepared": true,
     "originalCompleteWorldConversionQualified": false,
-    "nativeMainProfileKvMacPrepared": true
+    "nativeMainProfileKvMacPrepared": true,
+    "nativeArrayRelationsMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1209,6 +1221,73 @@
     "originalAccountProven": false,
     "originalAccountDbDecrypted": false,
     "entireUdSectionAssembled": false,
+    "completeGameWorldConverted": false,
+    "conversionShippedInApp": false,
+    "nativeImportUiEnabled": false,
+    "phoneAccessed": false,
+    "worldCreated": false
+  },
+  "nativeArrayRelations": {
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "trustedContractFromPinnedOriginalCode": true,
+    "archiveSuppliedMappingsAccepted": false,
+    "originalChildQueryGetters": 6,
+    "originalSignedParentFilterCases": 12,
+    "originalColumnInitializersExecuted": true,
+    "originalArrayLoaderKinds": 3,
+    "originalArrayLoaderCases": 9,
+    "originalEmptyQueryBranches": 2,
+    "executionLeaves": [
+      "metadata-resolution",
+      "GC-write-barrier",
+      "allocation",
+      "DB-singleton",
+      "dictionary-construct-and-set",
+      "canonical-integer-ToString",
+      "terminal-query-filter-observer",
+      "base-and-child-query-result-provider"
+    ],
+    "originalParentLoopsNullableLoadsAndRawStoresExecuted": true,
+    "researchEmptyChildResultIsNull": true,
+    "fieldMissionEmptyChildResultIsArray": true,
+    "assembledParentTables": [
+      "user_event_mission",
+      "user_field_mission",
+      "user_main_research_progress_pokemon_status"
+    ],
+    "parentChildCounts": {
+      "user_event_mission": {
+        "parents": 0,
+        "children": 0,
+        "unattachedChildren": 0
+      },
+      "user_field_mission": {
+        "parents": 6,
+        "children": 8,
+        "unattachedChildren": 0
+      },
+      "user_main_research_progress_pokemon_status": {
+        "parents": 0,
+        "children": 2,
+        "unattachedChildren": 2
+      }
+    },
+    "remainingBaseTablesRequiringRelations": [
+      "user_achievement",
+      "user_all_sleep_power",
+      "user_main_event_hf",
+      "user_nid"
+    ],
+    "decodedBaseTablesRetained": 47,
+    "decodedBaseRowsRetained": 816,
+    "unattachedResearchChildRowsRetained": 2,
+    "unattachedRowsAttachedToActiveParents": false,
+    "unattachedRowsHistoricalReasonProven": false,
+    "activeResearchConsistencyQualified": false,
+    "sourceImmutable": true,
+    "originalAccountProven": false,
+    "originalAccountDbDecrypted": false,
     "completeGameWorldConverted": false,
     "conversionShippedInApp": false,
     "nativeImportUiEnabled": false,
