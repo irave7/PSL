@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C172",
+  "candidate": "C173",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -284,7 +284,12 @@
       "passed": 15,
       "seconds": 41.06
     },
-    "currentSleepWorkSourcePins": 4
+    "currentSleepWorkSourcePins": 4,
+    "nativeSleepAggregateFocused": {
+      "passed": 9,
+      "seconds": 42.917
+    },
+    "currentAggregateWorkSourcePins": 2
   },
   "acceptance": {
     "cases": 273,
@@ -337,7 +342,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C172",
+    "latestMacCandidate": "C173",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -390,7 +395,8 @@
     "nativeStructuredRelationsMacPrepared": true,
     "nativePartialSnapshotMacPrepared": true,
     "nativeHistoryCatalogueMacPrepared": true,
-    "nativeSleepMedalRawRelationsMacPrepared": true
+    "nativeSleepMedalRawRelationsMacPrepared": true,
+    "nativeSleepAggregateNoMasterMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1667,5 +1673,46 @@
     "remainingTables": 12,
     "remainingRows": 385,
     "partialUdIsImportable": false
+  },
+  "nativeSleepAggregate": {
+    "candidate": "C173",
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "sourceSleeps": 24,
+    "sourceVisitors": 84,
+    "sourceBiscuitRows": 26,
+    "sourceTimelineRows": 177,
+    "originalAggregateReturnedForEverySource": true,
+    "allSourceChildRelationshipsCompared": true,
+    "staticFieldsExcludedByOriginalTypeAttributes": true,
+    "originalLargestDrowsyMultiplierBranchExecuted": true,
+    "originalHFAndMSPBuffNormalizationExecuted": true,
+    "originalNullablePowerGatesAndInt64BoundaryExecuted": true,
+    "originalTutorialSkipStatusBranchExecuted": true,
+    "originalNullVsEmptyWrappersExecuted": true,
+    "unmeasuredParentBranchExecuted": true,
+    "inputJsonUnchanged": true,
+    "photoSelectionEnvironment": "master-file-absent",
+    "photoMasterAbsentBranchCalls": 24,
+    "nativeOnlyPhotoDefaultsRetained": true,
+    "masterReadyPhotoPolicyQualified": false,
+    "fullOriginalSleepConvertQualified": false,
+    "mediaAttachmentsQualified": false,
+    "historicalSleepRelationsComplete": false,
+    "completeGameWorldConverted": false,
+    "originalAccountDbDecrypted": false,
+    "partialUdIsImportable": false,
+    "conversionShippedInApp": false,
+    "phoneAccessed": false,
+    "worldCreated": false,
+    "executionLeaves": [
+      "metadata",
+      "allocation",
+      "GC",
+      "typed-object-materialization",
+      "generic-collection-count-copy-select",
+      "original-select-callbacks-executed-in-isolated-cpu",
+      "master-file-existence-false-environment"
+    ]
   }
 }
