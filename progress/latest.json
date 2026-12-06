@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C165",
+  "candidate": "C166",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -224,7 +224,19 @@
     "nativeHostLinkReusedFromC164WithAllHostPinsUnchanged": true,
     "unchangedHostSourceAndHeaderPins": 41,
     "dynamicPreferenceIndependentProcesses": 3,
-    "originalDynamicKeyBoundaryCases": 28
+    "originalDynamicKeyBoundaryCases": 28,
+    "fullSuitesReusedFromC165With1150UnchangedProjectPins": true,
+    "nativeConversionFocused": {
+      "passed": 26,
+      "seconds": 12.599
+    },
+    "originalRowCreatorFocused": {
+      "passed": 1,
+      "seconds": 58.09
+    },
+    "originalCreatorProgramCases": 94,
+    "originalScalarRowHelperCases": 31,
+    "currentConversionWorkSourcePins": 8
   },
   "acceptance": {
     "cases": 273,
@@ -277,7 +289,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C165",
+    "latestMacCandidate": "C166",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -322,7 +334,9 @@
     "nativeColdPredicateSideEffectsRemoved": true,
     "manualSleepTypePortablePerWorldMacVerified": true,
     "reviewedEventPreferencesPortableMacVerified": true,
-    "oldImportedMissingPreferencesUseDefaultsMacVerified": true
+    "oldImportedMissingPreferencesUseDefaultsMacVerified": true,
+    "nativeTableBaseConversionMacPrepared": true,
+    "originalCompleteWorldConversionQualified": false
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -1049,5 +1063,61 @@
     "allDynamicGameplayFlagsQualified": false,
     "completePortablePreferencesQualified": false,
     "productionNativeImportEnabled": false
+  },
+  "nativeWorldConversion": {
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "originalAccountDbDecrypted": false,
+    "completeGameWorldConverted": false,
+    "conversionShippedInApp": false,
+    "nativeTablesInExactSchema": 83,
+    "generatedNativeTableOwners": 81,
+    "tablesWithoutGeneratedOwner": [
+      "schema_migrations",
+      "user_field_mission_reward_pokemon"
+    ],
+    "recursiveUdClasses": 127,
+    "storedWireFields": 712,
+    "computedProperties": 7,
+    "verifiedInt32Enums": 8,
+    "wrappersWithoutDefaultConstructorsSupported": true,
+    "tableBaseDecoders": 47,
+    "baseRowsDecodedOnPrivateFixture": 816,
+    "baseTablesRequiringChildAssembly": 7,
+    "wholeWorldRelationalAssemblerReady": false,
+    "sourceFixtureRows": 6376,
+    "sourceAndVersionPinsRequired": true,
+    "originalColumnReadersAndObjectStoresTraced": true,
+    "originalCreatorProgramsExecuted": 94,
+    "originalCreatorTypes": 47,
+    "originalCreatorExecutionLeaves": [
+      "allocation",
+      "empty-unit-constructor",
+      "metadata",
+      "gc",
+      "typed-row-accessors"
+    ],
+    "originalScalarRowHelperCases": 31,
+    "originalScalarHelperNullablePackingExecuted": true,
+    "scalarHelperExecutionLeaves": [
+      "dictionary-lookup",
+      "boxed-value-ToString",
+      "canonical-decimal-Parse"
+    ],
+    "nativeLongArrayFullParserExecuted": false,
+    "originalLongArraySeparatorAndDeclaredTypeVerified": true,
+    "int64ArrayLimitsAndJsonPrecisionPreserved": true,
+    "sourceNullEmptyAndNativeOnlyParentKeysPreserved": true,
+    "missingRelationsAndUndecodedTablesExplicit": true,
+    "corePokemonRows": 518,
+    "coreTeamRows": 8,
+    "coreInventoryRows": 153,
+    "coreRibbonRows": 1044,
+    "releasedOwnerRibbonRowsRetained": 4,
+    "corePanelsRegenerated": false,
+    "sourceImmutable": true,
+    "worldCreated": false,
+    "phoneAccessed": false,
+    "nativeImportUiEnabled": false
   }
 }
