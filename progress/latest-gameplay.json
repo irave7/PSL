@@ -57,10 +57,10 @@
     "partial": 115
   },
   "remaining": [
-    "原版帳號主庫仍需匹配解密材料或已解密副本，尚未完成完整存檔匯入。",
-    "新捕獲等級已定位固定 1 的缺口，當前原版完整機率表尚未核實。",
-    "Plus 原生設定與睡帽皮實際幫忙仍未接入完整流程。",
-    "其餘遊戲畫面與完整玩法仍需按清單驗收；真人社群暫緩。"
+    "完整原生 Plus 連線／背景生命週期及 BLE 等待分支尚未接齊。",
+    "電量、提示音、原版 GPP API 與睡帽皮實際產出收取尚待完成。",
+    "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實。",
+    "公告、活動及完整遊玩驗收仍未完成，真人社群暫緩。"
   ],
   "privacy": {
     "officialAppTouched": false,
@@ -75,15 +75,15 @@
     "initialDefectClassificationWithdrawn": true,
     "nativeHorizontalGesturePending": true
   },
-  "sourceWorkStage": "C132 Mac-only regression and original DB-copy readiness; no phone change",
+  "sourceWorkStage": "C133 native Plus settings and voice cache qualified on Mac; feature not enabled or installed",
   "latestMacRegression": {
     "backend": {
       "passed": 1717,
       "seconds": 190.274
     },
     "iosFull": {
-      "passed": 326,
-      "seconds": 102.31
+      "passed": 338,
+      "seconds": 103.687
     },
     "additionalPlusNativeContracts": 2,
     "plusContractFile": {
@@ -93,7 +93,12 @@
     "copyReaderExportAndWholeSnapshot": {
       "passed": 21,
       "seconds": 3.156
-    }
+    },
+    "plusBackend": {
+      "passed": 18,
+      "seconds": 2.294
+    },
+    "candidate": "source-C133-not-installed"
   },
   "exRulePreparation": {
     "readOnlyNativeExRules": true,
@@ -1352,5 +1357,73 @@
       "Plus 原生設定與睡帽皮實際幫忙仍未接入完整流程。",
       "其餘遊戲畫面與完整玩法仍需按清單驗收；真人社群暫緩。"
     ]
+  },
+  "c133NativePlusSettings": {
+    "schemaVersion": 1,
+    "date": "2026-12-06",
+    "stage": "C133-native-plus-settings-mac",
+    "installedCandidate": "C130r2",
+    "displayName": "Parallel Sleep",
+    "phoneAccessed": false,
+    "newIpaBuilt": false,
+    "fullGameAccepted": false,
+    "nativeVoiceCache": {
+      "usesOriginalVoiceDecoderAndManager": true,
+      "firstInitializationAndSubsequentUpdate": true,
+      "preservesAlreadyPlayedVoices": true,
+      "partialSettingWithoutVoicesLeavesVoiceCacheAlone": true,
+      "incompleteExistingNativeCacheRefused": true
+    },
+    "completion": {
+      "cacheAndVoiceFailuresReturnOriginalError": true,
+      "errorCompletionIsNotCountedAsSuccessfulReadOrWrite": true,
+      "originalSubjectBeforeCallback": true,
+      "noDuplicateSuccessOnLostTransportReply": true
+    },
+    "dispatch": {
+      "readSettingsAndApplySettingPinned": true,
+      "originalManagerListDelegateAndMethodInfoPreserved": true,
+      "noRuntimeExecutablePageWrites": true,
+      "featureEnabledInCurrentBuilder": false,
+      "currentGameBootstrapUntouched": true,
+      "resumesAfterLocalListenerForegroundTransition": true
+    },
+    "loopback": {
+      "productionNativeTransportAndAdapterToProductionPythonHandler": true,
+      "syntheticWorldOnly": true,
+      "coldNativeProcessAndServiceReadbackPassed": true,
+      "committedLostReplyRecoveredAfterBothSidesRestart": true,
+      "singleDurableReceipt": true,
+      "gameplayUdPartnersAndHealthLinkUnchanged": true,
+      "unityUiAccepted": false
+    },
+    "build": {
+      "iOSArm64Linked": true,
+      "nativeSourceModules": 5,
+      "currentCompiledSourceHashesRechecked": true,
+      "installed": false,
+      "usesExistingProjectDeveloperDirectory": true,
+      "systemDeveloperSelectionChanged": false
+    },
+    "tests": {
+      "iosFull": 338,
+      "iosFullSeconds": 103.687,
+      "virtualPlusBackend": 18,
+      "virtualPlusBackendSeconds": 2.294,
+      "actualNativeLoopbackNewTests": 2,
+      "dispatchNewTests": 3
+    },
+    "remaining": [
+      "完整原生 Plus 連線／背景生命週期及 BLE 等待分支尚未接齊。",
+      "電量、提示音、原版 GPP API 與睡帽皮實際產出收取尚待完成。",
+      "原版完整存檔仍需匹配解密材料；捕獲初始等級規則仍待核實。",
+      "公告、活動及完整遊玩驗收仍未完成，真人社群暫緩。"
+    ],
+    "privacy": {
+      "officialAppLaunchedOrWritten": false,
+      "phoneSaveSwitched": false,
+      "healthSamplesRead": false,
+      "savesCredentialsHealthSourceAssetsAndBinariesPublished": false
+    }
   }
 }
