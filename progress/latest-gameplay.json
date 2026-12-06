@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C161",
+  "candidate": "C162",
   "date": "2026-12-06",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -86,12 +86,12 @@
   },
   "tests": {
     "fullBackend": {
-      "passed": 1949,
-      "seconds": 198.15
+      "passed": 1961,
+      "seconds": 199.057
     },
     "fullIosMac": {
-      "passed": 434,
-      "seconds": 137.047
+      "passed": 436,
+      "seconds": 138.552
     },
     "originalSaveMenu": {
       "passed": 6,
@@ -103,7 +103,7 @@
     },
     "strictIosArm64LinkSources": 14,
     "unsignedLinkOnly": true,
-    "sourcePins": 1141,
+    "sourcePins": 1144,
     "researchAndStockFocused": {
       "passed": 23,
       "seconds": 5.274
@@ -172,7 +172,19 @@
     "actualRegisteredHttpExExitWorlds": 4,
     "independentHttpWorldProcesses": 2,
     "sourceExExitNewBackendCases": 7,
-    "newExpertShinyBackendCases": 7
+    "newExpertShinyBackendCases": 7,
+    "conditionalRewardsFocused": {
+      "passed": 12,
+      "seconds": 1.71
+    },
+    "originalConditionalRewardContract": {
+      "passed": 2,
+      "seconds": 1.412
+    },
+    "originalConditionalMultiplierGetterCases": 12,
+    "originalConditionalCoinMathCases": 96,
+    "conditionalNewBackendCases": 12,
+    "preexistingResourceWarningsPresent": true
   },
   "acceptance": {
     "cases": 273,
@@ -225,7 +237,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C161",
+    "latestMacCandidate": "C162",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -263,7 +275,8 @@
     "expertExitToOrdinaryMacVerified": true,
     "expertNewShinyPolicyMacVerified": true,
     "lunarAndActivityOriginalMechanicsRequired": true,
-    "lunarGameplayQualified": false
+    "lunarGameplayQualified": false,
+    "conditionalResearchRewardMacVerified": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -829,8 +842,75 @@
       "undiscovered-style-and-species-up-weights",
       "eleventh-vs-twelfth-visitor-reward-reduction",
       "all-sleep-types-and-event-specific-species-availability",
-      "team-composition-and-conditional-research-event-families",
+      "remaining-team-composition-and-conditional-research-event-families",
       "complete-original-native-lunar-ui-and-cold-research-cycle"
-    ]
+    ],
+    "conditionalResearchRewards": {
+      "source": "reference/research-conditional-rewards-native-contract310.json",
+      "reviewedEventIds": [
+        713
+      ],
+      "mainSkillAndSpecialtyRewardsConnected": true,
+      "candyFirstResearchOnly": true,
+      "shardsBothResearches": true,
+      "otherConditionalFamiliesQualified": false
+    }
+  },
+  "conditionalResearchRewards": {
+    "schemaVersion": 1,
+    "client": "3.10.0-1614",
+    "sourceModule": "local-service/research_conditional_rewards310.py",
+    "policy": "native310-skill-formation-research-event713-v1",
+    "masterSha256": "68754aed9aadd12f6427a7b080b3d7ac90e9a98820eb90c8e70d26a1b881a85e",
+    "sourceReferences": [
+      {
+        "url": "https://www.pokemonsleep.net/en/news/343537333139333631373533393037323033/",
+        "title": "Meal Prep Week Vol. 1",
+        "noticeUpdatedDate": "2026-11-11",
+        "sha256": "3d87bdcbae38c4bafbaebb30869fd51c7d05ef7916f5d386d0a43ddb1fac6b85",
+        "acquiredAtUtc": "2026-12-06T15:34:27.524842+00:00"
+      }
+    ],
+    "reviewedEventIds": [
+      713
+    ],
+    "nativeConditionTypes": {
+      "None": 0,
+      "Skill": 1,
+      "Formation": 2
+    },
+    "targetsAreMainSkillAndSpecialtyNotSpecies": true,
+    "mainSkillTargets": [
+      23,
+      24,
+      28,
+      33,
+      36,
+      38
+    ],
+    "specialtyTargets": [
+      2,
+      9
+    ],
+    "nativeBuffTypes": {
+      "coin": 16,
+      "candy": 17
+    },
+    "multiplierPercent": 150,
+    "candyOnlyFirstResearch": true,
+    "shardsBothResearches": true,
+    "sameFamilyConditionalAndGlobalUseLargest": true,
+    "incenseMultipliesChosenBonus": true,
+    "originalPerStyleSingleCeilingForShards": true,
+    "captureRewardsRemainSeparate": true,
+    "frozenEventFrameAndVisitorTraits": true,
+    "currentTraitsDoNotRewriteGeneratedVisitors": true,
+    "coldReplayAndLateWriteRollbackQualified": true,
+    "nativeMultiplierGettersExecuted": 12,
+    "nativeMaxAndCoinArithmeticCombinations": 96,
+    "nativeCompleteDictionaryLoopExecuted": false,
+    "nativeEmulationScope": "original multiplier getters; unchanged max and terminal coin arithmetic windows",
+    "fullLunarGameplayQualified": false,
+    "iphoneUiQualified": false
   }
 }
