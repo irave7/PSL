@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C174",
+  "candidate": "C175",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -308,7 +308,18 @@
       "local-service/research_protocol.py",
       "local-service/sleep_photo_store.py",
       "local-service/test_sleep_photo_store.py"
-    ]
+    ],
+    "fullSuitesReusedFromC174With1150UnchangedProjectPins": true,
+    "nativePickupFocused": {
+      "passed": 16,
+      "seconds": 26.224
+    },
+    "eventRegression": {
+      "passed": 66,
+      "seconds": 7.548
+    },
+    "currentPickupWorkSourcePins": 4,
+    "changedProjectSourceFilesThisRound": []
   },
   "acceptance": {
     "cases": 273,
@@ -361,7 +372,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C174",
+    "latestMacCandidate": "C175",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -418,7 +429,8 @@
     "nativeSleepAggregateNoMasterMacPrepared": true,
     "nativeSleepPhotoPolicyMacPrepared": true,
     "referencedSleepMediaMacPrepared": true,
-    "atomicPhotoSelectionWriterMacVerified": true
+    "atomicPhotoSelectionWriterMacVerified": true,
+    "nativePickupCacheMacPrepared": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
@@ -964,11 +976,280 @@
     "sourceUseDoesNotCompleteUnimplementedMechanisms": true
   },
   "lunarEvents": {
-    "required": true,
-    "source": "reference/events-good-sleep-new-moon-acceptance310.json",
-    "nativeDefinitionRows": 213,
-    "timezoneBoundaryCases": 2556,
-    "numericResearchFamilies": [
+    "schemaVersion": 1,
+    "client": "3.10.0-1614",
+    "masterSha256": "68754aed9aadd12f6427a7b080b3d7ac90e9a98820eb90c8e70d26a1b881a85e",
+    "userRequired": true,
+    "originalEventTypes": {
+      "goodSleepDay": 2,
+      "newMoonDay": 26
+    },
+    "lunarDefinitionRows": 213,
+    "originalScheduleBoundaryCases": 2556,
+    "timezoneOffsetsWestMinutes": [
+      -480,
+      0,
+      480
+    ],
+    "currentMasterLunarScheduleAndNumericEffects": [
+      {
+        "eventId": 730,
+        "eventType": 26,
+        "startUtc": 1796673600,
+        "endUtc": 1796759999,
+        "masterSubtypes": [
+          20261208,
+          0,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": [
+          "event_shiny_freq_denominator"
+        ]
+      },
+      {
+        "eventId": 731,
+        "eventType": 26,
+        "startUtc": 1796760000,
+        "endUtc": 1796846399,
+        "masterSubtypes": [
+          20261208,
+          1,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": [
+          "event_shiny_freq_denominator"
+        ]
+      },
+      {
+        "eventId": 732,
+        "eventType": 26,
+        "startUtc": 1796846400,
+        "endUtc": 1796932799,
+        "masterSubtypes": [
+          20261208,
+          0,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": [
+          "event_shiny_freq_denominator"
+        ]
+      },
+      {
+        "eventId": 733,
+        "eventType": 26,
+        "startUtc": 1796673600,
+        "endUtc": 1796932799,
+        "masterSubtypes": [
+          20261208,
+          0,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 100,
+          "pokemon_exp": 100,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": []
+      },
+      {
+        "eventId": 734,
+        "eventType": 2,
+        "startUtc": 1797969600,
+        "endUtc": 1798055999,
+        "masterSubtypes": [
+          20261223,
+          0,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 150,
+          "pokemon_exp": 200,
+          "sleep_points": 500,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 150,
+          "pokemon_exp": 200,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": [
+          "event_pokemon_sleep_exp_multiplier",
+          "event_sleep_point_bonus",
+          "event_sleep_power_multiplier",
+          "event_sleeping_face_params",
+          "event_unlock_face_freq_multiplier"
+        ]
+      },
+      {
+        "eventId": 735,
+        "eventType": 2,
+        "startUtc": 1798056000,
+        "endUtc": 1798142399,
+        "masterSubtypes": [
+          20261223,
+          1,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 200,
+          "pokemon_exp": 300,
+          "sleep_points": 1000,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 200,
+          "pokemon_exp": 300,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": [
+          "event_pokemon_sleep_exp_multiplier",
+          "event_sleep_point_bonus",
+          "event_sleep_power_multiplier",
+          "event_sleeping_face_params",
+          "event_unlock_face_freq_multiplier"
+        ]
+      },
+      {
+        "eventId": 736,
+        "eventType": 2,
+        "startUtc": 1798142400,
+        "endUtc": 1798228799,
+        "masterSubtypes": [
+          20261223,
+          0,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 150,
+          "pokemon_exp": 200,
+          "sleep_points": 500,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 150,
+          "pokemon_exp": 200,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": [
+          "event_pokemon_sleep_exp_multiplier",
+          "event_sleep_point_bonus",
+          "event_sleep_power_multiplier",
+          "event_sleeping_face_params",
+          "event_unlock_face_freq_multiplier"
+        ]
+      },
+      {
+        "eventId": 737,
+        "eventType": 2,
+        "startUtc": 1797969600,
+        "endUtc": 1798228799,
+        "masterSubtypes": [
+          20261223,
+          0,
+          0,
+          0
+        ],
+        "firstResearch": {
+          "sleep_power": 150,
+          "pokemon_exp": 200,
+          "sleep_points": 500,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "secondResearch": {
+          "sleep_power": 150,
+          "pokemon_exp": 200,
+          "sleep_points": 0,
+          "candy": 100,
+          "coin": 100,
+          "research_exp": 100
+        },
+        "snapshotRuleFamilies": []
+      }
+    ],
+    "existingNumericResearchFamilies": [
       "sleep_power",
       "pokemon_exp",
       "sleep_points",
@@ -976,8 +1257,14 @@
       "coin",
       "research_exp"
     ],
-    "fullGoodSleepDayGameplayQualified": false,
-    "fullNewMoonDayGameplayQualified": false,
+    "sameFamilyUsesLargestEffect": true,
+    "incenseStacksBeforeNativeSingleRewardRounding": true,
+    "capturedStartFrameSurvivesDelayedResearch": true,
+    "bonusSleepPointsOnlyFirstResearch": true,
+    "sourceReferences": [
+      "https://www.pokemonsleep.net/en/news/343639393334323635343830353131343936/",
+      "https://www.pokemonsleep.net/en/news/343532363635313734343935353932343536/"
+    ],
     "missingOrUnqualified": [
       "mythical-schedule-extra-visitor-first-research-only-and-pity",
       "special-encounter-three-friendship-points-and-mileage",
@@ -989,6 +1276,11 @@
       "remaining-team-composition-and-conditional-research-event-families",
       "complete-original-native-lunar-ui-and-cold-research-cycle"
     ],
+    "productionResearchStillFiltersOrdinarySpecies": true,
+    "fullGoodSleepDayGameplayQualified": false,
+    "fullNewMoonDayGameplayQualified": false,
+    "iphoneAccessed": false,
+    "officialAppAccessed": false,
     "conditionalResearchRewards": {
       "source": "reference/research-conditional-rewards-native-contract310.json",
       "reviewedEventIds": [
@@ -1031,6 +1323,26 @@
         "passed": 38,
         "seconds": 2.882
       }
+    },
+    "latestMacVerification": {
+      "candidate": "C175",
+      "date": "2026-12-07",
+      "regression": {
+        "passed": 66,
+        "seconds": 7.548
+      },
+      "scope": [
+        "event-calendar",
+        "six-research-reward-families",
+        "helping-event-bonuses",
+        "conditional-research-rewards",
+        "original-native-arithmetic-contracts"
+      ],
+      "fullGoodSleepDayGameplayQualified": false,
+      "fullNewMoonDayGameplayQualified": false,
+      "officialPagesReviewedAgain": true,
+      "originalAppAccessed": false,
+      "iphoneAccessed": false
     }
   },
   "conditionalResearchRewards": {
@@ -1689,12 +2001,19 @@
     "worldCreated": false
   },
   "latestSnapshotCoverage": {
-    "candidate": "C172",
-    "accountedTables": 71,
-    "accountedRows": 5991,
-    "remainingTables": 12,
-    "remainingRows": 385,
-    "partialUdIsImportable": false
+    "candidate": "C175",
+    "accountedTables": 79,
+    "accountedRows": 6276,
+    "remainingTables": 4,
+    "remainingRows": 100,
+    "remainingTableRows": {
+      "schema_migrations": 90,
+      "user_field_mission_reward_pokemon": 0,
+      "user_present": 0,
+      "user_social_research": 10
+    },
+    "partialUdIsImportable": false,
+    "wholeRootMainAndHelpingLedgerComplete": false
   },
   "nativeSleepAggregate": {
     "candidate": "C173",
@@ -1800,6 +2119,63 @@
       "data-source-readiness-and-tutorial-environment",
       "obfuscation-key-source",
       "reviewed-pure-linq-and-list-primitives-with-original-delegates-in-isolated-cpu"
+    ]
+  },
+  "nativePickupCache": {
+    "candidate": "C175",
+    "client": "3.10.0-1614",
+    "sourceScope": "stopped-independent-native-cache-copy",
+    "sourcePickupTables": 8,
+    "sourcePickupRows": 285,
+    "originalCreatorRows": 285,
+    "sourceRowCounts": {
+      "pickup_pokemon_extra_item_list": 2,
+      "pickup_pokemon_lottery_items": 25,
+      "pickup_main_skill_berry_list": 0,
+      "pickup_main_skill_list": 1,
+      "pickup_special_items": 0,
+      "pickup_status_extra_data_list": 257,
+      "pickup_auto": 0,
+      "pickup_special": 0
+    },
+    "originalColumnRoundtripQualified": true,
+    "rawNullableSourceRowsPreserved": true,
+    "formattedWriterIsSqlExecution": false,
+    "all31MainSkillCacheColumnsPreserved": true,
+    "nativeAuxiliaryDefaultsQualified": true,
+    "nativeComputedFlagsRequireExactlyOne": true,
+    "int64NullableTwoRegisterAbiAndSignedLimitsQualified": true,
+    "nullEmptyUnicodeStringsPreserved": true,
+    "nonemptyFixturesForAllEmptyPickupTables": true,
+    "originalSpecialClockKeyQualified": true,
+    "originalColumnInitializersExecuted": true,
+    "originalReadOnlySqlQueriesExecuted": true,
+    "originalOwnerTimeSkillBerryRelationQualified": true,
+    "originalSkillChronologicalOrderAndStrictCurrentTimeFilterQualified": true,
+    "unattachedBerryRowsRetained": true,
+    "pickupIsSeparateFromUd": true,
+    "pickupPmpAssembled": false,
+    "targetDictionariesRecreated": false,
+    "authoritativeHelpingLedgerRecreated": false,
+    "authoritativeHelpingLedgerSourceSchemaTables": 22,
+    "sourceUnchanged": true,
+    "completeGameWorldConverted": false,
+    "partialUdIsImportable": false,
+    "worldCreated": false,
+    "originalAccountDbDecrypted": false,
+    "newIpaBuilt": false,
+    "phoneAccessed": false,
+    "executionLeaves": [
+      "metadata",
+      "allocation",
+      "GC",
+      "typed-DataRow-accessors",
+      "empty-generic-dictionary-constructor",
+      "dictionary-add-with-duplicate-check",
+      "canonical-Int32-and-Int64-decimal-ToString",
+      "typed-CLR-boxing-and-casts",
+      "reviewed-positional-String.Format",
+      "read-only-SQLite-terminal-query"
     ]
   }
 }
