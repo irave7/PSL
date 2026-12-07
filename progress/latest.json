@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "C188r5",
+  "candidate": "C189r1",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
@@ -111,11 +111,11 @@
   },
   "tests": {
     "fullIosMac": {
-      "passed": 487,
-      "seconds": 154.651,
+      "passed": 489,
+      "seconds": 155.114,
       "finalSource": true,
       "resourceWarningsPresent": true,
-      "candidate": "C188r5"
+      "candidate": "C189r1"
     },
     "nativeSaveFocused": {
       "passed": 23,
@@ -125,14 +125,19 @@
       "passed": 2006,
       "seconds": 235.543,
       "candidate": "C188r4",
-      "reusedByExactModuleHashesFor": "C188r5"
+      "reusedByExactModuleHashesFor": "C189r1"
     },
     "exactPackagedRoundtrip": {
-      "candidate": "C188r4",
-      "qa": 2,
+      "candidate": "C189r1",
+      "qa": 1,
       "exportImportAutomaticBackupAndTwoColdBootsPassed": true,
       "networkFetched": false,
       "nativeUnityUiQualified": false
+    },
+    "plusFocused": {
+      "passed": 31,
+      "seconds": 7.614,
+      "candidate": "C189r1"
     }
   },
   "acceptance": {
@@ -180,13 +185,13 @@
       "滿級存檔",
       "原版存檔匯入"
     ],
-    "optionalMaxSaveDownload": true,
+    "optionalMaxSaveDownload": false,
     "publicSaveCodesEnabled": false,
     "maxSaveTemplateQualified": false,
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C188r5",
+    "latestMacCandidate": "C189r1",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -196,7 +201,7 @@
       "native-cache-and-identity-handoff",
       "portable-preferences-and-schema-catalogue",
       "original-db-matching-key-and-full-conversion",
-      "canonical-max-template-and-download",
+      "canonical-bundled-max-template-and-activation",
       "true-new-game-registration-and-native-acceptance",
       "0.1.0-display-version-and-3.10.0-protocol-separation",
       "native-file-menu-and-picker-acceptance",
@@ -265,14 +270,18 @@
       "actualImportFollowedByNativeCampAndBoxObserved": true,
       "fullSaveQualification": false,
       "productionReleaseBuilt": false,
-      "readOnlyLocalPlusEndpointDeviceVerified": true
-    }
+      "readOnlyLocalPlusEndpointDeviceVerified": true,
+      "latestMacCandidate": "C189r1",
+      "lastKnownInstalledCandidate": "C188r5",
+      "latestMacCandidateInstalled": false
+    },
+    "optionalBundledMaxSave": true
   },
   "remaining": [
     "native-file-picker-and-original-menu-rendering",
     "unity-cache-identity-restart-handoff",
     "original-account-db-key-and-full-conversion",
-    "canonical-Parallel-max-template-build-download-and-native-activation",
+    "canonical-Parallel-bundled-max-template-and-native-activation",
     "blank-new-game-and-0.1.0-version-separation",
     "full-Plus-settings-and-native-capabilities",
     "native-capture-initial-level",
@@ -2761,14 +2770,14 @@
   },
   "sourcePins": 1162,
   "sourceFilesChanged": 6,
-  "sourceFilesAdded": 3,
+  "sourceFilesAdded": 0,
   "developmentOnly": true,
   "exactPackagedExportMacVerified": true,
   "iphoneSaveMenuObserved": true,
   "iphoneExportFilePickerObserved": true,
   "iphoneExportLocalFileSaved": true,
   "pauseRequestedAfterInstallation": false,
-  "report": "progress/C188-save-native-and-hisui-20261207.md",
+  "report": "progress/C189-plus-and-save-gates-20261207.md",
   "hisuiData": {
     "snapshotDate": "2026-12-07",
     "source": "RaenonX public Pokedex",
@@ -2814,12 +2823,33 @@
       "connectionAnnounced": false
     },
     "pendingConfirmedWritesFound": 0,
-    "originalSettingsUiInputCurrentlyUnavailable": true
+    "originalSettingsUiInputCurrentlyUnavailable": true,
+    "nativeAcceptanceStageDiagnosticsMacQualified": true,
+    "nativeAcceptanceStageDiagnosticsInstalledOnPhone": false,
+    "latestActualConnectionStage": "not-requested",
+    "latestPhoneReadWriteConnectionCounts": {
+      "read": 0,
+      "write": 0,
+      "connection": 0
+    },
+    "phoneUpdatePreflight": {
+      "candidate": "C189r1",
+      "installed": false,
+      "coreDeviceError": 4016,
+      "currentPhoneDataReplaced": false
+    }
   },
   "currentPriorityOrder": [
     "complete-Plus-settings-and-max-nightcap-acceptance",
     "blank-max-current-save-cross-import-export-matrix",
     "original-save-matching-decryption-material-and-full-conversion",
     "remaining-0.1.0-save-new-game-release-gates"
-  ]
+  ],
+  "originalSaveCurrent": {
+    "readOnlyDbCopiesPrepared": true,
+    "partialTypedConversionPrepared": true,
+    "matchingAccountDecryptionMaterialAvailable": false,
+    "completeOriginalWorldConverted": false,
+    "originalSaveDeviceImportQualified": false
+  }
 }
