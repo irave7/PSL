@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "candidate": "C186r5",
+  "candidate": "C188r4",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
-  "goalStatus": "paused",
-  "lastKnownPhoneCandidate": "C186r5",
+  "goalStatus": "active",
+  "lastKnownPhoneCandidate": "C188r4",
   "phoneAccessedThisRound": true,
   "fullOriginalGameplayVerified": false,
   "saveMenu": {
@@ -21,9 +21,12 @@
     "failedCloneCleanupAndOfficialCallbacksDisabled": true,
     "objectiveCProductionSourceExecutedInFoundationHarness": true,
     "systemFilePickerSourceImplemented": true,
-    "systemFilePickerNativeOperationQualified": false,
-    "nativeUnityRenderingQualified": false,
-    "finalLiveBindingsMacQualified": true
+    "systemFilePickerNativeOperationQualified": true,
+    "nativeUnityRenderingQualified": true,
+    "finalLiveBindingsMacQualified": true,
+    "whiteButtonsSinglePageObserved": true,
+    "verticalGapNativeUnits": 58,
+    "originalBrandingGhostsRemoved": true
   },
   "fileBridge": {
     "embeddedHostEntryImplemented": true,
@@ -40,7 +43,15 @@
     "nativeCacheAndIdentityHandoffQualified": false,
     "completeNativePreferencesQualified": false,
     "signedSchemaMigrationCatalogueShipped": false,
-    "stagedLegacyPhotoRepairBeforeReceipt": true
+    "stagedLegacyPhotoRepairBeforeReceipt": true,
+    "exportCancelRetryAndRealFileSaveDeviceVerified": true,
+    "realCurrentArchiveImportDevicePerformed": true,
+    "preImportBackupDeviceValidated": true,
+    "nativeCacheColdCampAndBoxObserved": true,
+    "readableFilenameImplemented": true,
+    "filenamePattern": "nickname_YYYYMMDD_HHMMSS.pslsave",
+    "filenameLocalTime": true,
+    "readableFilenameDeviceVerified": false
   },
   "runtime": {
     "optInLocalOnlyCoordinatorImplemented": true,
@@ -90,22 +101,37 @@
     "definitionMasterLimitsVerified": true,
     "canonicalFullRosterQualified": false,
     "archiveGenerated": false,
-    "directDownloadEnabled": false
+    "directDownloadEnabled": false,
+    "requestedSource": "bundled-read-only-local-template",
+    "githubDownloadRequired": false,
+    "localActivationQualified": false,
+    "threeSaveMatrixRequested": true,
+    "threeSaveMatrixQualified": false,
+    "validationDeferredUntilPlusQualified": true
   },
   "tests": {
-    "fullBackendReusedFromC181": {
-      "passed": 2005,
-      "seconds": 203.545
-    },
     "fullIosMac": {
-      "passed": 472,
-      "seconds": 145.538,
+      "passed": 487,
+      "seconds": 156.666,
       "finalSource": true,
-      "resourceWarningsPresent": true
+      "resourceWarningsPresent": true,
+      "candidate": "C188r4"
     },
     "nativeSaveFocused": {
       "passed": 23,
       "seconds": 3.034
+    },
+    "fullBackend": {
+      "passed": 2006,
+      "seconds": 235.543,
+      "candidate": "C188r4"
+    },
+    "exactPackagedRoundtrip": {
+      "candidate": "C188r4",
+      "qa": 2,
+      "exportImportAutomaticBackupAndTwoColdBootsPassed": true,
+      "networkFetched": false,
+      "nativeUnityUiQualified": false
     }
   },
   "acceptance": {
@@ -159,7 +185,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C186",
+    "latestMacCandidate": "C188r4",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -229,12 +255,14 @@
     "nativeEightPartitionSqliteRoundtripMacVerified": true,
     "nativeMainProfileRelatedSqliteMacVerified": true,
     "developmentValidation": {
-      "candidate": "C186r5",
+      "candidate": "C188r4",
       "installedOnOwnedPhone": true,
       "newDevelopmentIpaBuilt": true,
       "exportMacQualified": true,
-      "exportDeviceAccepted": false,
-      "nativeImportEnabled": false,
+      "exportDeviceAccepted": true,
+      "nativeImportDevelopmentEnabled": true,
+      "actualImportFollowedByNativeCampAndBoxObserved": true,
+      "fullSaveQualification": false,
       "productionReleaseBuilt": false
     }
   },
@@ -345,7 +373,8 @@
       "complete-original-skill-trigger-distribution-including-310-daily-count-adjustment"
     ],
     "ruleSourcePreference": "native-verified-then-public-RaenonX-versioned-observations",
-    "lunarAndEventOriginalMechanicsRequired": true
+    "lunarAndEventOriginalMechanicsRequired": true,
+    "maxTemplateSource": "bundled-read-only-local-template"
   },
   "captureLevels": {
     "model": "community-observed-capture-level-ranges-310-v1",
@@ -2728,14 +2757,57 @@
     },
     "qualificationSeconds": 4.529420708073303
   },
-  "sourcePins": 1159,
+  "sourcePins": 1162,
   "sourceFilesChanged": 6,
   "sourceFilesAdded": 3,
   "developmentOnly": true,
   "exactPackagedExportMacVerified": true,
-  "iphoneSaveMenuObserved": false,
-  "iphoneExportFilePickerObserved": false,
-  "iphoneExportLocalFileSaved": false,
-  "pauseRequestedAfterInstallation": true,
-  "report": "progress/C186-export-device-20261207.md"
+  "iphoneSaveMenuObserved": true,
+  "iphoneExportFilePickerObserved": true,
+  "iphoneExportLocalFileSaved": true,
+  "pauseRequestedAfterInstallation": false,
+  "report": "progress/C188-save-native-and-hisui-20261207.md",
+  "hisuiData": {
+    "snapshotDate": "2026-12-07",
+    "source": "RaenonX public Pokedex",
+    "rows": [
+      {
+        "nativeId": 7045,
+        "url": "https://pks.raenonx.cc/en/pokedex/7045",
+        "baseIntervalSeconds": 4400,
+        "ingredientPercent": 20,
+        "skillPercent": 2,
+        "samples": 0,
+        "settled": false
+      },
+      {
+        "nativeId": 7046,
+        "url": "https://pks.raenonx.cc/en/pokedex/7046",
+        "baseIntervalSeconds": 2600,
+        "ingredientPercent": 17.5,
+        "skillPercent": 5.1,
+        "samples": 30,
+        "settled": false
+      }
+    ],
+    "officialProbabilitiesVerified": false,
+    "targetedExistingPanelRefreshMacVerified": true,
+    "existingTraitsAndOtherPartnersPreserved": true
+  },
+  "plusCurrent": {
+    "nativeSettingsAdapterDevelopmentEnabled": true,
+    "originalSummaryObserved": true,
+    "fullSettingsDeviceQualified": false,
+    "localVirtualNightcapMacLevel": 20,
+    "localVirtualNightcapMacVoices": 45,
+    "remaining": "connection-settings-write-and-cold-persistence-with-original-ui",
+    "readOnlyTransportDiagnosticInPreparation": true,
+    "physicalDeviceAccessed": false
+  },
+  "currentPriorityOrder": [
+    "complete-Plus-settings-and-max-nightcap-acceptance",
+    "blank-max-current-save-cross-import-export-matrix",
+    "original-save-matching-decryption-material-and-full-conversion",
+    "remaining-0.1.0-save-new-game-release-gates"
+  ]
 }
