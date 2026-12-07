@@ -5,7 +5,7 @@
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
   "lastKnownPhoneCandidate": "C190r3",
-  "phoneAccessedThisRound": true,
+  "phoneAccessedThisRound": false,
   "fullOriginalGameplayVerified": false,
   "saveMenu": {
     "entries": [
@@ -119,7 +119,32 @@
       212,
       9007
     ],
-    "originalAddressableDependenciesResolved": true
+    "originalAddressableDependenciesResolved": true,
+    "syntheticPairGenerated": true,
+    "fullProgressDataAssembled": true,
+    "canonicalFullRosterMacQualified": true,
+    "partners": 511,
+    "readOnlyManifestPrepared": true,
+    "localPairAndManifestBytes": 1885421,
+    "sourcePlayerWorldCopied": false,
+    "sharedIdentityOrFutureRngIncluded": false,
+    "privateHistoryIncluded": false,
+    "originalNativeWholeFrameWritersMacVerified": true,
+    "originalWireColumnCoreReadbackMacVerified": true,
+    "prePublicationOwnerPrototypeQualified": true,
+    "independentPreparedOwners": 2,
+    "energyClockReanchorMacVerified": true,
+    "encounterAndRibbonHistoryPreserved": true,
+    "cleanTargetSchemaPrototypeQualified": true,
+    "nativeUiQualified": false,
+    "appEntryEnabled": false,
+    "productionIntegrationCompleted": false,
+    "remaining": [
+      "production-bundled-template-admission-and-owner-integration",
+      "automatic-backup-and-atomic-publication",
+      "native-cache-identity-cold-handoff",
+      "Plus-device-acceptance-before-three-save-matrix"
+    ]
   },
   "tests": {
     "fullIosMac": {
@@ -155,6 +180,46 @@
         "passed": 48,
         "seconds": 6.1
       }
+    },
+    "bundledMaxAdmission": {
+      "passed": 11,
+      "seconds": 0.166,
+      "scope": "work-only-read-only-admission-prototype"
+    },
+    "maxSchemaPreparation": {
+      "passed": 5,
+      "seconds": 0.059,
+      "scope": "work-only-pre-publication-schema-prototype"
+    },
+    "originalTeamNoMember": {
+      "passed": 2,
+      "seconds": 11.012,
+      "originalGetMemberExecuted": true,
+      "originalCctorExecuted": false
+    },
+    "maxNativeWholeFrame": {
+      "templateRevision": 3,
+      "rootPartitions": 27,
+      "writtenRows": 6082,
+      "seconds": 24.533,
+      "passed": true,
+      "nativeFinalCacheLoaderQualified": false
+    },
+    "nativeWorldSyncRegression": {
+      "tests": 7,
+      "passed": 6,
+      "errors": 1,
+      "seconds": 104.873,
+      "knownUnresolved": "original-team-creator-nullable-rgctx-cpu-boundary",
+      "allPassed": false,
+      "gameFailureProven": false
+    },
+    "maxCoreReadback": {
+      "partners": 511,
+      "fieldsPerPartner": 39,
+      "passed": true,
+      "teamAndInventoryExact": true,
+      "originalNativeCreatorsExecuted": false
     }
   },
   "acceptance": {
@@ -313,7 +378,8 @@
     "personalSaveUploaded": false,
     "originalGameCodeAssetsCredentialsOrIpaPublished": false,
     "sanitizedProgressOnly": true,
-    "accessScope": "owned-independent-app-backup-and-debugging-only"
+    "accessScope": "owned-independent-app-backup-and-debugging-only",
+    "mostRecentRoundMacOnly": true
   },
   "baseline": {
     "schemaVersion": 1,
@@ -386,7 +452,7 @@
     "optionalMaxTemplateOnly": true,
     "usernameForMaxTemplateOnly": "Parallel",
     "maxTemplateSpec": "max-save-definition-310.json",
-    "maxTemplateGenerated": false,
+    "maxTemplateGenerated": true,
     "normalNewAndImportedSavePreservation": {
       "noBootResourcePreset": true,
       "noAutomaticNotesOrFriendshipUnlock": true,
@@ -2786,7 +2852,7 @@
   "iphoneExportFilePickerObserved": true,
   "iphoneExportLocalFileSaved": true,
   "pauseRequestedAfterInstallation": false,
-  "report": "progress/C191-plus-reset-and-bundled-max-preparation-20261207.md",
+  "report": "progress/C193-local-max-template-preparation-20261207.md",
   "hisuiData": {
     "snapshotDate": "2026-12-07",
     "source": "RaenonX public Pokedex",
@@ -2870,5 +2936,7 @@
     "matchingAccountDecryptionMaterialAvailable": false,
     "completeOriginalWorldConverted": false,
     "originalSaveDeviceImportQualified": false
-  }
+  },
+  "latestWorkMilestone": "C193",
+  "mostRecentRoundMacOnly": true
 }
