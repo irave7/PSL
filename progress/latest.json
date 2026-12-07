@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "candidate": "C189r1",
+  "candidate": "C191r1",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
-  "lastKnownPhoneCandidate": "C188r5",
+  "lastKnownPhoneCandidate": "C190r3",
   "phoneAccessedThisRound": true,
   "fullOriginalGameplayVerified": false,
   "saveMenu": {
@@ -107,37 +107,54 @@
     "localActivationQualified": false,
     "threeSaveMatrixRequested": true,
     "threeSaveMatrixQualified": false,
-    "validationDeferredUntilPlusQualified": true
+    "validationDeferredUntilPlusQualified": true,
+    "canonicalRosterPanelsMacPrepared": true,
+    "masterSpeciesPatterns": 257,
+    "preparedPartners": 511,
+    "normalPartners": 257,
+    "shinyPartners": 254,
+    "original310ShinyCatalogueRechecked": true,
+    "normalOnlyNativeIds": [
+      172,
+      212,
+      9007
+    ],
+    "originalAddressableDependenciesResolved": true
   },
   "tests": {
     "fullIosMac": {
-      "passed": 489,
-      "seconds": 155.114,
+      "passed": 495,
+      "seconds": 160.005,
       "finalSource": true,
       "resourceWarningsPresent": true,
-      "candidate": "C189r1"
+      "candidate": "C191r1"
     },
     "nativeSaveFocused": {
       "passed": 23,
       "seconds": 3.034
     },
     "fullBackend": {
-      "passed": 2006,
-      "seconds": 235.543,
-      "candidate": "C188r4",
-      "reusedByExactModuleHashesFor": "C189r1"
+      "passed": 2008,
+      "seconds": 232.197,
+      "candidate": "C191r1",
+      "resourceWarningsPresent": true
     },
     "exactPackagedRoundtrip": {
-      "candidate": "C189r1",
+      "candidate": "C191r1",
       "qa": 1,
       "exportImportAutomaticBackupAndTwoColdBootsPassed": true,
+      "originalErrorResetSurvivesImport": true,
       "networkFetched": false,
       "nativeUnityUiQualified": false
     },
     "plusFocused": {
-      "passed": 31,
-      "seconds": 7.614,
-      "candidate": "C189r1"
+      "passed": 53,
+      "seconds": 19.207,
+      "candidate": "C191r1",
+      "backendFocused": {
+        "passed": 48,
+        "seconds": 6.1
+      }
     }
   },
   "acceptance": {
@@ -191,7 +208,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C189r1",
+    "latestMacCandidate": "C191r1",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -261,7 +278,7 @@
     "nativeEightPartitionSqliteRoundtripMacVerified": true,
     "nativeMainProfileRelatedSqliteMacVerified": true,
     "developmentValidation": {
-      "candidate": "C188r5",
+      "candidate": "C190r3",
       "installedOnOwnedPhone": true,
       "newDevelopmentIpaBuilt": true,
       "exportMacQualified": true,
@@ -271,8 +288,8 @@
       "fullSaveQualification": false,
       "productionReleaseBuilt": false,
       "readOnlyLocalPlusEndpointDeviceVerified": true,
-      "latestMacCandidate": "C189r1",
-      "lastKnownInstalledCandidate": "C188r5",
+      "latestMacCandidate": "C191r1",
+      "lastKnownInstalledCandidate": "C190r3",
       "latestMacCandidateInstalled": false
     },
     "optionalBundledMaxSave": true
@@ -478,20 +495,12 @@
     "deferredUnityRegistrationMacVerified": true
   },
   "cleanup": {
-    "schemaVersion": 1,
-    "scope": "obsolete-ios-integration-build-Payload-and-ipa-only",
-    "retiredDirectories": 151,
-    "deletedTargets": 298,
-    "estimatedAllocatedBytes": 72477347840,
-    "freeBytesBefore": 421951602688,
-    "freeBytesAfter": 458225070080,
-    "protectedPinsVerified": 15,
-    "allCurrentSourceReferencesRetained": true,
-    "allDeviceSaveSnapshotsRetained": true,
-    "originalExportsResourcesAndSdkRetained": true,
-    "avdsStoppedOrDeleted": false,
-    "phoneAccessed": false,
-    "freeBytesIncrease": 36273467392
+    "obsoleteBuildDirectoriesRemoved": 168,
+    "dependencyRecordsPreserved": true,
+    "allocatedRemovedBytes": 9930629120,
+    "observedAvailableSpaceIncreaseBytes": 5397217280,
+    "phoneBackupsSourcesAndResourceArchivesPreserved": true,
+    "iosFullSuitePassedAfterCleanup": true
   },
   "portablePreferences": {
     "playerKeys": 68,
@@ -2777,7 +2786,7 @@
   "iphoneExportFilePickerObserved": true,
   "iphoneExportLocalFileSaved": true,
   "pauseRequestedAfterInstallation": false,
-  "report": "progress/C189-plus-and-save-gates-20261207.md",
+  "report": "progress/C191-plus-reset-and-bundled-max-preparation-20261207.md",
   "hisuiData": {
     "snapshotDate": "2026-12-07",
     "source": "RaenonX public Pokedex",
@@ -2823,21 +2832,31 @@
       "connectionAnnounced": false
     },
     "pendingConfirmedWritesFound": 0,
-    "originalSettingsUiInputCurrentlyUnavailable": true,
+    "originalSettingsUiInputCurrentlyUnavailable": false,
     "nativeAcceptanceStageDiagnosticsMacQualified": true,
-    "nativeAcceptanceStageDiagnosticsInstalledOnPhone": false,
-    "latestActualConnectionStage": "not-requested",
+    "nativeAcceptanceStageDiagnosticsInstalledOnPhone": true,
+    "latestActualConnectionStage": "completed",
     "latestPhoneReadWriteConnectionCounts": {
-      "read": 0,
+      "read": 2,
       "write": 0,
-      "connection": 0
+      "connection": 2,
+      "sleepRead": 1
     },
     "phoneUpdatePreflight": {
-      "candidate": "C189r1",
+      "candidate": "C191r1",
       "installed": false,
-      "coreDeviceError": 4016,
+      "macQualified": true,
       "currentPhoneDataReplaced": false
-    }
+    },
+    "latestNativeAcceptanceStage": "completed",
+    "latestNativeCacheStage": "ready",
+    "locallyConnected": true,
+    "latestPhoneError": {
+      "code": "000035",
+      "trigger": "connection-and-settings"
+    },
+    "zeroDwordErrorFlagResetMacQualified": true,
+    "zeroDwordErrorFlagResetInstalled": false
   },
   "currentPriorityOrder": [
     "complete-Plus-settings-and-max-nightcap-acceptance",
