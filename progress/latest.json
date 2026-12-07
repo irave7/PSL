@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "candidate": "C188r4",
+  "candidate": "C188r5",
   "date": "2026-12-07",
   "appDisplayName": "Parallel Sleep",
   "goalStatus": "active",
-  "lastKnownPhoneCandidate": "C188r4",
+  "lastKnownPhoneCandidate": "C188r5",
   "phoneAccessedThisRound": true,
   "fullOriginalGameplayVerified": false,
   "saveMenu": {
@@ -112,10 +112,10 @@
   "tests": {
     "fullIosMac": {
       "passed": 487,
-      "seconds": 156.666,
+      "seconds": 154.651,
       "finalSource": true,
       "resourceWarningsPresent": true,
-      "candidate": "C188r4"
+      "candidate": "C188r5"
     },
     "nativeSaveFocused": {
       "passed": 23,
@@ -124,7 +124,8 @@
     "fullBackend": {
       "passed": 2006,
       "seconds": 235.543,
-      "candidate": "C188r4"
+      "candidate": "C188r4",
+      "reusedByExactModuleHashesFor": "C188r5"
     },
     "exactPackagedRoundtrip": {
       "candidate": "C188r4",
@@ -185,7 +186,7 @@
     "nativeSaveFileProviderSourceImplemented": true,
     "nativeSaveFilePickerQualified": false,
     "nativeCacheHandoffQualified": false,
-    "latestMacCandidate": "C188r4",
+    "latestMacCandidate": "C188r5",
     "baselineConfirmed": true,
     "manualRecordedSleepResearchRetained": true,
     "normalNewAndImportedWorldsHaveNoBootPreset": true,
@@ -255,7 +256,7 @@
     "nativeEightPartitionSqliteRoundtripMacVerified": true,
     "nativeMainProfileRelatedSqliteMacVerified": true,
     "developmentValidation": {
-      "candidate": "C188r4",
+      "candidate": "C188r5",
       "installedOnOwnedPhone": true,
       "newDevelopmentIpaBuilt": true,
       "exportMacQualified": true,
@@ -263,7 +264,8 @@
       "nativeImportDevelopmentEnabled": true,
       "actualImportFollowedByNativeCampAndBoxObserved": true,
       "fullSaveQualification": false,
-      "productionReleaseBuilt": false
+      "productionReleaseBuilt": false,
+      "readOnlyLocalPlusEndpointDeviceVerified": true
     }
   },
   "remaining": [
@@ -2792,7 +2794,9 @@
     ],
     "officialProbabilitiesVerified": false,
     "targetedExistingPanelRefreshMacVerified": true,
-    "existingTraitsAndOtherPartnersPreserved": true
+    "existingTraitsAndOtherPartnersPreserved": true,
+    "targetedExistingPanelRefreshDeviceVerified": true,
+    "existingPhoneDerivedRowsUpdated": 4
   },
   "plusCurrent": {
     "nativeSettingsAdapterDevelopmentEnabled": true,
@@ -2801,8 +2805,16 @@
     "localVirtualNightcapMacLevel": 20,
     "localVirtualNightcapMacVoices": 45,
     "remaining": "connection-settings-write-and-cold-persistence-with-original-ui",
-    "readOnlyTransportDiagnosticInPreparation": true,
-    "physicalDeviceAccessed": false
+    "readOnlyTransportDiagnosticInPreparation": false,
+    "physicalDeviceAccessed": false,
+    "readOnlyLocalEndpointDeviceVerified": {
+      "httpStatus": 200,
+      "nsurlErrorCode": 0,
+      "settingsWritten": false,
+      "connectionAnnounced": false
+    },
+    "pendingConfirmedWritesFound": 0,
+    "originalSettingsUiInputCurrentlyUnavailable": true
   },
   "currentPriorityOrder": [
     "complete-Plus-settings-and-max-nightcap-acceptance",
